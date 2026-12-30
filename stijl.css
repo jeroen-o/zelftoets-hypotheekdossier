@@ -3,23 +3,12 @@ body{margin:0}
 
 /* Layout: één werkkolom, kleverige telling bovenin, hoofdstukken van de leidraad als secties */
 :root{
+  color-scheme:light;
   --navy:#1b2a6b; --navy-zacht:#4a5a9a; --rood:#ac0234; --ink:#14213a; --ink-zacht:#56637a;
   --papier:#ffffff; --veld:#f3f5f9; --rand:#d9dfe9;
   --ja:#1f6b4a; --ja-vlak:#e8f2ed; --nee:#8a5a12; --nee-vlak:#fbf0dd; --nvt:#6b7884;
   --serif:Georgia,"Times New Roman",serif;
   --sans:Verdana,Geneva,"DejaVu Sans",sans-serif;
-}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --navy:#a9c1ea; --navy-zacht:#86a3d4; --rood:#f27a98; --ink:#e8ecf4; --ink-zacht:#9eabc0;
-  --papier:#10182a; --veld:#182238; --rand:#2b3852;
-  --ja:#7cc9a3; --ja-vlak:#173025; --nee:#e0b065; --nee-vlak:#332714; --nvt:#8c99a5;
-  color-scheme:dark;
-}}
-:root[data-theme="dark"]{
-  --navy:#a9c1ea; --navy-zacht:#86a3d4; --rood:#f27a98; --ink:#e8ecf4; --ink-zacht:#9eabc0;
-  --papier:#10182a; --veld:#182238; --rand:#2b3852;
-  --ja:#7cc9a3; --ja-vlak:#173025; --nee:#e0b065; --nee-vlak:#332714; --nvt:#8c99a5;
-  color-scheme:dark;
 }
 *{box-sizing:border-box}
 body{background:var(--papier);color:var(--ink);font-family:var(--sans);line-height:1.6;font-size:14px}
@@ -27,12 +16,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .wrap{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .hero{background:#1b2a6b;color:#f0f3fa;border-bottom:4px solid #ac0234;margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 1.6rem);padding-bottom:1.6rem}
 .hero .wrap{display:flex;flex-wrap:wrap;gap:1.2rem 2rem;align-items:center}
-.hero .logo{flex:none;width:200px;max-width:55vw;height:auto;background:#fff;border-radius:6px;padding:.3rem .5rem}
 .hero .tekst{flex:1 1 20rem;min-width:0}
 .hero h1{font-family:var(--serif);font-size:clamp(1.7rem,4.5vw,2.3rem);font-weight:400;margin:0 0 .5rem;text-wrap:balance;color:#f0f3fa}
 .hero p{margin:0;max-width:60ch;font-size:.92rem;color:#dfe5f5}
 .hero .eyebrow{font-family:var(--serif);font-size:1.05rem;color:#c0cae6;margin:0 0 .5rem}
-.hero .eyebrow .hart{color:#f44133}
 .teller{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--veld);border-bottom:1px solid var(--rand)}
 .teller-rij{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;align-items:baseline;padding-block:.7rem}
 .teller b{font-family:var(--serif);font-size:1.35rem;font-variant-numeric:tabular-nums;color:var(--navy);font-weight:700}
@@ -62,8 +49,7 @@ h2 .stand{margin-left:auto;font-family:var(--sans);font-size:.78rem;font-weight:
 .keuze button[data-k="ja"][aria-pressed="true"]{background:var(--ja)}
 .keuze button[data-k="nee"][aria-pressed="true"]{background:var(--nee)}
 .keuze button[data-k="nvt"][aria-pressed="true"]{background:var(--nvt)}
-:root[data-theme="dark"] .keuze button[aria-pressed="true"],:root:not([data-theme="light"]) .keuze button[aria-pressed="true"]{color:#0e1419}
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]) .keuze button[aria-pressed="true"]{color:#fff}}
+.keuze button[aria-pressed="true"]{color:#fff}
 label{display:block;font-size:.78rem;font-weight:500;color:var(--ink-zacht);margin-bottom:.25rem}
 textarea{width:100%;font:inherit;font-size:.86rem;padding:.5rem .6rem;border:1px solid var(--rand);border-radius:3px;background:var(--papier);color:var(--ink);resize:vertical;min-height:3.6rem}
 textarea:focus-visible{outline:2px solid var(--navy);outline-offset:1px}
@@ -94,12 +80,10 @@ pre{margin:0;padding:.9rem;overflow-x:auto;font-size:.78rem;line-height:1.5;bord
 footer{border-top:1px solid var(--rand);padding-block:1.4rem 2rem;font-size:.8rem;color:var(--ink-zacht)}
 footer p{margin:0 0 .5rem;max-width:68ch}
 .slogan{font-weight:700;color:var(--navy)}
-.hart{color:var(--rood)}
 @media (prefers-reduced-motion:no-preference){.punt{transition:background .15s,border-color .15s}}
 
 /* Navigatie en gedeelde onderdelen */
 .hero.klein{padding-bottom:1.2rem}
-.hero.klein .logo{width:120px}
 .hero.klein h1{font-size:clamp(1.5rem,4vw,2rem)}
 .nav{background:#14204f;border-bottom:1px solid #0e173b}
 .nav ul{list-style:none;margin:0;padding:.45rem 0;display:flex;flex-wrap:wrap;gap:.15rem .25rem}

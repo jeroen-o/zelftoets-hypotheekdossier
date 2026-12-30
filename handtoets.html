@@ -19,7 +19,7 @@
 <meta property="og:image" content="https://jeroen-o.github.io/zelftoets-hypotheekdossier/deelbeeld.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Zelftoets hypotheekdossier — loop je eigen adviesdossier na. NVHP, voor een hypotheek die klopt.">
+<meta property="og:image:alt" content="Zelftoets hypotheekdossier: loop je eigen adviesdossier na.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Handmatige toets">
 <meta name="twitter:description" content="50 toetspunten bij de AFM-Leidraad Hypotheekadvisering en 36 uit wet- en regelgeving en de normen van NHG, met een rekencontrole voor de kerncijfers. Een punt telt pas met een letterlijk citaat uit je dossier.">
@@ -29,9 +29,8 @@
 <body>
 
 <div class="hero klein"><div class="wrap">
-  <a href="index.html"><img class="logo" alt="NVHP — Nederlandse Vereniging van Hypothecair Planners. Voor een hypotheek die klopt" width="480" height="321" src="logo.webp"></a>
   <div class="tekst">
-  <p class="eyebrow">Voor een hypotheek die kl<span class="hart">♥</span>pt</p>
+  <p class="eyebrow">Project Zelftoets</p>
   <h1>Handmatige toets</h1>
   <p>50 toetspunten bij de AFM-Leidraad Hypotheekadvisering en 36 uit wet- en regelgeving en de normen van NHG, met een rekencontrole voor de kerncijfers. Een punt telt pas met een letterlijk citaat uit je dossier.</p>
   </div>
@@ -94,7 +93,7 @@
       <li><strong>Geen oordeel over naleving.</strong> Deel B is een selectie uit Wft, BGfo, de Tijdelijke regeling hypothecair krediet, de Wet inkomstenbelasting 2001 en de Voorwaarden en normen van NHG. Een punt aantreffen zegt dat er iets over in het dossier staat, niet dat aan de wet is voldaan.</li>
       <li><strong>Geen volledige wetstoets.</strong> Niet opgenomen zijn onder meer de regels voor het aanbod van de geldverstrekker, privacy- en witwasregels en de voorwaarden van de afzonderlijke geldverstrekkers. Van de fiscale wetgeving is alleen de eigenwoningregeling opgenomen. Ook het bemiddelingstraject en nazorg in detail ontbreken.</li>
       <li><strong>Geen volledige leentoets.</strong> De rekencontrole rekent maandlasten en verhoudingen na en zoekt het financieringslastpercentage voor 2027 op. Vrijstellingen, gemengde leningen en eerdere jaren verwerkt hij niet.</li>
-      <li><strong>Twee punten staan niet in de leidraad</strong> maar wel in de praktijk: ontslag hoofdelijke aansprakelijkheid en het afwegen van rentemiddeling of niets doen bij oversluiten. Ze zijn als NVHP-aanvulling gemarkeerd.</li>
+      <li><strong>Twee punten staan niet in de leidraad</strong> maar wel in de praktijk: ontslag hoofdelijke aansprakelijkheid en het afwegen van rentemiddeling of niets doen bij oversluiten. Ze zijn als eigen aanvulling gemarkeerd.</li>
     </ul>
   </div>
 
@@ -102,7 +101,7 @@
 </main>
 
 <footer>
-  <p><span class="slogan">NVHP · Voor een hypotheek die kl<span class="hart">♥</span>pt</span> · toetskader versie 1.0, geldig tot 31 december 2027 · <a href="handleiding.html">Handleiding</a></p>
+  <p><span class="slogan">Project Zelftoets · Jeroen Oversteegen · <a href="tel:+31621247257">06-21247257</a></span> · toetskader versie 1.0, geldig tot 31 december 2027 · <a href="handleiding.html">Handleiding</a></p>
   <p>Deze site bewaart niets en verstuurt niets. Geen advies en geen oordeel over naleving van wet- of regelgeving.</p>
 </footer></div>
 <script src="kader.js"></script>
@@ -177,7 +176,7 @@ function maakPunt(p) {
     bron.textContent = `${p.bron} ${p.artikel}: “${p.citaat}”`;
   } else if (p.status === 'eigen_toevoeging') {
     bron.className = 'meta eigen';
-    bron.textContent = 'Staat niet in de leidraad — NVHP-aanvulling' + (p.afm ? ', vraag aan de AFM' : '');
+    bron.textContent = 'Staat niet in de leidraad — eigen aanvulling' + (p.afm ? ', vraag aan de AFM' : '');
   } else {
     bron.textContent = 'Geen letterlijk citaat uit de leidraad vastgelegd';
   }
@@ -259,7 +258,7 @@ function ververs() {
 }
 
 function werklijst() {
-  const regels = ['Werklijst zelftoets dossier — NVHP-toetskader bij de AFM-Leidraad Hypotheekadvisering en wet- en regelgeving', ''];
+  const regels = ['Werklijst zelftoets dossier — toetskader van Project Zelftoets bij de AFM-Leidraad Hypotheekadvisering en wet- en regelgeving', ''];
   for (const h of HOOFDSTUKKEN) {
     const open = h.punten.filter(p => !telt(p.id) && stand[p.id] !== 'nvt');
     if (!open.length) continue;
@@ -269,7 +268,7 @@ function werklijst() {
       if (stand[p.id] === 'nee') regels.push('  Nagelopen, niet gevonden.');
       if (p.bewijs) regels.push(`  Verwacht bewijs: ${p.bewijs}`);
       if (stand[p.id] === 'ja') regels.push('  Als aangetroffen aangemerkt, maar zonder citaat — telt niet mee.');
-      if (p.status === 'eigen_toevoeging') regels.push('  (NVHP-aanvulling, staat niet in de leidraad)');
+      if (p.status === 'eigen_toevoeging') regels.push('  (eigen aanvulling, staat niet in de leidraad)');
       else if (p.status === 'strekking') regels.push('  (geen letterlijk citaat uit de leidraad)');
       else if (p.status === 'wet') regels.push(`  (${p.bron} ${p.artikel})`);
     }

@@ -36,7 +36,7 @@ uit op.
 | finrecht.nl | wet- en regelgeving en normen per jaar: Wft, BGfo, Trhk, fiscale wetten, NHG, Kifid | wegwijzer; citeer de wettekst waar de pagina naar verwijst |
 | acception.nl | acceptatie- en productvoorwaarden van de geadviseerde geldverstrekker | voorwaarden van de aanbieder; noem document, versie en pagina |
 | nvhp-syllabus.nl | vakinhoud: recht, fiscaliteit, planning | uitleg van de NVHP, geen norm |
-| hypothecairplanner.nl | thema's van de NVHP en Kifid-uitspraken | uitleg van de NVHP, geen norm |
+| hypothecairplanner.nl | thema's en Kifid-uitspraken | uitleg, geen norm |
 
 Rangorde bij tegenspraak: wet en regeling, dan de voorwaarden van geldverstrekker en NHG,
 dan syllabus en thema's. Benoem de tegenspraak en volg de hoogste bron.
@@ -138,7 +138,7 @@ Volg de volgorde van stap 1. Sluit af met twee lijsten: de aandachtspunten als v
 wat je niet kon toetsen met de reden. Daaronder letterlijk:
 
 > Dit zijn bevindingen voor de adviseur, geen oordeel over het advies of over naleving van
-> wet- en regelgeving. De syllabus en de thema's van de NVHP zijn uitleg, geen norm. Geen
+> wet- en regelgeving. De syllabus en de thema's zijn uitleg, geen norm. Geen
 > dossierstuk: neem dit niet op in het klantdossier en bewaar deze uitkomst nergens.
 
 ## Taal en notatie
