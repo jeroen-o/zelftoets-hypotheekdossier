@@ -1,5 +1,5 @@
 {
- "versie": "0.8",
+ "versie": "0.9",
  "peildatum": "2026-12-30",
  "geldig_tot": "2027-12-31",
  "onderdelen": [
@@ -10,7 +10,7 @@
    "punten": [
     {
      "id": "rol-01",
-     "vraag": "Blijkt uit het dossier dat is geadviseerd wat bij de klantsituatie past, en niet alleen wat de klant wenste of wat de geldverstrekker toestond?",
+     "vraag": "Staat in het adviesrapport welke kenmerken van de klantsituatie tot het advies hebben geleid, naast de wens van de klant en de leenruimte?",
      "soort": "aantoonbaar",
      "bewijs": "adviesrapport",
      "status": "citaat",
@@ -61,7 +61,7 @@
     },
     {
      "id": "km-02",
-     "vraag": "Is de klant duidelijk gemaakt dat een betaalbare hypotheek niet hetzelfde is als het maximale leenbedrag?",
+     "vraag": "Staat in het dossier dat aan de klant is uitgelegd dat een betaalbare hypotheek niet hetzelfde is als het maximale leenbedrag?",
      "soort": "gesprek",
      "bewijs": "",
      "status": "citaat",
@@ -163,12 +163,12 @@
     },
     {
      "id": "ana-04",
-     "vraag": "Kan worden aangetoond dat het advies op correcte wijze tot stand is gekomen?",
+     "vraag": "Bevat het dossier de relevante klantgegevens én de gegevens van het aanbevolen of bemiddelde product?",
      "soort": "aantoonbaar",
      "bewijs": "",
      "status": "citaat",
      "citaat": "op correcte wijze tot stand is gekomen",
-     "notitie": "",
+     "notitie": "Volgens de leidraad (p. 6) toont de adviseur de correcte totstandkoming aan door deze gegevens in het dossier te bewaren. Of het advies correct tot stand kwam, beoordeel je zelf.",
      "afm": false,
      "pagina": 8
     }
@@ -181,12 +181,12 @@
    "punten": [
     {
      "id": "adv-01",
-     "vraag": "Is er een duidelijk en onderbouwd adviesrapport, schriftelijk of digitaal verstrekt?",
+     "vraag": "Is er een adviesrapport waarin staat hoe de adviseur tot het advies is gekomen, en is het schriftelijk of digitaal verstrekt?",
      "soort": "aantoonbaar",
      "bewijs": "",
      "status": "citaat",
      "citaat": "een begrijpelijk en onderbouwd adviesrapport waaruit duidelijk blijkt hoe de adviseur tot zijn advies is gekomen",
-     "notitie": "",
+     "notitie": "Of het rapport begrijpelijk is, beoordeel je zelf; de toets stelt vast dat de onderbouwing erin staat en dat het is verstrekt.",
      "afm": false,
      "pagina": 8
     },
@@ -403,7 +403,7 @@
     },
     {
      "id": "fis-02",
-     "vraag": "Zijn aannames en onzekerheden duidelijk vastgelegd en met de klant besproken waar het verleden niet te achterhalen was?",
+     "vraag": "Zijn de aannames en onzekerheden vastgelegd en met de klant besproken waar het verleden niet te achterhalen was?",
      "soort": "aantoonbaar",
      "bewijs": "",
      "status": "citaat",
@@ -425,7 +425,7 @@
     },
     {
      "id": "fis-04",
-     "vraag": "Is de draagplichtovereenkomst onderzocht en, waar passend, als constructie in het advies betrokken?",
+     "vraag": "Is de draagplichtovereenkomst onderzocht, en staat in het dossier of die als constructie in het advies is betrokken?",
      "soort": "aantoonbaar",
      "bewijs": "",
      "status": "citaat",
@@ -505,12 +505,12 @@
     },
     {
      "id": "le-03",
-     "vraag": "Is bij financiële afhankelijkheid vastgesteld dat beide partners de gevolgen begrijpen, in het bijzonder de partner met de laagste inkomsten?",
+     "vraag": "Staat in het dossier dat de gevolgen van financiële afhankelijkheid met beide partners zijn besproken, in het bijzonder met de partner met de laagste inkomsten?",
      "soort": "gesprek",
      "bewijs": "",
      "status": "citaat",
      "citaat": "in het bijzonder de partner met de laagste inkomsten",
-     "notitie": "",
+     "notitie": "De leidraad spreekt van begrijpen. Of de partners het begrepen, beoordeel je zelf; de toets stelt vast dat het besproken en vastgelegd is.",
      "afm": false,
      "pagina": 24
     },
@@ -660,7 +660,7 @@
     },
     {
      "id": "wet-02",
-     "vraag": "Blijkt dat het advies op die ingewonnen informatie is gebaseerd?",
+     "vraag": "Verwijst het adviesrapport naar de gegevens uit de inventarisatie waarop het advies steunt?",
      "soort": "aantoonbaar",
      "bewijs": "adviesrapport",
      "status": "wet",
@@ -921,7 +921,7 @@
     },
     {
      "id": "nhg-06",
-     "vraag": "Blijkt de marktwaarde uit een taxatie van het juiste soort?",
+     "vraag": "Blijkt de marktwaarde uit een taxatie, en staat in het dossier welk soort taxatie het is?",
      "soort": "aantoonbaar",
      "bewijs": "taxatierapport",
      "status": "wet",
@@ -1067,19 +1067,19 @@
    "punten": [
     {
      "id": "wet-17",
-     "vraag": "Is de informatie die de klant kreeg correct, duidelijk en niet misleidend?",
+     "vraag": "Staat in het dossier welke informatie de klant heeft gekregen, zodat na te gaan is of die correct, duidelijk en niet misleidend was?",
      "soort": "aantoonbaar",
      "bewijs": "verstrekte stukken en berekeningen",
      "status": "wet",
      "citaat": "correct, duidelijk en niet misleidend",
-     "notitie": "",
+     "notitie": "Of de informatie correct en duidelijk was, beoordeel je zelf; de toets stelt alleen vast dat ze in het dossier zit.",
      "afm": false,
      "bron": "Wft",
      "artikel": "art. 4:19 lid 2"
     },
     {
      "id": "wet-18",
-     "vraag": "Kreeg de klant vóór het advies de informatie die nodig is om dienst en product te beoordelen?",
+     "vraag": "Staat in het dossier welke informatie over dienst en product de klant vóór het advies kreeg, met datum?",
      "soort": "aantoonbaar",
      "bewijs": "verstrekte stukken met datum",
      "status": "wet",
@@ -1091,7 +1091,7 @@
     },
     {
      "id": "wet-19",
-     "vraag": "Is de adviseur die het dossier behandelde vakbekwaam?",
+     "vraag": "Is vastgelegd dat de adviseur die het dossier behandelde aan de vakbekwaamheidseisen voldoet?",
      "soort": "aantoonbaar",
      "bewijs": "personeelsdossier, niet het klantdossier",
      "status": "wet",
