@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Handleiding zelftoets hypotheekdossier</title>
+<style>
+:root{
+  --navy:#1b2a6b; --rood:#ac0234; --ink:#14213a; --ink-zacht:#56637a;
+  --papier:#ffffff; --veld:#f3f5f9; --rand:#d9dfe9; --let:#8a5a12; --let-vlak:#fbf0dd;
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:Verdana,Geneva,"DejaVu Sans",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --navy:#a9c1ea; --rood:#f27a98; --ink:#e8ecf4; --ink-zacht:#9eabc0;
+  --papier:#10182a; --veld:#182238; --rand:#2b3852; --let:#e0b065; --let-vlak:#332714;
+  color-scheme:dark;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papier);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{background:#1b2a6b;color:#f0f3fa;border-bottom:4px solid #ac0234;padding-block:1.8rem 1.6rem}
+header .slogan{font-family:var(--serif);font-size:1.05rem;color:#c0cae6;margin:0 0 .5rem}
+header .hart{color:#f44133}
+header h1{font-family:var(--serif);font-weight:400;font-size:clamp(1.6rem,4.5vw,2.2rem);margin:0 0 .5rem;text-wrap:balance}
+header p{margin:0;max-width:60ch;color:#dfe5f5}
+header a{color:#f0f3fa}
+main{padding-block:1.8rem 3rem}
+h2{font-family:var(--serif);font-size:1.25rem;color:var(--navy);margin:2.2rem 0 .6rem;padding-bottom:.3rem;border-bottom:3px solid var(--rood)}
+h3{font-family:var(--serif);font-size:1.02rem;color:var(--navy);margin:1.4rem 0 .3rem}
+p{margin:.5rem 0;max-width:68ch}
+ol,ul{margin:.5rem 0;padding-left:1.3rem;max-width:68ch}
+li{margin:.3rem 0}
+a{color:var(--navy)}
+a:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.inhoud{background:var(--veld);border:1px solid var(--rand);border-radius:4px;padding:.8rem 1.1rem}
+.inhoud ol{margin:0}
+.let-op{border-left:3px solid var(--let);background:var(--let-vlak);padding:.7rem .9rem;border-radius:0 3px 3px 0;margin:1rem 0}
+.let-op p{margin:0}
+.let-op strong{color:var(--let)}
+.tabel{overflow-x:auto;margin:.8rem 0}
+table{border-collapse:collapse;width:100%;font-size:.92em}
+th,td{text-align:left;vertical-align:top;padding:.45rem .6rem;border-bottom:1px solid var(--rand)}
+th{color:var(--ink-zacht);font-weight:700;white-space:nowrap}
+kbd{font-family:var(--sans);font-size:.9em;border:1px solid var(--rand);border-radius:3px;padding:.05rem .35rem;background:var(--veld);white-space:nowrap}
+footer{border-top:1px solid var(--rand);padding-block:1.2rem 2rem;color:var(--ink-zacht);font-size:.85em}
+@media print{header{background:none;color:#000;border-bottom:2px solid #000}header p,header .slogan,header a{color:#000}.inhoud{break-inside:avoid}h2,h3{break-after:avoid}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <p class="slogan">Voor een hypotheek die kl<span class="hart">♥</span>pt</p>
+  <h1>Handleiding zelftoets hypotheekdossier</h1>
+  <p>Hoe je je eigen adviesdossier naloopt, met de hand of in je eigen AI-omgeving. <a href="./">Naar de zelftoets</a></p>
+</div></header>
+
+<div class="wrap"><main>
+
+<div class="inhoud">
+  <ol>
+    <li><a href="#wat">Wat de zelftoets is</a></li>
+    <li><a href="#voor">Voordat je begint</a></li>
+    <li><a href="#hand">Een dossier met de hand nalopen</a></li>
+    <li><a href="#labels">Wat er bij een toetspunt staat</a></li>
+    <li><a href="#reken">De rekencontrole</a></li>
+    <li><a href="#ai">Dezelfde toets in je eigen AI-omgeving</a></li>
+    <li><a href="#advies">De adviestoets</a></li>
+    <li><a href="#uitkomst">Wat je met de uitkomst doet</a></li>
+    <li><a href="#grenzen">Wat de zelftoets niet doet</a></li>
+    <li><a href="#vragen">Veelgestelde vragen</a></li>
+  </ol>
+</div>
+
+<h2 id="wat">1. Wat de zelftoets is</h2>
+<p>Een werklijst waarmee je nagaat of in je adviesdossier terug te vinden is wat de AFM-Leidraad Hypotheekadvisering en de belangrijkste regels vragen. De NVHP levert de toets; jij voert hem uit op je eigen dossier. Er gaat niets naar de NVHP en de pagina bewaart niets.</p>
+<p>De zelftoets heeft drie onderdelen:</p>
+<ul>
+  <li><strong>Deel A</strong> — 50 toetspunten bij de leidraad van april 2026, in de hoofdstukindeling van de leidraad.</li>
+  <li><strong>Deel B</strong> — 36 toetspunten uit de Wft, het BGfo, de Tijdelijke regeling hypothecair krediet, de Wet inkomstenbelasting 2001 en de Voorwaarden en normen van NHG.</li>
+  <li><strong>Rekencontrole</strong> — rekent maandlasten, verhoudingen en de leennorm voor 2027 na.</li>
+</ul>
+<p>Daarnaast staan er twee prompts op de pagina voor wie met een eigen AI-omgeving werkt.</p>
+
+<h2 id="voor">2. Voordat je begint</h2>
+<ul>
+  <li>Leg het volledige dossier klaar: inventarisatie, berekeningen, adviesrapport, verstrekte stukken en correspondentie.</li>
+  <li>Reken op een half uur tot een uur voor een dossier dat je goed kent.</li>
+  <li>De pagina onthoudt niets. Sluit of ververs je het tabblad, dan is alles weg. Kopieer de werklijst voordat je stopt.</li>
+</ul>
+<div class="let-op"><p><strong>Werk je met AI?</strong> Anonimiseer het dossier eerst: namen, adressen, geboortedata, BSN en rekeningnummers eruit. Gebruik alleen een AI-omgeving waarvoor je kantoor afspraken heeft gemaakt over de verwerking van klantgegevens.</p></div>
+
+<h2 id="hand">3. Een dossier met de hand nalopen</h2>
+<ol>
+  <li>Open de <a href="./">zelftoets</a> en loop de toetspunten van boven naar beneden af.</li>
+  <li>Kies bij elk punt één van drie knoppen:
+    <ul>
+      <li><kbd>Aangetroffen</kbd> — het staat in het dossier. Er verschijnt een tekstvak: plak daar de letterlijke passage uit het dossier, met de vindplaats.</li>
+      <li><kbd>Niet aangetroffen</kbd> — je hebt gezocht en het staat er niet.</li>
+      <li><kbd>Niet van toepassing</kbd> — het punt raakt deze klant niet, bijvoorbeeld de punten over oversluiten bij een aankoop of de NHG-punten bij een lening zonder NHG.</li>
+    </ul>
+  </li>
+  <li>Kijk naar de balk bovenaan. Die telt hoeveel punten zijn aangetroffen, hoeveel nog open staan en hoeveel niet van toepassing zijn. Bij elk hoofdstuk staat een eigen telling.</li>
+  <li>Klik aan het eind op <kbd>Kopieer werklijst</kbd>. Je krijgt alle punten die nog open staan, per hoofdstuk, met het verwachte bewijs.</li>
+</ol>
+<div class="let-op"><p><strong>De citaatplicht.</strong> Een punt telt alleen als aangetroffen wanneer je een letterlijk citaat uit het dossier hebt geplakt. Zonder citaat blijft het punt open, en de balk meldt "citaat ontbreekt nog". Weet je zeker dat het geregeld is maar kun je de passage niet vinden, dan is dat precies de bevinding: het staat niet aantoonbaar in het dossier.</p></div>
+
+<h2 id="labels">4. Wat er bij een toetspunt staat</h2>
+<div class="tabel"><table>
+  <tr><th>Regel</th><th>Betekenis</th></tr>
+  <tr><td>Code, zoals <kbd>vw-03</kbd></td><td>De naam van het punt. Dezelfde code staat in de werklijst en in de uitvoer van de AI.</td></tr>
+  <tr><td>Verwacht bewijs</td><td>Het stuk waarin je het antwoord meestal vindt. Soms staat erbij dat het om het kantoor gaat en niet om het klantdossier.</td></tr>
+  <tr><td>Blijkt uit een berekening / het gespreksverslag / moet aantoonbaar vastliggen</td><td>Het soort bewijs dat je zoekt.</td></tr>
+  <tr><td>Leidraad, p. 7: "…"</td><td>Het letterlijke citaat uit de leidraad waar het punt op steunt, met paginanummer.</td></tr>
+  <tr><td>Wft art. 4:23 lid 1: "…"</td><td>Het letterlijke citaat uit de wet, de regeling of de NHG-normen.</td></tr>
+  <tr><td>Staat niet in de leidraad — NVHP-aanvulling</td><td>Een punt dat de NVHP zelf heeft toegevoegd. Het is geen eis van de AFM.</td></tr>
+  <tr><td>Grijze toelichting eronder</td><td>Waar de bron losser of preciezer is dan de vraag, staat dat hier. Lees die regel voordat je een punt als gemist aanmerkt.</td></tr>
+</table></div>
+<p>De leidraad beschrijft elementen uit een goede adviespraktijk. Sommige punten zijn daarin een "kan" of een "goede praktijk", geen verwachting. De toelichting zegt het wanneer dat zo is.</p>
+
+<h2 id="reken">5. De rekencontrole</h2>
+<p>Onder de toetspunten staat een rekenhulp. Vul alleen in wat je wilt controleren en leg de uitkomst naast de cijfers in het adviesrapport.</p>
+<div class="tabel"><table>
+  <tr><th>Je vult in</th><th>Je krijgt</th></tr>
+  <tr><td>Hoofdsom, rente, looptijd</td><td>Bruto maandlast annuïtair en lineair, en de maandlast bij 2 en 3 procentpunt hogere rente</td></tr>
+  <tr><td>Hoofdsom, woningwaarde</td><td>De lening als percentage van de woningwaarde</td></tr>
+  <tr><td>Hoofdsom, toetsinkomen, toetsrente</td><td>De financieringslast per jaar, het financieringslastpercentage voor 2027 en de toegestane last</td></tr>
+  <tr><td>Kosten oversluiten, huidige en nieuwe maandlast</td><td>De besparing per maand en de terugverdientijd</td></tr>
+</table></div>
+<p>Bedragen typ je zonder punten; de pagina zet de scheidingstekens zelf. Laat je de toetsrente leeg, dan rekent de pagina met de gewone rente.</p>
+<div class="let-op"><p><strong>Let op de grenzen.</strong> De leennorm geldt voor 2027 en gaat uit van één lening, zonder vrijstelling voor alleenstaanden, zonder extra ruimte voor het energielabel en zonder andere verplichtingen. Wijkt je uitkomst af van het adviesrapport, zoek dan eerst daar het verschil. De rekencontrole is een rekensom, geen toets van de geldverstrekker.</p></div>
+
+<h2 id="ai">6. Dezelfde toets in je eigen AI-omgeving</h2>
+<p>Je kunt het zoekwerk door een AI laten doen. Die draait bij jou, in de omgeving van je kantoor.</p>
+<ol>
+  <li>Maak in je AI-omgeving een nieuw project of een nieuw gesprek.</li>
+  <li>Klik op de zelftoets op <kbd>Kopieer systeemprompt</kbd> en plak de tekst als instructie.</li>
+  <li>Klik op <kbd>Kopieer toetskader</kbd> en plak dat erbij, of sla het op als bestand in het project.</li>
+  <li>Voeg het geanonimiseerde dossier toe.</li>
+  <li>Vraag: "Loop dit dossier na."</li>
+</ol>
+<p>Je krijgt per hoofdstuk een telling. Bij elk aangetroffen punt staat het citaat uit je dossier met de vindplaats; bij elk gemist punt staat welk bewijs werd verwacht. Onderaan staat de werklijst.</p>
+<p>Controleer de uitkomst altijd zelf. Lees van elk aangetroffen punt het citaat na: bewijst die passage echt wat het punt vraagt? De prompt dwingt het model om bij twijfel "niet aangetroffen" te kiezen, maar jij blijft degene die oordeelt.</p>
+
+<h2 id="advies">7. De adviestoets</h2>
+<p>De tweede prompt gaat een stap verder dan de zelftoets. Die legt het advies dat je hebt gegeven naast het dossier en naast vier bronnen: finrecht.nl, acception.nl, nvhp-syllabus.nl en hypothecairplanner.nl.</p>
+<ol>
+  <li>Gebruik een AI-omgeving die websites kan openen.</li>
+  <li>Klik op <kbd>Kopieer adviestoets-prompt</kbd> en plak de tekst als instructie.</li>
+  <li>Voeg het geanonimiseerde dossier met het adviesrapport toe.</li>
+</ol>
+<p>De uitkomst is per onderdeel van het advies één van drie: <strong>sluit aan</strong>, <strong>aandachtspunt</strong> of <strong>niet kunnen toetsen</strong>. Een aandachtspunt is geformuleerd als een vraag aan jou, met het citaat uit je dossier en de bron erbij.</p>
+<p>Kan de AI een bron niet openen, dan hoort hij dat te melden en dat onderdeel over te slaan. Krijg je een bevinding zonder link en citaat, gebruik die dan niet.</p>
+
+<h2 id="uitkomst">8. Wat je met de uitkomst doet</h2>
+<ul>
+  <li>Gebruik de werklijst om het dossier aan te vullen voordat het advies de deur uitgaat, of om je werkwijze aan te passen.</li>
+  <li>Neem de werklijst en de uitvoer van de AI <strong>niet</strong> op in het klantdossier.</li>
+  <li>Bewaar de uitkomst niet. Wat je herstelt, leg je vast in het dossier zelf; de toets heeft daarna geen functie meer.</li>
+</ul>
+
+<h2 id="grenzen">9. Wat de zelftoets niet doet</h2>
+<ul>
+  <li><strong>Geen cijfer.</strong> Je krijgt een telling per onderdeel. Een cijfer zou een oordeel vastleggen dat later tegen je kan worden gebruikt.</li>
+  <li><strong>Geen oordeel of het advies passend is.</strong> Alles aantreffen is geen garantie; de leidraad is zelf geen uitputtende norm.</li>
+  <li><strong>Geen oordeel over naleving.</strong> Een aangetroffen wetspunt zegt dat het dossier er iets over bevat, niet dat aan de wet is voldaan.</li>
+  <li><strong>Geen volledige wetstoets.</strong> Privacy- en witwasregels, de regels voor het aanbod van de geldverstrekker en de voorwaarden van afzonderlijke geldverstrekkers staan er niet in. Van de fiscale wetgeving is alleen de eigenwoningregeling opgenomen.</li>
+  <li><strong>Geen normen van eerdere jaren.</strong> De leennorm en de NHG-normen zijn die van 2027. Voor een advies uit een eerder jaar gelden andere bedragen.</li>
+</ul>
+
+<h2 id="vragen">10. Veelgestelde vragen</h2>
+<h3>Ziet de NVHP wat ik invul?</h3>
+<p>Nee. De pagina draait in je eigen browser, stuurt niets weg en slaat niets op.</p>
+<h3>Ik was halverwege en mijn invoer is weg.</h3>
+<p>Dat gebeurt bij verversen of sluiten van het tabblad, en dat is zo bedoeld. Kopieer tussentijds de werklijst als je wilt pauzeren.</p>
+<h3>Moet ik alle 86 punten halen?</h3>
+<p>Nee. Veel punten zijn bij een gewoon dossier niet van toepassing, en sommige gaan over het kantoor in plaats van over het klantdossier. Het doel is dat je weet wat open staat en waarom.</p>
+<h3>Een punt vraagt meer dan ik in de leidraad lees.</h3>
+<p>Kijk naar de grijze toelichting onder het punt. Daar staat wanneer de leidraad iets als mogelijkheid of goede praktijk noemt. Het citaat met paginanummer laat je de tekst zelf nalezen.</p>
+<h3>Hoe weet ik of de zelftoets nog actueel is?</h3>
+<p>Onderaan de pagina staan het versienummer en de datum tot wanneer het kader geldig is. Na die datum toont de pagina bovenaan een waarschuwing.</p>
+<h3>Kan ik de zelftoets afdrukken?</h3>
+<p>De werklijst kopieer je naar het klembord en plak je waar je wilt. Deze handleiding kun je wel afdrukken via het menu van je browser.</p>
+
+</main>
+
+<footer>
+  <p>NVHP · Nederlandse Vereniging van Hypothecair Planners · handleiding bij toetskader versie 0.7</p>
+</footer></div>
+
+</body>
+</html>

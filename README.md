@@ -23,6 +23,7 @@ klantgegevens.
 
 | `adviestoets-prompt.md` | tweede prompt: legt het gegeven advies naast het dossier en naast finrecht.nl, acception.nl, nvhp-syllabus.nl en hypothecairplanner.nl; vraagt een AI-omgeving met webtoegang |
 
+| `handleiding.html` | handleiding voor de adviseur: met de hand, met AI, rekencontrole, grenzen |
 | `toetskader.json` | alle toetspunten met bron, citaat en vindplaats; dezelfde gegevens als in de pagina |
 
 ## De drie regels
