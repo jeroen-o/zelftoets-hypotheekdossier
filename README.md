@@ -1,6 +1,6 @@
 # Zelftoets hypotheekdossier
 
-Werklijst waarmee een hypotheekadviseur zijn eigen adviesdossier naloopt. NVHP-toetskader versie 0.4.
+Werklijst waarmee een hypotheekadviseur zijn eigen adviesdossier naloopt. NVHP-toetskader versie 0.5.
 
 - **Deel A — leidraad:** 50 toetspunten bij de herziene AFM-Leidraad Hypotheekadvisering (april 2026),
   in de hoofdstukindeling van de leidraad zelf.
@@ -19,6 +19,8 @@ klantgegevens.
 |---|---|
 | `index.html` | losse pagina met toetspunten, citaatveld per punt en rekencontrole; één bestand, geen build-stap, geen externe bronnen, geen opslag |
 | `systeemprompt.md` | de prompt om dezelfde toets in een eigen AI-omgeving te draaien; het toetskader kopieer je met de knop "Kopieer toetskader" op de pagina |
+
+| `adviestoets-prompt.md` | tweede prompt: legt het gegeven advies naast het dossier en naast finrecht.nl, acception.nl, nvhp-syllabus.nl en hypothecairplanner.nl; vraagt een AI-omgeving met webtoegang |
 
 ## De drie regels
 
