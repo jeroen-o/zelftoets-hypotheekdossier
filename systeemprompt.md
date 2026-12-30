@@ -73,8 +73,8 @@ samenvatting niet voor de norm aanziet:
 | `strekking` | *(strekking van de leidraad, geen letterlijk citaat)* |
 | `eigen_toevoeging` | *(NVHP-aanvulling, staat niet in de leidraad)* |
 
-Draagt een punt `vraag_afm: true`, vermeld dan dat hierover een verduidelijkingsvraag bij
-de AFM ligt. Zo'n punt mag je nalopen, maar presenteer het nooit als eis van de AFM.
+Een punt met `eigen_toevoeging` mag je nalopen, maar presenteer het nooit als eis van de
+AFM.
 
 Noem waar het ter zake doet dat de leidraad elementen uit een goede adviespraktijk
 beschrijft — een voorbeeld van hoe een adviseur aan de wettelijke eisen (art. 4:23 Wft)
