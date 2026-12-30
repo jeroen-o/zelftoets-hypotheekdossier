@@ -1,11 +1,12 @@
 # Zelftoets hypotheekdossier
 
-Werklijst waarmee een hypotheekadviseur zijn eigen adviesdossier naloopt. NVHP-toetskader versie 0.5.
+Werklijst waarmee een hypotheekadviseur zijn eigen adviesdossier naloopt. NVHP-toetskader versie 0.6.
 
 - **Deel A — leidraad:** 50 toetspunten bij de herziene AFM-Leidraad Hypotheekadvisering (april 2026),
   in de hoofdstukindeling van de leidraad zelf.
-- **Deel B — wet- en regelgeving:** 16 toetspunten uit de Wft, het BGfo en de Tijdelijke regeling
-  hypothecair krediet (Trhk).
+- **Deel B — wet- en regelgeving en NHG:** 32 toetspunten uit de Wft, het BGfo, de Tijdelijke regeling
+  hypothecair krediet (Trhk), de Wet inkomstenbelasting 2001 (eigenwoningregeling) en de Voorwaarden
+  en normen 2027-1 van NHG.
 - **Rekencontrole:** maandlast annuïtair en lineair, maandlast bij 2 en 3 procentpunt hogere rente,
   lening ten opzichte van woningwaarde, financieringslast volgens Trhk art. 3 lid 2 en
   terugverdientijd bij oversluiten.
@@ -37,9 +38,12 @@ letterlijk citaat uit een wetsartikel, of de vermelding dat het een NVHP-aanvull
 - **Leidraad:** 47 van de 50 punten dragen een citaat. Die zijn op 30 december 2026 woord voor woord
   gecontroleerd tegen de tekst van de leidraad. Twee punten zijn NVHP-aanvullingen; één punt (`os-07`)
   komt niet uit deze leidraad en is niet gecontroleerd.
-- **Wet- en regelgeving:** alle 16 citaten zijn op 30 december 2026 woord voor woord gecontroleerd
+- **Wet- en regelgeving:** alle wetscitaten zijn op 30 december 2026 woord voor woord gecontroleerd
   tegen de teksten uit de wettenbank: Wft (geldend vanaf 29 september 2026), BGfo (vanaf 30 oktober
-  2026) en Trhk (vanaf 1 januari 2026). Een Trhk-versie voor 2027 stond er op dat moment nog niet in.
+  2026), Trhk (vanaf 1 januari 2026) en Wet IB 2001 (vanaf 21 februari 2026). Versies voor 2027 van
+  de Trhk en de Wet IB stonden er op dat moment nog niet in.
+- **NHG:** de negen citaten zijn op dezelfde dag gecontroleerd tegen de Voorwaarden en normen 2027-1
+  van nhg.nl, met paginanummer.
 
 Of de vraag bij een punt de bron juist weergeeft, blijft een oordeel van de redactie.
 
@@ -48,7 +52,8 @@ Of de vraag bij een punt de bron juist weergeeft, blijft een oordeel van de reda
 - Geen oordeel over naleving van wet- of regelgeving en geen oordeel of een advies passend is.
 - Geen volledige wetstoets: deel B is een selectie. Niet opgenomen zijn onder meer de algemene
   informatieregels (art. 4:19 en 4:20 Wft), de regels voor het aanbod van de geldverstrekker,
-  privacy- en witwasregels, fiscale wetgeving en de voorwaarden van NHG.
+  privacy- en witwasregels en de voorwaarden van afzonderlijke geldverstrekkers. Van de fiscale
+  wetgeving is alleen de eigenwoningregeling opgenomen; dit vervangt geen fiscaal advies.
 - Geen normtoets: de jaarlijkse tabellen met financieringslastpercentages staan er niet in.
-- De Trhk richt zich tot de aanbieder van het krediet, niet tot de adviseur.
+- De Trhk en de NHG-normen richten zich tot de aanbieder van het krediet, niet tot de adviseur.
 - De leidraad beschrijft elementen uit een goede adviespraktijk en is geen uitputtende norm.
