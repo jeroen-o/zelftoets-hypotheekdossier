@@ -1,5 +1,5 @@
 {
- "versie": "0.7",
+ "versie": "0.8",
  "peildatum": "2026-12-30",
  "geldig_tot": "2027-12-31",
  "onderdelen": [
@@ -799,7 +799,7 @@
      "bewijs": "toetsberekening",
      "status": "wet",
      "citaat": "De financieringslast van een hypothecair krediet mag niet hoger zijn dan de toegestane financieringslast.",
-     "notitie": "De toegestane last volgt uit bijlage 1 van de regeling. De tabellen voor 2027 zitten in de rekencontrole hieronder.",
+     "notitie": "De toegestane last volgt uit bijlage 1 van de regeling. De tabellen voor 2027 zitten in de rekencontrole op de zelftoetspagina.",
      "afm": false,
      "bron": "Trhk",
      "artikel": "art. 3 lid 1"
