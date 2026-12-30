@@ -1,15 +1,15 @@
 # Zelftoets hypotheekdossier
 
-Werklijst waarmee een hypotheekadviseur zijn eigen adviesdossier naloopt. NVHP-toetskader versie 0.6.
+Werklijst waarmee een hypotheekadviseur zijn eigen adviesdossier naloopt. NVHP-toetskader versie 0.7.
 
 - **Deel A — leidraad:** 50 toetspunten bij de herziene AFM-Leidraad Hypotheekadvisering (april 2026),
   in de hoofdstukindeling van de leidraad zelf.
-- **Deel B — wet- en regelgeving en NHG:** 32 toetspunten uit de Wft, het BGfo, de Tijdelijke regeling
+- **Deel B — wet- en regelgeving en NHG:** 36 toetspunten uit de Wft, het BGfo, de Tijdelijke regeling
   hypothecair krediet (Trhk), de Wet inkomstenbelasting 2001 (eigenwoningregeling) en de Voorwaarden
   en normen 2027-1 van NHG.
 - **Rekencontrole:** maandlast annuïtair en lineair, maandlast bij 2 en 3 procentpunt hogere rente,
-  lening ten opzichte van woningwaarde, financieringslast volgens Trhk art. 3 lid 2 en
-  terugverdientijd bij oversluiten.
+  lening ten opzichte van woningwaarde, financieringslast volgens Trhk art. 3 lid 2 met het
+  financieringslastpercentage voor 2027, en terugverdientijd bij oversluiten.
 
 De NVHP levert **de toets, niet de toetsdienst**. Er wordt niets geüpload en de NVHP ziet geen
 klantgegevens.
@@ -22,6 +22,8 @@ klantgegevens.
 | `systeemprompt.md` | de prompt om dezelfde toets in een eigen AI-omgeving te draaien; het toetskader kopieer je met de knop "Kopieer toetskader" op de pagina |
 
 | `adviestoets-prompt.md` | tweede prompt: legt het gegeven advies naast het dossier en naast finrecht.nl, acception.nl, nvhp-syllabus.nl en hypothecairplanner.nl; vraagt een AI-omgeving met webtoegang |
+
+| `toetskader.json` | alle toetspunten met bron, citaat en vindplaats; dezelfde gegevens als in de pagina |
 
 ## De drie regels
 
@@ -50,10 +52,12 @@ Of de vraag bij een punt de bron juist weergeeft, blijft een oordeel van de reda
 ## Wat deze toets niet is
 
 - Geen oordeel over naleving van wet- of regelgeving en geen oordeel of een advies passend is.
-- Geen volledige wetstoets: deel B is een selectie. Niet opgenomen zijn onder meer de algemene
-  informatieregels (art. 4:19 en 4:20 Wft), de regels voor het aanbod van de geldverstrekker,
+- Geen volledige wetstoets: deel B is een selectie. Niet opgenomen zijn onder meer
+  de regels voor het aanbod van de geldverstrekker,
   privacy- en witwasregels en de voorwaarden van afzonderlijke geldverstrekkers. Van de fiscale
   wetgeving is alleen de eigenwoningregeling opgenomen; dit vervangt geen fiscaal advies.
-- Geen normtoets: de jaarlijkse tabellen met financieringslastpercentages staan er niet in.
+- Geen volledige leentoets: de rekencontrole kent de tabellen met financieringslastpercentages voor
+  2027 (Staatscourant 2026, 38415, rij voor rij vergeleken met de bijlage van het Nibud), maar
+  verwerkt geen vrijstellingen, gemengde leningen of eerdere jaren.
 - De Trhk en de NHG-normen richten zich tot de aanbieder van het krediet, niet tot de adviseur.
 - De leidraad beschrijft elementen uit een goede adviespraktijk en is geen uitputtende norm.

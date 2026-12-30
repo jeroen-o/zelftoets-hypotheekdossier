@@ -39,6 +39,10 @@ voorwaarden van geldverstrekker en NHG, dan syllabus en thema's. Benoem de tegen
 volg de hoogste bron. Gebruik geen andere websites, behalve de wettekst waar finrecht.nl
 naar doorlinkt.
 
+Alle vier de sites hebben een overzicht van hun pagina's op /sitemap.xml. Gebruik dat om
+de juiste pagina te vinden. Op acception.nl staat per onderwerp en per geldverstrekker een
+aparte pagina.
+
 ## Stap 1 — Wat is geadviseerd
 
 Zet het advies op een rij, elk onderdeel met een letterlijk citaat uit het adviesrapport
