@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Toets je dossier met je eigen AI-omgeving · Zelftoets hypotheekdossier</title>
+<meta name="description" content="Is het dossier compleet? Een systeemprompt en het toetskader voor je eigen AI-omgeving. De AI zoekt, jij oordeelt.">
+<link rel="canonical" href="https://jeroen-o.github.io/zelftoets-hypotheekdossier/ai-toets.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#1b2a6b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:site_name" content="Zelftoets hypotheekdossier">
+<meta property="og:title" content="Toets je dossier met je eigen AI-omgeving">
+<meta property="og:description" content="Is het dossier compleet? Een systeemprompt en het toetskader voor je eigen AI-omgeving. De AI zoekt, jij oordeelt.">
+<meta property="og:url" content="https://jeroen-o.github.io/zelftoets-hypotheekdossier/ai-toets.html">
+<meta property="og:image" content="https://jeroen-o.github.io/zelftoets-hypotheekdossier/deelbeeld.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Zelftoets hypotheekdossier — loop je eigen adviesdossier na. NVHP, voor een hypotheek die klopt.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Toets je dossier met je eigen AI-omgeving">
+<meta name="twitter:description" content="Is het dossier compleet? Een systeemprompt en het toetskader voor je eigen AI-omgeving. De AI zoekt, jij oordeelt.">
+<meta name="twitter:image" content="https://jeroen-o.github.io/zelftoets-hypotheekdossier/deelbeeld.png">
+<link rel="stylesheet" href="stijl.css">
+</head>
+<body>
+
+<div class="hero klein"><div class="wrap">
+  <a href="index.html"><img class="logo" alt="NVHP — Nederlandse Vereniging van Hypothecair Planners. Voor een hypotheek die klopt" width="480" height="321" src="logo.webp"></a>
+  <div class="tekst">
+  <p class="eyebrow">Voor een hypotheek die kl<span class="hart">♥</span>pt</p>
+  <h1>Toets je dossier met je eigen AI-omgeving</h1>
+  <p>Is het dossier compleet? Een systeemprompt en het toetskader voor je eigen AI-omgeving. De AI zoekt, jij oordeelt.</p>
+  </div>
+</div></div>
+<nav class="nav" aria-label="Pagina's"><div class="wrap"><ul><li><a href="index.html">Home</a></li><li><a href="handtoets.html">Handmatige toets</a></li><li><a href="ai-toets.html" aria-current="page">AI-toets</a></li><li><a href="adviestoets.html">Adviestoets</a></li><li><a href="leidraad.html">Leidraad</a></li><li><a href="vragen-afm.html">Vragen AFM</a></li><li><a href="urenraming.html">Urenraming</a></li><li><a href="ai-afm.html">AFM over AI</a></li><li><a href="handleiding.html">Handleiding</a></li></ul></div></nav>
+
+<div class="wrap"><main class="tekst">
+  <div class="let-op" id="verlopen" hidden>
+    <p><strong>Dit toetskader is verlopen.</strong> Het was geldig tot 31 december 2027. Normen, tabellen en citaten kunnen sindsdien zijn gewijzigd. Gebruik deze versie niet meer en vraag de NVHP om de actuele.</p>
+  </div>
+<p>Je laat het zoekwerk doen door een AI in je eigen omgeving. De AI loopt dezelfde 86 toetspunten na als de <a href="handtoets.html">handmatige toets</a> en zegt per punt of het in het dossier terug te vinden is, met het citaat erbij. De vraag die dit beantwoordt: <strong>is het dossier compleet?</strong> Of het advies inhoudelijk klopt, toets je met de <a href="adviestoets.html">adviestoets</a>.</p>
+
+<div class="let-op"><p><strong>Eerst anonimiseren.</strong> Haal namen, adressen, geboortedata, BSN en rekeningnummers van de klant uit het dossier. Gebruik alleen een AI-omgeving waarvoor je kantoor afspraken heeft gemaakt over de verwerking van klantgegevens. Het dossier blijft bij jou; de NVHP ziet niets.</p></div>
+
+<h2>Zo werkt het</h2>
+<ol>
+  <li>Maak in je AI-omgeving een nieuw project of een nieuw gesprek.</li>
+  <li>Kopieer de systeemprompt en plak die als instructie.</li>
+  <li>Kopieer het toetskader en plak dat erbij, of sla het op als bestand in het project.</li>
+  <li>Voeg het geanonimiseerde dossier toe en vraag: "Loop dit dossier na."</li>
+</ol>
+<div class="kaart">
+  <div class="knoppen">
+    <button class="knop" id="kopieer-prompt" type="button">Kopieer systeemprompt</button>
+    <button class="knop leeg" id="kopieer-kader" type="button">Kopieer toetskader</button>
+  </div>
+  <p id="melding" style="font-size:.82rem;color:var(--ja);font-weight:500" hidden></p>
+  <details>
+    <summary>Systeemprompt lezen</summary>
+    <pre id="prompt-tekst"></pre>
+  </details>
+</div>
+
+<h2>Wat je terugkrijgt</h2>
+<ul>
+  <li>Per hoofdstuk een telling, bijvoorbeeld "3 van 5 aangetroffen". Geen cijfer.</li>
+  <li>Bij elk aangetroffen punt het letterlijke citaat uit je dossier met de vindplaats.</li>
+  <li>Bij elk gemist punt het verwachte bewijs en de bron: het citaat uit de leidraad, de wet of de NHG-normen.</li>
+  <li>Een melding als het dossier iets anders noemt dan het kader, zoals een verouderd bedrag.</li>
+  <li>Onderaan de werklijst en een aparte lijst met punten die je bij het kantoor naloopt, zoals vakbekwaamheid en bewaarbeleid.</li>
+</ul>
+
+<h2>Controleer de uitkomst zelf</h2>
+<p>Lees van elk aangetroffen punt het citaat na: bewijst die passage wat het punt vraagt? De prompt dwingt de AI om bij twijfel "niet aangetroffen" te kiezen, maar jij blijft degene die oordeelt.</p>
+<div class="let-op"><p><strong>Aangetroffen is niet hetzelfde als juist.</strong> De AI stelt vast dat iets in het dossier staat, niet dat het klopt. Een zin met een verkeerde fiscale aanname telt ook als aangetroffen. Rekenen doe je met de <a href="handtoets.html#rekenhulp">rekencontrole</a>; de inhoud toets je met de <a href="adviestoets.html">adviestoets</a>.</p></div>
+
+<h2>Wat de proef liet zien</h2>
+<p>De prompt is op 30 december 2026 gedraaid op een fictief dossier met aangebrachte gaten. Alle citaten stonden woordelijk in het dossier en de aangebrachte gaten kwamen op de werklijst. Een rekenfout in de maandlast vond de AI niet: narekenen is hem verboden. De proef is gedaan met één AI-model en één dossier; in jouw omgeving kan de uitkomst afwijken.</p>
+<p class="klein-tekst">Neem de uitkomst niet op in het klantdossier en bewaar hem niet. Zie ook wat de AFM schrijft over <a href="ai-afm.html">AI in de financiële dienstverlening</a>.</p>
+</main>
+
+<footer>
+  <p><span class="slogan">NVHP · Voor een hypotheek die kl<span class="hart">♥</span>pt</span> · toetskader versie 1.0, geldig tot 31 december 2027 · <a href="handleiding.html">Handleiding</a></p>
+  <p>Deze site bewaart niets en verstuurt niets. Geen advies en geen oordeel over naleving van wet- of regelgeving.</p>
+</footer></div>
+<script src="kader.js"></script>
+<script>
+document.getElementById('prompt-tekst').textContent = PROMPT;
+document.getElementById('kopieer-prompt').addEventListener('click', () => kopieer(PROMPT, 'Systeemprompt'));
+document.getElementById('kopieer-kader').addEventListener('click', () => kopieer(kaderTekst(), 'Toetskader'));
+document.getElementById('verlopen').hidden = new Date().toISOString().slice(0, 10) <= GELDIG_TOT;
+</script>
+</body>
+</html>

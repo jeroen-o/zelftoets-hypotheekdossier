@@ -1,64 +1,52 @@
 # Zelftoets hypotheekdossier
 
-Werklijst waarmee een hypotheekadviseur zijn eigen adviesdossier naloopt. NVHP-toetskader versie 0.9.
+Site waarmee een hypotheekadviseur zijn eigen adviesdossier naloopt. NVHP-toetskader versie 1.0,
+peildatum 30 december 2026, geldig tot 31 december 2027.
 
-- **Deel A — leidraad:** 50 toetspunten bij de herziene AFM-Leidraad Hypotheekadvisering (april 2026),
-  in de hoofdstukindeling van de leidraad zelf.
-- **Deel B — wet- en regelgeving en NHG:** 36 toetspunten uit de Wft, het BGfo, de Tijdelijke regeling
-  hypothecair krediet (Trhk), de Wet inkomstenbelasting 2001 (eigenwoningregeling) en de Voorwaarden
-  en normen 2027-1 van NHG.
-- **Rekencontrole:** maandlast annuïtair en lineair, maandlast bij 2 en 3 procentpunt hogere rente,
-  lening ten opzichte van woningwaarde, financieringslast volgens Trhk art. 3 lid 2 met het
-  financieringslastpercentage voor 2027, en terugverdientijd bij oversluiten.
+Live: https://jeroen-o.github.io/zelftoets-hypotheekdossier/
 
-De NVHP levert **de toets, niet de toetsdienst**. Er wordt niets geüpload en de NVHP ziet geen
-klantgegevens.
+## Pagina's
 
-## Bestanden
-
-| Bestand | Wat het is |
+| Bestand | Inhoud |
 |---|---|
-| `index.html` | losse pagina met toetspunten, citaatveld per punt en rekencontrole; één bestand, geen build-stap, geen externe bronnen, geen opslag |
-| `systeemprompt.md` | de prompt om dezelfde toets in een eigen AI-omgeving te draaien; het toetskader kopieer je met de knop "Kopieer toetskader" op de pagina |
+| `index.html` | home: wat de site doet en waar je begint |
+| `handtoets.html` | A. handmatige toets: 86 toetspunten en de rekencontrole |
+| `ai-toets.html` | B. systeemprompt en toetskader voor je eigen AI-omgeving: is het dossier compleet? |
+| `adviestoets.html` | C. adviestoets-prompt: klopt het advies met dossier en bronnen? |
+| `leidraad.html` | volledige tekst van de AFM-Leidraad Hypotheekadvisering (april 2026), met paginamarkering |
+| `leidraad-hypotheekadvisering-2026.pdf` | de originele PDF van de AFM |
+| `vragen-afm.html` | vier open punten in de leidraad, als vraag aan de AFM |
+| `urenraming.html` | urenraming van een volledig adviestraject |
+| `ai-afm.html` | het AFM-rapport over AI (december 2026), vertaald naar hypotheekadvies |
+| `handleiding.html` | handleiding voor de adviseur |
 
-| `adviestoets-prompt.md` | tweede prompt: legt het gegeven advies naast het dossier en naast finrecht.nl, acception.nl, nvhp-syllabus.nl en hypothecairplanner.nl; vraagt een AI-omgeving met webtoegang |
+## Gedeelde bestanden
 
-| `handleiding.html` | handleiding voor de adviseur: met de hand, met AI, rekencontrole, grenzen |
-| `toetskader.json` | alle toetspunten met bron, citaat en vindplaats; dezelfde gegevens als in de pagina |
+| Bestand | Inhoud |
+|---|---|
+| `stijl.css` | opmaak in NVHP-stijl |
+| `kader.js` | toetskader, beide prompts en de normtabellen 2027; gebruikt door de drie toetspagina's |
+| `toetskader.json` | dezelfde toetspunten als leesbaar bestand |
+| `systeemprompt.md`, `adviestoets-prompt.md` | de prompts als losse tekst |
+| `logo.webp`, `favicon.ico`, `favicon-32.png`, `apple-touch-icon.png`, `deelbeeld.png` | logo, pictogram en afbeelding bij delen |
 
-## De drie regels
+Geen build-stap, geen externe scripts of lettertypen, geen opslag. De pagina's werken ook vanaf schijf.
 
-- **Citaatplicht.** Een punt telt alleen als aangetroffen met een letterlijk citaat uit het dossier.
-- **Geen cijfer.** Per onderdeel een telling, geen score.
-- **Niets bewaren.** De pagina gebruikt geen `localStorage` en geen server; alles verdwijnt bij vernieuwen.
-  De uitkomst is een werklijst, geen dossierstuk.
+## De regels van de toets
+
+- **Citaatplicht:** een punt telt alleen als aangetroffen met een letterlijk citaat uit het dossier.
+- **Geen cijfer:** per onderdeel een telling en een werklijst.
+- **Niets bewaren:** de site slaat niets op en verstuurt niets.
+- **Geen oordeel:** niet over passendheid van het advies en niet over naleving van wet- of regelgeving.
 
 ## Status van de inhoud
 
-Bij elk toetspunt staat de bron: een letterlijk citaat uit de leidraad met paginanummer, een
-letterlijk citaat uit een wetsartikel, of de vermelding dat het een NVHP-aanvulling is.
-
-- **Leidraad:** 47 van de 50 punten dragen een citaat. Die zijn op 30 december 2026 woord voor woord
-  gecontroleerd tegen de tekst van de leidraad. Twee punten zijn NVHP-aanvullingen; één punt (`os-07`)
-  komt niet uit deze leidraad en is niet gecontroleerd.
-- **Wet- en regelgeving:** alle wetscitaten zijn op 30 december 2026 woord voor woord gecontroleerd
-  tegen de teksten uit de wettenbank: Wft (geldend vanaf 29 september 2026), BGfo (vanaf 30 oktober
-  2026), Trhk (vanaf 1 januari 2026) en Wet IB 2001 (vanaf 21 februari 2026). Versies voor 2027 van
-  de Trhk en de Wet IB stonden er op dat moment nog niet in.
-- **NHG:** de negen citaten zijn op dezelfde dag gecontroleerd tegen de Voorwaarden en normen 2027-1
-  van nhg.nl, met paginanummer.
-
-Of de vraag bij een punt de bron juist weergeeft, blijft een oordeel van de redactie.
-
-## Wat deze toets niet is
-
-- Geen oordeel over naleving van wet- of regelgeving en geen oordeel of een advies passend is.
-- Geen volledige wetstoets: deel B is een selectie. Niet opgenomen zijn onder meer
-  de regels voor het aanbod van de geldverstrekker,
-  privacy- en witwasregels en de voorwaarden van afzonderlijke geldverstrekkers. Van de fiscale
-  wetgeving is alleen de eigenwoningregeling opgenomen; dit vervangt geen fiscaal advies.
-- Geen volledige leentoets: de rekencontrole kent de tabellen met financieringslastpercentages voor
-  2027 (Staatscourant 2026, 38415, rij voor rij vergeleken met de bijlage van het Nibud), maar
-  verwerkt geen vrijstellingen, gemengde leningen of eerdere jaren.
-- De Trhk en de NHG-normen richten zich tot de aanbieder van het krediet, niet tot de adviseur.
-- De leidraad beschrijft elementen uit een goede adviespraktijk en is geen uitputtende norm.
+- Deel A: 50 toetspunten bij de leidraad; 47 met letterlijk citaat en paginanummer, 1 op strekking
+  (`os-07`, bron niet gecontroleerd) en 2 NVHP-aanvullingen (`le-07`, `os-06`).
+- Deel B: 36 toetspunten uit Wft, BGfo, Trhk, Wet IB 2001 en NHG Voorwaarden en normen 2027-1, elk met
+  letterlijk citaat. Een selectie, geen volledige wetstoets.
+- Rekencontrole: financieringslastpercentages 2027 uit Staatscourant 2026, 38415. Geen vrijstellingen,
+  gemengde leningen of eerdere jaren.
+- De leidraadtekst is uit de PDF omgezet en woord voor woord met de PDF vergeleken. © AFM 2026; de PDF is leidend.
+- De prompts zijn op 30 december 2026 getest op één fictief dossier met één AI-model.
+- De vertaling van het AFM-rapport over AI naar hypotheekadvies is een lezing van de NVHP, geen norm van de AFM.

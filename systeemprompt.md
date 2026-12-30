@@ -3,7 +3,7 @@ id: zelftoets-systeemprompt
 titel: Systeemprompt zelftoets dossier
 status: interpretatie
 bron: NVHP
-versie: "0.9"
+versie: "1.0"
 peildatum: 2026-12-30
 geldig_van: 2026-12-30
 geldig_tot: 2027-12-31
