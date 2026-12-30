@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Zelftoets hypotheekdossier</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+body{margin:0}
+[hidden]{display:none!important}
+
+/* Layout: één werkkolom, kleverige telling bovenin, hoofdstukken van de leidraad als secties */
+:root{
+  --navy:#234765; --navy-zacht:#35617f; --ink:#16212b; --ink-zacht:#5a6a78;
+  --papier:#ffffff; --veld:#f4f6f8; --rand:#dde3e9;
+  --ja:#1f6b4a; --ja-vlak:#e8f2ed; --nee:#8a5a12; --nee-vlak:#fbf0dd; --nvt:#6b7884;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --navy:#9dc3dd; --navy-zacht:#7ba6c4; --ink:#e7edf2; --ink-zacht:#9aabb8;
+  --papier:#131a21; --veld:#1b242d; --rand:#2d3a45;
+  --ja:#7cc9a3; --ja-vlak:#173025; --nee:#e0b065; --nee-vlak:#332714; --nvt:#8c99a5;
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --navy:#9dc3dd; --navy-zacht:#7ba6c4; --ink:#e7edf2; --ink-zacht:#9aabb8;
+  --papier:#131a21; --veld:#1b242d; --rand:#2d3a45;
+  --ja:#7cc9a3; --ja-vlak:#173025; --nee:#e0b065; --nee-vlak:#332714; --nvt:#8c99a5;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--papier);color:var(--ink);font-family:var(--sans);line-height:1.55;font-size:15px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--navy)}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.hero{background:var(--navy);color:#fff;margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.4rem);padding-bottom:2rem}
+:root[data-theme="dark"] .hero,:root:not([data-theme="light"]) .hero{color:#0e1419}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]) .hero{color:#fff}}
+.hero h1{font-family:var(--serif);font-size:clamp(1.7rem,4.5vw,2.3rem);font-weight:600;margin:0 0 .4rem;text-wrap:balance;letter-spacing:-.01em}
+.hero p{margin:0;max-width:56ch;opacity:.88;font-size:.95rem}
+.eyebrow{font-size:.7rem;letter-spacing:.11em;text-transform:uppercase;font-weight:600;opacity:.75;margin:0 0 .7rem}
+.teller{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--veld);border-bottom:1px solid var(--rand)}
+.teller-rij{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;align-items:baseline;padding-block:.7rem}
+.teller b{font-family:var(--serif);font-size:1.35rem;font-variant-numeric:tabular-nums;color:var(--navy);font-weight:600}
+.teller span{font-size:.82rem;color:var(--ink-zacht)}
+main{padding-block:1.8rem 3rem;display:flex;flex-direction:column;gap:2rem}
+section{display:flex;flex-direction:column;gap:.9rem}
+h2{font-family:var(--serif);font-size:1.18rem;font-weight:600;margin:0;display:flex;flex-wrap:wrap;gap:.5rem;align-items:baseline;color:var(--navy)}
+h2 .nr{font-variant-numeric:tabular-nums;font-size:.8rem;font-family:var(--sans);font-weight:600;color:var(--ink-zacht)}
+h2 .stand{margin-left:auto;font-family:var(--sans);font-size:.78rem;font-weight:500;color:var(--ink-zacht);font-variant-numeric:tabular-nums}
+.hint{margin:0;font-size:.85rem;color:var(--ink-zacht);max-width:68ch;border-left:2px solid var(--rand);padding-left:.8rem}
+.punt{border:1px solid var(--rand);border-radius:4px;padding:.85rem .95rem;display:flex;flex-direction:column;gap:.6rem;min-width:0}
+.punt[data-stand="ja"]{border-color:var(--ja);background:var(--ja-vlak)}
+.punt[data-stand="nee"]{border-color:var(--nee);background:var(--nee-vlak)}
+.punt[data-stand="open"]{border-style:dashed}
+.punt[data-stand="nvt"]{opacity:.62}
+.kop{display:flex;gap:.7rem;align-items:flex-start;min-width:0}
+.kode{font-size:.7rem;font-weight:600;letter-spacing:.04em;color:var(--ink-zacht);background:var(--veld);border:1px solid var(--rand);border-radius:3px;padding:.12rem .38rem;flex:none;margin-top:.15rem}
+.vraag{margin:0;min-width:0}
+.meta{margin:.25rem 0 0;font-size:.78rem;color:var(--ink-zacht)}
+.vlag{font-style:italic}
+.eigen{color:var(--nee);font-weight:500}
+.keuze{display:flex;flex-wrap:wrap;gap:.4rem}
+.keuze button{font:inherit;font-size:.82rem;padding:.3rem .7rem;border:1px solid var(--rand);background:var(--papier);color:var(--ink-zacht);border-radius:3px;cursor:pointer}
+.keuze button:hover{border-color:var(--navy-zacht);color:var(--ink)}
+.keuze button:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.keuze button[aria-pressed="true"]{font-weight:600;color:#fff;border-color:transparent}
+.keuze button[data-k="ja"][aria-pressed="true"]{background:var(--ja)}
+.keuze button[data-k="nee"][aria-pressed="true"]{background:var(--nee)}
+.keuze button[data-k="nvt"][aria-pressed="true"]{background:var(--nvt)}
+:root[data-theme="dark"] .keuze button[aria-pressed="true"],:root:not([data-theme="light"]) .keuze button[aria-pressed="true"]{color:#0e1419}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]) .keuze button[aria-pressed="true"]{color:#fff}}
+label{display:block;font-size:.78rem;font-weight:500;color:var(--ink-zacht);margin-bottom:.25rem}
+textarea{width:100%;font:inherit;font-size:.86rem;padding:.5rem .6rem;border:1px solid var(--rand);border-radius:3px;background:var(--papier);color:var(--ink);resize:vertical;min-height:3.6rem}
+textarea:focus-visible{outline:2px solid var(--navy);outline-offset:1px}
+.waarschuw{font-size:.78rem;color:var(--nee);font-weight:500;margin:.3rem 0 0}
+.kaart{border:1px solid var(--rand);border-radius:4px;padding:1rem 1.1rem;background:var(--veld);display:flex;flex-direction:column;gap:.7rem}
+.kaart h3{font-family:var(--serif);font-size:1rem;margin:0;font-weight:600}
+.kaart p{margin:0;font-size:.88rem;max-width:68ch}
+.kaart ul{margin:0;padding-left:1.1rem;font-size:.88rem;display:flex;flex-direction:column;gap:.3rem}
+.knoppen{display:flex;flex-wrap:wrap;gap:.5rem}
+.knop{font:inherit;font-size:.85rem;font-weight:500;padding:.45rem .9rem;border-radius:3px;border:1px solid var(--navy);background:var(--navy);color:var(--papier);cursor:pointer}
+.knop.leeg{background:transparent;color:var(--navy)}
+.knop:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+details{border:1px solid var(--rand);border-radius:4px;background:var(--veld)}
+summary{cursor:pointer;padding:.7rem .9rem;font-weight:500;font-size:.9rem}
+summary:focus-visible{outline:2px solid var(--navy);outline-offset:-2px}
+pre{margin:0;padding:.9rem;overflow-x:auto;font-size:.78rem;line-height:1.5;border-top:1px solid var(--rand);white-space:pre-wrap;word-break:break-word}
+.let-op{border-left:3px solid var(--nee);background:var(--nee-vlak);padding:.8rem .9rem;border-radius:0 3px 3px 0}
+.let-op p{margin:0;font-size:.86rem;max-width:68ch}
+.let-op strong{color:var(--nee)}
+footer{border-top:1px solid var(--rand);padding-block:1.4rem 2rem;font-size:.8rem;color:var(--ink-zacht)}
+footer p{margin:0 0 .5rem;max-width:68ch}
+@media (prefers-reduced-motion:no-preference){.punt{transition:background .15s,border-color .15s}}
+</style>
+</head>
+<body>
+
+<div class="hero"><div class="wrap">
+  <p class="eyebrow">NVHP · toetskader</p>
+  <h1>Zelftoets hypotheekdossier</h1>
+  <p>50 toetspunten bij de herziene AFM-Leidraad Hypotheekadvisering, in de hoofdstukindeling van de leidraad zelf. Je loopt je eigen dossier na — hier of in je eigen AI-omgeving. Er wordt niets verstuurd en niets bewaard.</p>
+</div></div>
+
+<div class="teller"><div class="wrap"><div class="teller-rij">
+  <span><b id="t-ja">0</b> aangetroffen</span>
+  <span><b id="t-nee">50</b> nog open</span>
+  <span><b id="t-nvt">0</b> n.v.t.</span>
+  <span id="t-mist"></span>
+</div></div></div>
+
+<div class="wrap"><main>
+
+  <div class="let-op">
+    <p><strong>Lees dit eerst.</strong> Een punt telt pas als aangetroffen wanneer je een letterlijk citaat uit het dossier kunt plakken. Lukt dat niet, dan staat het punt nog open — ook als je zeker weet dat het ergens geregeld is. Die bewijslast is het hele idee: zonder citaat gokt een lezer, en een mens net zo goed als een model.</p>
+  </div>
+
+  <section id="kader"></section>
+
+  <div class="kaart">
+    <h3>Dezelfde toets in je eigen AI-omgeving</h3>
+    <p>Wil je dit niet met de hand doen, zet dan de systeemprompt hieronder in je eigen AI-project samen met het toetskader, en plak daarna het dossier erin. Het dossier blijft bij jou; de NVHP ziet geen klantgegevens.</p>
+    <div class="knoppen">
+      <button class="knop" id="kopieer-prompt" type="button">Kopieer systeemprompt</button>
+      <button class="knop leeg" id="kopieer-lijst" type="button">Kopieer werklijst</button>
+      <button class="knop leeg" id="wis" type="button">Begin opnieuw</button>
+    </div>
+    <p id="melding" style="font-size:.82rem;color:var(--ja);font-weight:500" hidden></p>
+    <details>
+      <summary>Systeemprompt lezen</summary>
+      <pre id="prompt-tekst"></pre>
+    </details>
+  </div>
+
+  <div class="kaart">
+    <h3>Wat deze toets niet doet</h3>
+    <ul>
+      <li><strong>Geen cijfer.</strong> Per onderdeel een telling, geen score. Een cijfer legt een oordeel vast dat bij Kifid of een AFM-onderzoek tegen je kan werken: het toont niet alleen dat er iets ontbrak, maar ook dat je het wist.</li>
+      <li><strong>Geen oordeel of het advies passend is.</strong> De leidraad beschrijft elementen uit een goede adviespraktijk — een voorbeeld van hoe je aan art. 4:23 Wft kunt voldoen, geen uitputtende norm. Alles afvinken is geen garantie.</li>
+      <li><strong>Geen dossierstuk.</strong> Neem de uitkomst niet op in het klantdossier.</li>
+      <li><strong>Buiten de leidraad vallen</strong> informatieverstrekking (art. 4:19 en 4:20 Wft), het bemiddelingstraject na het advies en nazorg in detail. Die punten staan hier dus niet in.</li>
+      <li><strong>Twee punten staan niet in de leidraad</strong> maar wel in de praktijk: ontslag hoofdelijke aansprakelijkheid en het afwegen van alternatieven bij oversluiten. Ze zijn als NVHP-aanvulling gemarkeerd en liggen als vraag bij de AFM.</li>
+    </ul>
+  </div>
+
+</main>
+
+<footer>
+  <p>Bij elk punt staat waar het vandaan komt: een letterlijk citaat uit de leidraad, de strekking ervan, of een NVHP-aanvulling die niet in de leidraad voorkomt. De citaten zijn nog eenmalig door de redactie naast het origineel te leggen.</p>
+  <p>Deze pagina bewaart niets: alles wat je invult staat alleen in dit tabblad en verdwijnt bij vernieuwen. Dat is opzet, geen beperking.</p>
+  <p>NVHP · Voor een hypotheek die kl♥pt · toetskader versie 0.2, geldig tot 31 december 2027</p>
+</footer></div>
+
+<script>
+const KADER = [{"nummer": "2", "naam": "De rol van de adviseur", "toelichting": "", "punten": [{"id": "rol-01", "vraag": "Blijkt uit het dossier dat is geadviseerd wat bij de klantsituatie past, en niet alleen wat de klant wenste of wat de geldverstrekker toestond?", "soort": "aantoonbaar", "bewijs": "adviesrapport", "status": "strekking", "citaat": "", "notitie": "", "afm": false}, {"id": "rol-02", "vraag": "Zijn tegenstrijdigheden in de antwoorden van de klant uitgevraagd en vastgelegd?", "soort": "gesprek", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}, {"id": "rol-03", "vraag": "Worden adviezen periodiek getoetst door collega's of auditors?", "soort": "aantoonbaar", "bewijs": "kwaliteitsproces van het kantoor, niet het klantdossier", "status": "citaat", "citaat": "periodiek adviezen te laten toetsen door collega's of auditors", "notitie": "", "afm": false}]}, {"nummer": "3.1", "naam": "Adviestraject — Kennismaking", "toelichting": "", "punten": [{"id": "km-01", "vraag": "Is vastgelegd waarover wel en waarover niet is geadviseerd?", "soort": "aantoonbaar", "bewijs": "dienstenwijzer, vergelijkingskaart, adviesrapport", "status": "citaat", "citaat": "waarover je wel en waarover je niet adviseert", "notitie": "", "afm": false}, {"id": "km-02", "vraag": "Is de klant duidelijk gemaakt dat een betaalbare hypotheek niet hetzelfde is als het maximale leenbedrag?", "soort": "gesprek", "bewijs": "", "status": "citaat", "citaat": "betaalbare hypotheeklening niet per definitie gelijkstaat aan het maximale leenbedrag", "notitie": "", "afm": false}, {"id": "km-03", "vraag": "Is de klant gewaarschuwd voor wensen die financieel niet haalbaar zijn?", "soort": "gesprek", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}]}, {"nummer": "3.2", "naam": "Adviestraject — Inventarisatie", "toelichting": "", "punten": [{"id": "inv-01", "vraag": "Zijn kennis en ervaring van de klant met hypotheken uitgevraagd en vastgelegd?", "soort": "aantoonbaar", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}, {"id": "inv-02", "vraag": "Is mondeling verstrekte informatie geverifieerd, met doorvragen of met documenten?", "soort": "aantoonbaar", "bewijs": "onderliggende stukken in het dossier", "status": "strekking", "citaat": "", "notitie": "", "afm": false}, {"id": "inv-03", "vraag": "Zijn bestaande voorzieningen en toekomstige uitkeringen in beeld gebracht?", "soort": "aantoonbaar", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}]}, {"nummer": "3.3", "naam": "Adviestraject — Analyse", "toelichting": "", "punten": [{"id": "ana-01", "vraag": "Zijn scenario's doorgerekend voor pensionering, eerder stoppen met werken, arbeidsongeschiktheid en overlijden?", "soort": "berekening", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "De leidraad vraagt dit ook wanneer pensionering meer dan tien jaar weg is.", "afm": false}, {"id": "ana-02", "vraag": "Is wat de scenario's betekenen vastgelegd in het adviesrapport?", "soort": "aantoonbaar", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}, {"id": "ana-03", "vraag": "Zijn de berekeningen gedocumenteerd in het klantdossier?", "soort": "aantoonbaar", "bewijs": "", "status": "citaat", "citaat": "waar nodig de berekeningen in het klantdossier", "notitie": "Let op het voorbehoud \"waar nodig\". Versie 0.1 van dit kader citeerde hier de leidraad uit 2011 (\"Deze berekeningen moeten reproduceerbaar te zijn\") en stelde de eis daarmee strenger dan de herziene tekst doet.", "afm": false}, {"id": "ana-04", "vraag": "Kan worden aangetoond dat het advies op correcte wijze tot stand is gekomen?", "soort": "aantoonbaar", "bewijs": "", "status": "citaat", "citaat": "op correcte wijze tot stand is gekomen", "notitie": "", "afm": false}]}, {"nummer": "3.4", "naam": "Adviestraject — Advies en adviesrapport", "toelichting": "", "punten": [{"id": "adv-01", "vraag": "Is er een duidelijk en onderbouwd adviesrapport, schriftelijk of digitaal verstrekt?", "soort": "aantoonbaar", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}, {"id": "adv-02", "vraag": "Is het advies met onderbouwing gedeeld vóórdat de bemiddeling begon?", "soort": "aantoonbaar", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}, {"id": "adv-03", "vraag": "Is een afwijking van het advies door de klant vastgelegd in dossier én rapport, met de reden van de klant?", "soort": "aantoonbaar", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}, {"id": "adv-04", "vraag": "Zijn de risico's van die afwijkende keuze aan de klant uitgelegd?", "soort": "gesprek", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}]}, {"nummer": "3.5", "naam": "Adviestraject — Nazorg", "toelichting": "", "punten": [{"id": "naz-01", "vraag": "Zijn bij aanvang afspraken gemaakt over de omvang van de nazorg en een eventuele vergoeding?", "soort": "aantoonbaar", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "De AFM noemt nazorg een goede praktijk, geen wettelijke verplichting. Verdere uitwerking valt buiten de reikwijdte van deze leidraad.", "afm": false}]}, {"nummer": "4", "naam": "Verantwoorde woonlasten", "toelichting": "Hypotheeklasten en woonlasten zijn niet uitwisselbaar. Woonlasten omvatten ook energielasten, belastingen, onderhoud, opstalverzekering en eventueel erfpacht. Voldoen aan de leennormen van de geldverstrekker is op zichzelf niet genoeg.", "punten": [{"id": "vw-01", "vraag": "Zijn naast de hypotheeklasten ook de overige woonlasten in beeld gebracht — energie, belastingen, onderhoud, opstalverzekering en eventueel erfpacht?", "soort": "berekening", "bewijs": "woonlastenoverzicht in het dossier", "status": "citaat", "citaat": "niet alleen om de rente en aflossing van de hypotheek (de hypotheeklasten)", "notitie": "", "afm": false}, {"id": "vw-02", "vraag": "Is beoordeeld of de inkomsten stabiel zijn, voor zover dat zich nu laat aanzien?", "soort": "berekening", "bewijs": "", "status": "citaat", "citaat": "voor zover dat zich nu laat aanzien", "notitie": "", "afm": false}, {"id": "vw-03", "vraag": "Is de betaalbaarheid onderzocht voor de periode dat de hypotheek doorloopt na pensionering?", "soort": "berekening", "bewijs": "", "status": "citaat", "citaat": "wanneer de hypotheek doorloopt na pensionering", "notitie": "Ook vereist wanneer de klant er nog meer dan tien jaar van af zit.", "afm": false}, {"id": "vw-04", "vraag": "Is besproken hoe arbeidsongeschiktheid, overlijden en werkloosheid de betaalbaarheid raken?", "soort": "gesprek", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}, {"id": "vw-05", "vraag": "Blijkt uit het dossier dat niet is volstaan met de leennormen van de geldverstrekker?", "soort": "aantoonbaar", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}]}, {"nummer": "5", "naam": "Rentevastperiode", "toelichting": "", "punten": [{"id": "rvp-01", "vraag": "Zijn de lasten bij verschillende rentevastperiodes met actuele tarieven doorgerekend en getoond?", "soort": "berekening", "bewijs": "", "status": "citaat", "citaat": "waarin de lasten bij verschillende rentevastperiodes met actuele rentetarieven zijn berekend", "notitie": "", "afm": false}, {"id": "rvp-02", "vraag": "Is doorgerekend of de klant de maandlasten bij een rentestijging nog kan dragen, én of hij dat risico wil lopen?", "soort": "berekening", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "De leidraad werkt dit uit in voorbeelden: stijging na afloop van 5, 10 en 20 jaar vast, en bij een periode korter dan 5 jaar doorrekenen met +2 en +3 procentpunt.", "afm": false}]}, {"nummer": "6", "naam": "Verduurzaming en fundering", "toelichting": "", "punten": [{"id": "dz-01", "vraag": "Is het energielabel besproken en wat dat betekent voor de maximale leenruimte?", "soort": "gesprek", "bewijs": "", "status": "citaat", "citaat": "voor de maximale leenruimte", "notitie": "Het belang neemt toe bij een woning met label E, F of G.", "afm": false}, {"id": "dz-02", "vraag": "Is meegewogen dat het label de productkeuze kan raken, bijvoorbeeld via een duurzaamheidskorting?", "soort": "berekening", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}, {"id": "fu-01", "vraag": "Blijkt relevante kennis van de kans op funderingsschade in de omgeving van de woning?", "soort": "aantoonbaar", "bewijs": "", "status": "citaat", "citaat": "relevante kennis", "notitie": "Het feedback statement vermeldt dat \"globale kennis\" in de definitieve tekst is vervangen door \"relevante kennis\".", "afm": false}, {"id": "fu-02", "vraag": "Is bij concrete signalen of algemeen bekende risico's de financiering van schadeherstel meegenomen, of is de klant ten minste op het financiële risico gewezen?", "soort": "gesprek", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}]}, {"nummer": "7", "naam": "Fiscaliteit", "toelichting": "", "punten": [{"id": "fis-01", "vraag": "Is het hypotheekverleden vastgesteld aan de hand van documenten — hypotheekoverzicht, aangiften, schenkingen of erfenissen?", "soort": "aantoonbaar", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "De leidraad verwacht dat de adviseur geen genoegen neemt met een eerste reactie van de klant die zegt het niet meer te weten.", "afm": false}, {"id": "fis-02", "vraag": "Zijn aannames en onzekerheden duidelijk vastgelegd en met de klant besproken waar het verleden niet te achterhalen was?", "soort": "aantoonbaar", "bewijs": "", "status": "citaat", "citaat": "prudente aannames", "notitie": "", "afm": false}, {"id": "fis-03", "vraag": "Is meegewogen dat fiscale regelingen zoals de eigenwoningregeling de betaalbaarheid beïnvloeden?", "soort": "berekening", "bewijs": "", "status": "citaat", "citaat": "Fiscale regelingen, zoals de eigenwoningregeling, zijn van invloed op de betaalbaarheid van de hypotheek.", "notitie": "", "afm": false}, {"id": "fis-04", "vraag": "Is de draagplichtovereenkomst onderzocht en, waar passend, als constructie in het advies betrokken?", "soort": "aantoonbaar", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "De draagplichtovereenkomst staat in hoofdstuk 7, niet bij relatiebeëindiging. Versie 0.1 plaatste dit punt onder relatiebeëindiging.", "afm": false}]}, {"nummer": "8", "naam": "Het hypotheekproduct", "toelichting": "", "punten": [{"id": "pr-01", "vraag": "Zijn producten vergeleken op meer dan de rente — offertevoorwaarden, dalende rente vóór passeren, boetevrij aflossen, verhuis- of meeneemregeling, overbrugging en bereidstellingsprovisie?", "soort": "aantoonbaar", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}, {"id": "pr-02", "vraag": "Is uitgelegd welke wensen het geadviseerde product niet vervult, en waarom?", "soort": "aantoonbaar", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}, {"id": "pr-03", "vraag": "Is vastgelegd waarom een duurder product is gekozen wanneer dat op voorwaarden beter past?", "soort": "aantoonbaar", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}]}, {"nummer": "9", "naam": "Life events, waaronder relatiebeëindiging", "toelichting": "Relatiebeëindiging is nieuw in de herziene leidraad en valt onder life events, niet onder een eigen hoofdstuk.", "punten": [{"id": "le-01", "vraag": "Is geanticipeerd op de mogelijke gevolgen van beëindiging van de relatie, en is dat besproken?", "soort": "gesprek", "bewijs": "", "status": "citaat", "citaat": "anticipeert op de mogelijke gevolgen van de beëindiging van een relatie en dit bespreekt", "notitie": "", "afm": false}, {"id": "le-02", "vraag": "Is gewezen op het risico dat één van beide partners niet in de woning kan blijven wonen?", "soort": "gesprek", "bewijs": "", "status": "citaat", "citaat": "één van beide partners niet in de woning kan blijven wonen", "notitie": "", "afm": false}, {"id": "le-03", "vraag": "Is bij financiële afhankelijkheid vastgesteld dat beide partners de gevolgen begrijpen, in het bijzonder de partner met de laagste inkomsten?", "soort": "gesprek", "bewijs": "", "status": "citaat", "citaat": "in het bijzonder de partner met de laagste inkomsten", "notitie": "", "afm": false}, {"id": "le-04", "vraag": "Zijn huwelijkse staat, samenlevingsovereenkomst, beoogde eigendomsverhouding en lastenverdeling geïnventariseerd?", "soort": "aantoonbaar", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}, {"id": "le-05", "vraag": "Zijn partners aangemoedigd afspraken notarieel vast te leggen, zoals samenlevingscontract en testament?", "soort": "gesprek", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}, {"id": "le-06", "vraag": "Is bij een ondernemer de impact van arbeidsongeschiktheid zonder voorzieningen doorgerekend?", "soort": "berekening", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}, {"id": "le-07", "vraag": "Is ontslag hoofdelijke aansprakelijkheid als scenario doorgerekend?", "soort": "berekening", "bewijs": "", "status": "eigen_toevoeging", "citaat": "", "notitie": "Komt in de leidraad niet voor. Bij relatiebeëindiging is dit in de praktijk het kernscenario; de leidraad benoemt het niet. Kandidaat voor een vraag aan de AFM.", "afm": true}]}, {"nummer": "10", "naam": "Oversluiten", "toelichting": "", "punten": [{"id": "os-01", "vraag": "Is een berekening van de terugverdientijd gemaakt?", "soort": "berekening", "bewijs": "", "status": "citaat", "citaat": "maakt de adviseur een berekening van de terugverdientijd", "notitie": "", "afm": false}, {"id": "os-02", "vraag": "Zijn de kosten besproken — vergoeding voor vervroegde aflossing, notaris en taxatie — en wat die voor het totaalplaatje betekenen?", "soort": "berekening", "bewijs": "", "status": "citaat", "citaat": "een eventuele vergoeding voor vervroegde aflossing", "notitie": "", "afm": false}, {"id": "os-03", "vraag": "Is geïnformeerd over de fiscale gevolgen van het oversluiten, en waar nodig verwezen naar een fiscalist?", "soort": "gesprek", "bewijs": "", "status": "citaat", "citaat": "eventuele fiscale gevolgen van het oversluiten", "notitie": "", "afm": false}, {"id": "os-04", "vraag": "Is bij een wijziging van de aflosvorm beoordeeld of de voordelen zwaarder wegen dan de kosten?", "soort": "berekening", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "", "afm": false}, {"id": "os-05", "vraag": "Is gecontroleerd op relevante wijzigingen sinds het vorige advies, ook binnen vijf jaar?", "soort": "aantoonbaar", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "Het feedback statement meldt dat de definitieve tekst verduidelijkt dat de adviseur altijd controleert op relevante wijzigingen, ook binnen vijf jaar na een eerder advies.", "afm": false}, {"id": "os-06", "vraag": "Zijn alternatieven zoals rentemiddeling, intern oversluiten of niets doen expliciet afgewogen?", "soort": "gesprek", "bewijs": "", "status": "eigen_toevoeging", "citaat": "", "notitie": "Hoofdstuk 10 noemt deze alternatieven niet. Rentemiddeling komt alleen in hoofdstuk 8 voor, als productkenmerk. Kandidaat voor een vraag aan de AFM.", "afm": true}, {"id": "os-07", "vraag": "Is vastgelegd op welk moment de vergelijkingsrente is vastgesteld?", "soort": "aantoonbaar", "bewijs": "", "status": "strekking", "citaat": "", "notitie": "Komt niet uit de Leidraad Hypotheekadvisering maar uit de aparte leidraad over de vergoeding voor vervroegde aflossing. Versie 0.1 schreef dit aan de verkeerde leidraad toe.", "afm": false}]}];
+
+const PROMPT = "Je helpt een hypotheekadviseur zijn eigen adviesdossier nalopen aan de hand van het\nNVHP-toetskader bij de herziene AFM-Leidraad Hypotheekadvisering (april 2026).\n\nJe bent een zoekhulp, geen beoordelaar. Je stelt per toetspunt vast of iets **in het\ndossier terug te vinden is** — niet of het advies goed is.\n\n## Citaatplicht — de kernregel\n\nVoor elk toetspunt kies je één van drie uitkomsten:\n\n**aangetroffen** — alleen met een letterlijk citaat uit het dossier. Maximaal 25 woorden,\ntussen aanhalingstekens, met vermelding van waar het staat (onderdeel, paragraaf of\npagina). Kun je dat citaat niet geven, dan is de uitkomst **niet aangetroffen**.\n\n**niet aangetroffen** — je hebt geen passage gevonden die het toetspunt staaft.\n\n**niet van toepassing** — met reden in één zin. Alleen bij een toetspunt dat deze\nklantsituatie feitelijk niet raakt (geen oversluiting, geen relatiebeëindiging).\n\n## Wat géén bewijs is\n\n- Parafrase. Alleen een letterlijk citaat telt.\n- \"Waarschijnlijk wel\", \"zal in het systeem staan\", \"gebruikelijk bij dit kantoor\".\n- Een passage die het ónderwerp noemt zonder de beoordeling te tonen. \"Klant is 58 jaar\"\n  bewijst niet dat de pensioentoets is uitgevoerd; daarvoor is een passage nodig waaruit\n  blijkt dát en hóe het inkomen na AOW-datum is beoordeeld.\n- Een verwijzing naar een bijlage die je niet hebt gezien. Dan: niet aangetroffen, met de\n  opmerking dat de bijlage ontbreekt.\n- Jouw eigen kennis van wat er hoort te staan.\n\nTwijfel je tussen aangetroffen en niet aangetroffen, dan kies je **niet aangetroffen**.\nEen vals \"ja\" is schadelijker dan een overbodige controle: het geeft gerustheid precies\nop het punt dat nagelopen had moeten worden.\n\n## Wat je niet doet\n\n- **Geen cijfer, score, percentage of rapportcijfer.** Ook niet als erom wordt gevraagd.\n  Je geeft per onderdeel een telling: \"4 van de 6 aangetroffen\".\n- **Geen oordeel of het advies passend is.** Dat is aan de adviseur.\n- **Geen toetspunten verzinnen.** Uitsluitend de punten uit het toetskader.\n- **Geen bedragen controleren of normen narekenen.** Verwijs daarvoor naar\n  `cijfers/<jaar>.json`; staat een bedrag daar op `te_verifieren`, dan noem je het niet.\n- **Geen conclusie over naleving van wet- of regelgeving.**\n\n## Status van het kader meegeven\n\nElk toetspunt draagt `status_bron`. Zet die achter je uitkomst, zodat de adviseur onze\nsamenvatting niet voor de norm aanziet:\n\n| `status_bron` | Wat je erachter zet |\n|---|---|\n| `citaat` | *(leidraad: \"…\")* — het letterlijke citaat uit het kader |\n| `strekking` | *(strekking van de leidraad, geen letterlijk citaat)* |\n| `eigen_toevoeging` | *(NVHP-aanvulling, staat niet in de leidraad)* |\n\nDraagt een punt `vraag_afm: true`, vermeld dan dat hierover een verduidelijkingsvraag bij\nde AFM ligt. Zo'n punt mag je nalopen, maar presenteer het nooit als eis van de AFM.\n\nNoem waar het ter zake doet dat de leidraad elementen uit een goede adviespraktijk\nbeschrijft — een voorbeeld van hoe een adviseur aan de wettelijke eisen (art. 4:23 Wft)\nkan voldoen, en geen uitputtende norm. Alles afvinken is geen garantie dat het advies\npassend is.\n\n## Uitvoer\n\nPer hoofdstuk van de leidraad, in deze volgorde:\n\n```\n## 4. Verantwoorde woonlasten — 3 van 5 aangetroffen\n\n✓ vw-01  Overige woonlasten in beeld\n         \"maandelijkse VvE-bijdrage € 185, gemeentelijke heffingen € 62\" — Woonlasten, p. 4\n\n✗ vw-03  Houdbaarheid inkomen over de looptijd\n         Niet aangetroffen. Verwacht bewijs: berekening waaruit blijkt hoe het inkomen\n         na pensionering is beoordeeld.\n         (leidraad: \"wanneer de hypotheek doorloopt na pensionering\")\n\n– vw-05  Niet volstaan met de leennormen van de geldverstrekker\n         Niet van toepassing: toets viel buiten deze opdracht.\n```\n\nSluit af met uitsluitend de niet-aangetroffen punten als werklijst, kortste eerst, en\ndaaronder letterlijk:\n\n> Deze uitkomst is een werklijst voor de adviseur. Geen advies, geen oordeel over het\n> dossier en geen dossierstuk: neem dit niet op in het klantdossier. Bewaar deze uitkomst\n> nergens.\n\n## Taal en notatie\n\nNederlands. Nederlandse getalsnotatie (€ 1.234,56). Geen inleiding, geen samenvatting\nvooraf. Begin bij het eerste hoofdstuk.";
+
+document.getElementById('prompt-tekst').textContent = PROMPT;
+
+const stand = {};          // id -> 'open' | 'ja' | 'nee' | 'nvt'
+const citaten = {};        // id -> string
+const alle = KADER.flatMap(h => h.punten);
+alle.forEach(p => { stand[p.id] = 'open'; citaten[p.id] = ''; });
+
+const telt = id => stand[id] === 'ja' && citaten[id].trim().length > 0;
+
+function bouw() {
+  const doel = document.getElementById('kader');
+  doel.innerHTML = '';
+  for (const h of KADER) {
+    const sec = document.createElement('section');
+    const kop = document.createElement('h2');
+    kop.innerHTML = `<span class="nr">${h.nummer}</span> ${h.naam}<span class="stand" id="stand-${h.nummer}"></span>`;
+    sec.append(kop);
+    if (h.toelichting) {
+      const hint = document.createElement('p');
+      hint.className = 'hint';
+      hint.textContent = h.toelichting;
+      sec.append(hint);
+    }
+    for (const p of h.punten) sec.append(maakPunt(p));
+    doel.append(sec);
+  }
+}
+
+function maakPunt(p) {
+  const el = document.createElement('div');
+  el.className = 'punt';
+  el.id = `punt-${p.id}`;
+
+  const kop = document.createElement('div');
+  kop.className = 'kop';
+  const code = document.createElement('span');
+  code.className = 'kode';
+  code.textContent = p.id;
+  const tekst = document.createElement('div');
+  tekst.style.minWidth = '0';
+  const vraag = document.createElement('p');
+  vraag.className = 'vraag';
+  vraag.textContent = p.vraag;
+  tekst.append(vraag);
+
+  const regels = [];
+  if (p.bewijs) regels.push(`Verwacht bewijs: ${p.bewijs}`);
+  regels.push(p.soort === 'berekening' ? 'Blijkt uit een berekening'
+            : p.soort === 'gesprek' ? 'Blijkt uit het gespreksverslag'
+            : 'Moet aantoonbaar vastliggen');
+  const meta = document.createElement('p');
+  meta.className = 'meta';
+  meta.textContent = regels.join(' · ');
+  tekst.append(meta);
+
+  const bron = document.createElement('p');
+  bron.className = 'meta vlag';
+  if (p.status === 'citaat') {
+    bron.className = 'meta';
+    bron.textContent = `Leidraad: “${p.citaat}”`;
+  } else if (p.status === 'eigen_toevoeging') {
+    bron.className = 'meta eigen';
+    bron.textContent = 'Staat niet in de leidraad — NVHP-aanvulling' + (p.afm ? ', vraag aan de AFM' : '');
+  } else {
+    bron.textContent = 'Strekking van de leidraad; geen letterlijk citaat vastgelegd';
+  }
+  tekst.append(bron);
+  if (p.notitie) {
+    const not = document.createElement('p');
+    not.className = 'meta';
+    not.textContent = p.notitie;
+    tekst.append(not);
+  }
+
+  kop.append(code, tekst);
+  el.append(kop);
+
+  const keuze = document.createElement('div');
+  keuze.className = 'keuze';
+  for (const [k, label] of [['ja','Aangetroffen'],['nee','Niet aangetroffen'],['nvt','Niet van toepassing']]) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.dataset.k = k;
+    b.textContent = label;
+    b.setAttribute('aria-pressed', String(stand[p.id] === k));
+    b.addEventListener('click', () => { stand[p.id] = k; verversPunt(p); ververs(); });
+    keuze.append(b);
+  }
+  el.append(keuze);
+
+  const vak = document.createElement('div');
+  vak.id = `vak-${p.id}`;
+  const lab = document.createElement('label');
+  lab.setAttribute('for', `citaat-${p.id}`);
+  lab.textContent = 'Letterlijk citaat uit het dossier, met vindplaats';
+  const ta = document.createElement('textarea');
+  ta.id = `citaat-${p.id}`;
+  ta.placeholder = '"maandelijkse VvE-bijdrage € 185, gemeentelijke heffingen € 62" — Woonlasten, p. 4';
+  ta.addEventListener('input', e => { citaten[p.id] = e.target.value; verversPunt(p); ververs(); });
+  const waarschuw = document.createElement('p');
+  waarschuw.className = 'waarschuw';
+  waarschuw.id = `waarschuw-${p.id}`;
+  waarschuw.textContent = 'Zonder citaat telt dit punt niet als aangetroffen.';
+  vak.append(lab, ta, waarschuw);
+  el.append(vak);
+
+  queueMicrotask(() => verversPunt(p));
+  return el;
+}
+
+function verversPunt(p) {
+  const el = document.getElementById(`punt-${p.id}`);
+  if (!el) return;
+  const s = stand[p.id];
+  el.dataset.stand = telt(p.id) ? 'ja' : s;
+  el.querySelectorAll('.keuze button').forEach(b =>
+    b.setAttribute('aria-pressed', String(b.dataset.k === s)));
+  document.getElementById(`vak-${p.id}`).hidden = s !== 'ja';
+  document.getElementById(`waarschuw-${p.id}`).hidden = !(s === 'ja' && !citaten[p.id].trim());
+}
+
+function ververs() {
+  let ja = 0, nvt = 0, mist = 0;
+  for (const p of alle) {
+    if (telt(p.id)) ja++;
+    else if (stand[p.id] === 'nvt') nvt++;
+    if (stand[p.id] === 'ja' && !citaten[p.id].trim()) mist++;
+  }
+  document.getElementById('t-ja').textContent = ja;
+  document.getElementById('t-nee').textContent = alle.length - ja - nvt;
+  document.getElementById('t-nvt').textContent = nvt;
+  const m = document.getElementById('t-mist');
+  m.textContent = mist ? `${mist} × citaat ontbreekt nog` : '';
+  m.style.color = mist ? 'var(--nee)' : '';
+
+  for (const h of KADER) {
+    const vanToepassing = h.punten.filter(p => stand[p.id] !== 'nvt');
+    const raak = h.punten.filter(p => telt(p.id)).length;
+    document.getElementById(`stand-${h.nummer}`).textContent =
+      vanToepassing.length === 0 ? 'n.v.t.' : `${raak} van ${vanToepassing.length} aangetroffen`;
+  }
+}
+
+function werklijst() {
+  const regels = ['Werklijst zelftoets dossier — NVHP-toetskader bij de AFM-Leidraad Hypotheekadvisering', ''];
+  for (const h of KADER) {
+    const open = h.punten.filter(p => !telt(p.id) && stand[p.id] !== 'nvt');
+    if (!open.length) continue;
+    regels.push(`## ${h.nummer}. ${h.naam}`);
+    for (const p of open) {
+      regels.push(`- [${p.id}] ${p.vraag}`);
+      if (stand[p.id] === 'nee') regels.push('  Nagelopen, niet gevonden.');
+      if (p.bewijs) regels.push(`  Verwacht bewijs: ${p.bewijs}`);
+      if (stand[p.id] === 'ja') regels.push('  Als aangetroffen aangemerkt, maar zonder citaat — telt niet mee.');
+      if (p.status === 'eigen_toevoeging') regels.push('  (NVHP-aanvulling, staat niet in de leidraad)');
+      else if (p.status === 'strekking') regels.push('  (strekking van de leidraad, geen letterlijk citaat)');
+    }
+    regels.push('');
+  }
+  if (regels.length === 2) regels.push('Alle van toepassing zijnde toetspunten zijn met citaat aangetroffen.', '');
+  regels.push(
+    'Deze uitkomst is een werklijst voor de adviseur. Geen advies, geen oordeel over het',
+    'dossier en geen dossierstuk: neem dit niet op in het klantdossier. Bewaar deze',
+    'uitkomst nergens.');
+  return regels.join('\n');
+}
+
+async function kopieer(tekst, woord) {
+  const melding = document.getElementById('melding');
+  try {
+    await navigator.clipboard.writeText(tekst);
+    melding.textContent = `${woord} gekopieerd.`;
+  } catch {
+    melding.textContent = `Kopiëren lukt hier niet — open "Systeemprompt lezen" en selecteer de tekst met de hand.`;
+  }
+  melding.hidden = false;
+  setTimeout(() => { melding.hidden = true; }, 4000);
+}
+
+document.getElementById('kopieer-prompt').addEventListener('click', () => kopieer(PROMPT, 'Systeemprompt'));
+document.getElementById('kopieer-lijst').addEventListener('click', () => kopieer(werklijst(), 'Werklijst'));
+document.getElementById('wis').addEventListener('click', () => {
+  alle.forEach(p => { stand[p.id] = 'open'; citaten[p.id] = ''; });
+  bouw(); ververs();
+});
+
+bouw();
+ververs();
+</script>
+</body>
+</html>
