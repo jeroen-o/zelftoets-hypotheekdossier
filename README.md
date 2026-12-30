@@ -1,8 +1,14 @@
 # Zelftoets hypotheekdossier
 
-Werklijst waarmee een hypotheekadviseur zijn eigen adviesdossier naloopt langs 50 toetspunten
-bij de herziene AFM-Leidraad Hypotheekadvisering, in de hoofdstukindeling van de leidraad zelf.
-NVHP-toetskader versie 0.3.
+Werklijst waarmee een hypotheekadviseur zijn eigen adviesdossier naloopt. NVHP-toetskader versie 0.4.
+
+- **Deel A — leidraad:** 50 toetspunten bij de herziene AFM-Leidraad Hypotheekadvisering (april 2026),
+  in de hoofdstukindeling van de leidraad zelf.
+- **Deel B — wet- en regelgeving:** 16 toetspunten uit de Wft, het BGfo en de Tijdelijke regeling
+  hypothecair krediet (Trhk).
+- **Rekencontrole:** maandlast annuïtair en lineair, maandlast bij 2 en 3 procentpunt hogere rente,
+  lening ten opzichte van woningwaarde, financieringslast volgens Trhk art. 3 lid 2 en
+  terugverdientijd bij oversluiten.
 
 De NVHP levert **de toets, niet de toetsdienst**. Er wordt niets geüpload en de NVHP ziet geen
 klantgegevens.
@@ -11,8 +17,8 @@ klantgegevens.
 
 | Bestand | Wat het is |
 |---|---|
-| `index.html` | losse pagina met de 50 toetspunten en een citaatveld per punt; één bestand, geen build-stap, geen opslag |
-| `systeemprompt.md` | de prompt om dezelfde toets in een eigen AI-omgeving te draaien |
+| `index.html` | losse pagina met toetspunten, citaatveld per punt en rekencontrole; één bestand, geen build-stap, geen externe bronnen, geen opslag |
+| `systeemprompt.md` | de prompt om dezelfde toets in een eigen AI-omgeving te draaien; het toetskader kopieer je met de knop "Kopieer toetskader" op de pagina |
 
 ## De drie regels
 
@@ -23,17 +29,24 @@ klantgegevens.
 
 ## Status van de inhoud
 
-Bij elk toetspunt staat of het steunt op een letterlijk citaat uit de leidraad, op de strekking
-ervan, of een NVHP-aanvulling is die niet in de leidraad voorkomt.
+Bij elk toetspunt staat de bron: een letterlijk citaat uit de leidraad met paginanummer, een
+letterlijk citaat uit een wetsartikel, of de vermelding dat het een NVHP-aanvulling is.
 
-47 van de 50 punten dragen een letterlijk citaat met paginanummer. Die citaten zijn op 30 december
-2026 woord voor woord gecontroleerd tegen de tekst van de leidraad (versie april 2026). Of de vraag
-bij een punt de leidraad juist weergeeft, blijft een oordeel van de redactie. Twee punten zijn
-NVHP-aanvullingen; één punt (`os-07`) komt niet uit deze leidraad en is niet gecontroleerd.
+- **Leidraad:** 47 van de 50 punten dragen een citaat. Die zijn op 30 december 2026 woord voor woord
+  gecontroleerd tegen de tekst van de leidraad. Twee punten zijn NVHP-aanvullingen; één punt (`os-07`)
+  komt niet uit deze leidraad en is niet gecontroleerd.
+- **Wet- en regelgeving:** alle 16 citaten zijn op 30 december 2026 woord voor woord gecontroleerd
+  tegen de teksten uit de wettenbank: Wft (geldend vanaf 29 september 2026), BGfo (vanaf 30 oktober
+  2026) en Trhk (vanaf 1 januari 2026). Een Trhk-versie voor 2027 stond er op dat moment nog niet in.
 
-**Let op:** de leidraad beschrijft elementen uit een goede adviespraktijk en is geen uitputtende norm; alles
-afvinken is geen garantie dat een advies passend is. Deze toets is geen advies en geen oordeel
-over naleving van wet- of regelgeving.
+Of de vraag bij een punt de bron juist weergeeft, blijft een oordeel van de redactie.
 
-`systeemprompt.md` verwijst naar `toetskader/leidraad-2026.yaml` en `cijfers/<jaar>.json`; die
-bestanden staan niet in deze repository.
+## Wat deze toets niet is
+
+- Geen oordeel over naleving van wet- of regelgeving en geen oordeel of een advies passend is.
+- Geen volledige wetstoets: deel B is een selectie. Niet opgenomen zijn onder meer de algemene
+  informatieregels (art. 4:19 en 4:20 Wft), de regels voor het aanbod van de geldverstrekker,
+  privacy- en witwasregels, fiscale wetgeving en de voorwaarden van NHG.
+- Geen normtoets: de jaarlijkse tabellen met financieringslastpercentages staan er niet in.
+- De Trhk richt zich tot de aanbieder van het krediet, niet tot de adviseur.
+- De leidraad beschrijft elementen uit een goede adviespraktijk en is geen uitputtende norm.
