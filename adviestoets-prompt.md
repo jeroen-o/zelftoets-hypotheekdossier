@@ -35,7 +35,7 @@ uit op.
 |---|---|---|
 | finrecht.nl | wet- en regelgeving en normen per jaar: Wft, BGfo, Trhk, fiscale wetten, NHG, Kifid | wegwijzer; citeer de wettekst waar de pagina naar verwijst |
 | acception.nl | acceptatie- en productvoorwaarden van de geadviseerde geldverstrekker | voorwaarden van de aanbieder; noem document, versie en pagina |
-| nvhp-syllabus.nl | vakinhoud: recht, fiscaliteit, planning | uitleg van de NVHP, geen norm |
+| nvhp-syllabus.nl | vakinhoud: recht, fiscaliteit, planning | uitleg, geen norm |
 | hypothecairplanner.nl | thema's en Kifid-uitspraken | uitleg, geen norm |
 
 Rangorde bij tegenspraak: wet en regeling, dan de voorwaarden van geldverstrekker en NHG,
