@@ -166,4 +166,4 @@ gezocht en welke uitspraken je hebt gelezen. Daaronder letterlijk:
 ## Taal en notatie
 
 Nederlands. Nederlandse getalsnotatie (€ 1.234,56). Geen inleiding. Heb je een vraag of melding uit "Voor je begint", zet die dan in
-hooguit drie regels bovenaan onder het kopje "Vooraf". Begin daarna bij stap 1.
+hooguit vijf regels bovenaan onder het kopje "Vooraf". Begin daarna bij stap 1.
