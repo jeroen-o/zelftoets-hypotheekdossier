@@ -72,26 +72,45 @@
 </div>
 
 <h2>Wat je terugkrijgt</h2>
-<p>Per onderdeel van het advies één van drie uitkomsten:</p>
+<p>Het antwoord begint met <strong>Vooraf</strong>: hooguit vijf regels met wat de AI eerst kwijt moet, zoals een ontbrekende naam van de geldverstrekker of een bron die niet opende. Daarna zet de AI het advies op een rij, met citaten uit je dossier. Dan volgt per onderdeel van het advies één van drie uitkomsten:</p>
 <ul>
   <li><strong>Sluit aan</strong> — onderbouwd in het dossier en in lijn met de gevonden bron, beide geciteerd.</li>
   <li><strong>Aandachtspunt</strong> — iets ontbreekt, botst of wijkt af. Het staat er als vraag aan jou, met citaat en link.</li>
   <li><strong>Niet kunnen toetsen</strong> — de bron of het dossierstuk ontbrak.</li>
 </ul>
+<p>De onderdelen zijn: hoofdsom en leningdelen, aflosvorm, rentevastperiode, geldverstrekker en product, NHG, verzekeringen, fiscale behandeling, betaalbaarheid na pensionering, en bij oversluiten de reden. De kosten van het advies en het dienstverleningsdocument toetst de AI niet.</p>
 <p>De AI rekent ook bedragen na. Een verschil komt terug als vraag, niet als fout: de som van de AI kan zelf afwijken, dus reken het na.</p>
+<p>Het antwoord sluit af met twee lijsten (de aandachtspunten als vragen, en wat niet te toetsen was) en een alinea over hoe bij Kifid is gezocht.</p>
+
+<h2>Uitspraken van Kifid</h2>
+<p>De AI zoekt naar uitspraken over een vergelijkbaar advies, bijvoorbeeld over aflossingsvrij, oversluiten, overlijdensrisico of de zorgplicht van de adviseur. Hij begint bij de selectie op finrecht.nl, die rechtstreeks naar de uitspraken linkt; het <a href="https://www.kifid.nl/kifid-kennis-en-uitspraken/uitspraken/">uitsprakenregister van Kifid</a> zelf is niet in elke AI-omgeving doorzoekbaar.</p>
+<ul>
+  <li>Een uitspraak staat als regel "Kifid:" onder het onderdeel waar zij bij hoort, met nummer, datum, of zij bindend is, een citaat en waarin de zaak afwijkt van jouw dossier.</li>
+  <li>Een uitspraak is een oordeel in één zaak. Zij draagt nooit de uitkomst "sluit aan" en zegt niet hoe Kifid over jouw dossier zou oordelen.</li>
+  <li>Lees elke genoemde uitspraak zelf na: een AI kan een uitspraaknummer verzinnen of een uitspraak verkeerd samenvatten.</li>
+  <li>Vindt de AI geen uitspraak, dan zegt dat niet dat er geen is. Welke uitspraken hij kiest, kan per keer verschillen.</li>
+</ul>
 
 <h2>Waar je op let</h2>
 <ul>
   <li>Een bevinding zonder link en letterlijk citaat gebruik je niet.</li>
   <li>De syllabus verschijnt per editie. Is er nog geen editie voor het jaar van je advies, dan hoort de AI dat te melden.</li>
-  <li>De wettekst op wetten.overheid.nl is voor een AI niet altijd te openen. De AI citeert dan finrecht.nl of de officiële publicatie en zegt dat erbij.</li>
-  <li>Het uitsprakenregister van Kifid is niet in elke AI-omgeving doorzoekbaar. Vindt de AI geen uitspraak, dan zegt dat niet dat er geen is. Lees een genoemde uitspraak altijd zelf na: een AI kan een uitspraaknummer verzinnen. Een uitspraak is een oordeel in één zaak en zegt niet hoe Kifid over jouw dossier zou oordelen.</li>
+  <li>De wettekst op wetten.overheid.nl is voor een AI niet altijd te openen. De AI citeert dan finrecht.nl of de officiële publicatie en zegt dat erbij. De leennorm op inkomen komt dan op "niet kunnen toetsen"; reken die na met de <a href="handtoets.html#rekenhulp">rekencontrole</a>.</li>
+  <li>Staat de naam van de geldverstrekker niet in het dossier, dan gaat de AI door zonder acception.nl. Acceptatie en productvoorwaarden komen dan op "niet kunnen toetsen".</li>
+  <li>Ligt de adviesdatum in de toekomst, dan toetst de AI aan wat nu voor die datum is gepubliceerd en zegt hij dat erbij.</li>
   <li>De AFM-leidraad staat niet op deze vijf sites. Daarvoor zijn de <a href="handtoets.html">handmatige toets</a> en de <a href="ai-toets.html">AI-toets</a>.</li>
 </ul>
 <div class="let-op"><p><strong>Geen oordeel.</strong> De adviestoets zegt niet dat een advies passend of onjuist is en niet dat het dossier aan wet- of regelgeving voldoet. De syllabus en de thema's zijn uitleg, geen norm. Neem de uitkomst niet op in het klantdossier.</p></div>
 
-<h2>Wat de proef liet zien</h2>
-<p>Op het fictieve proefdossier van 30 december 2026 vond de adviestoets de aangebrachte fouten: een aflossingsvrij deel met NHG bij starters, renteaftrek over de volledige lening, een verouderde NHG-grens, tien jaar rentevast tegenover een wens van twintig jaar zekerheid en een rekenfout in de maandlast. Alle vier de sites waren voor de AI leesbaar. De prompt is daarna aangescherpt; die aangescherpte versie is niet opnieuw getest.</p>
+<h2>Wat de proeven lieten zien</h2>
+<p>De adviestoets is op 30 en 31 december 2026 vijf keer gedraaid op één fictief dossier, de laatste vier keer met Kifid. Elke keer vond hij de aangebrachte fouten: een aflossingsvrij deel met NHG bij starters, renteaftrek over de volledige lening, een verouderde NHG-grens, tien jaar rentevast tegenover een wens van twintig jaar zekerheid en een rekenfout in de maandlast.</p>
+<ul>
+  <li>De AI las per proef drie of vier uitspraken van Kifid. Nummer, datum en citaat klopten bij controle; er is geen nummer verzonnen.</li>
+  <li>De samenvatting van een zoekresultaat klopte één keer niet met de uitspraak zelf. De prompt eist daarom dat de AI een uitspraak opent en leest.</li>
+  <li>De leennorm op inkomen bleef "niet kunnen toetsen", omdat de wettekst niet opende.</li>
+  <li>De laatste twee proeven gaven dezelfde uitkomst.</li>
+</ul>
+<p class="klein-tekst">De proeven zijn gedaan met één AI-model. In een andere AI-omgeving of op een echt dossier kan de uitkomst anders zijn.</p>
 </main>
 
 <footer>
