@@ -1,6 +1,6 @@
 # Zelftoets hypotheekdossier
 
-Site waarmee een hypotheekadviseur zijn eigen adviesdossier naloopt. toetskader van Project Zelftoets versie 1.0,
+Site waarmee een hypotheekadviseur zijn eigen adviesdossier naloopt. toetskader van Project Zelftoets versie 1.1,
 peildatum 30 december 2026, geldig tot 31 december 2027.
 
 Live: https://jeroen-o.github.io/zelftoets-hypotheekdossier/

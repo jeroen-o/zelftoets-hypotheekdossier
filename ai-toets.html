@@ -74,11 +74,11 @@
 
 <h2>Wat je terugkrijgt</h2>
 <ul>
-  <li>Per hoofdstuk een telling, bijvoorbeeld "3 van 5 aangetroffen". Geen cijfer.</li>
+  <li>Per hoofdstuk een telling, bijvoorbeeld "3 van 5 aangetroffen". Geen cijfer. Punten die niet van toepassing zijn en kantoorpunten tellen niet mee.</li>
   <li>Bij elk aangetroffen punt het letterlijke citaat uit je dossier met de vindplaats.</li>
   <li>Bij elk gemist punt het verwachte bewijs en de bron: het citaat uit de leidraad, de wet of de NHG-normen.</li>
   <li>Een melding als het dossier iets anders noemt dan het kader, zoals een verouderd bedrag. Zo'n punt komt altijd op de werklijst, ook als het is aangetroffen.</li>
-  <li>Spreken twee passages in het dossier elkaar tegen, dan citeert de AI ze allebei, zonder conclusie.</li>
+  <li>Spreken twee passages in het dossier elkaar tegen, dan citeert de AI ze allebei, zonder conclusie. Ook zo'n punt komt altijd op de werklijst.</li>
   <li>Onderaan de werklijst en een aparte lijst met punten die je bij het kantoor naloopt, zoals vakbekwaamheid en bewaarbeleid.</li>
 </ul>
 
@@ -88,6 +88,7 @@
   <li><strong>Een genoemd stuk dat ontbreekt.</strong> Zegt het dossier dat een stuk is verstrekt, dan bewijst dat de verstrekking. Vraagt het punt naar de inhoud van dat stuk en zit het er niet bij, dan is de uitkomst niet aangetroffen, met de opmerking dat het stuk ontbreekt.</li>
   <li><strong>Samengestelde vragen.</strong> Alle delen van de vraag moeten terug te vinden zijn; anders is het punt niet aangetroffen en zegt de AI welk deel ontbreekt.</li>
   <li><strong>Voorwaardelijke punten.</strong> Zegt het dossier dat de voorwaarde niet speelt, dan is het punt niet van toepassing. Zwijgt het dossier, dan is het niet aangetroffen.</li>
+  <li><strong>Adviesrapport.</strong> Vraagt een punt naar het adviesrapport, dan rekent de AI daar het advies, de motivering en de bijbehorende berekeningen toe, ook als die elders in het dossier staan.</li>
   <li><strong>Kantoorpunten.</strong> Vier punten, zoals vakbekwaamheid en bewaarbeleid, staan niet in een klantdossier. Die tellen niet mee en komen in een eigen lijst.</li>
   <li><strong>Geen rekenwerk en geen internet.</strong> De AI rekent niets na, noemt geen normbedragen uit eigen kennis en zoekt geen uitspraken van Kifid op. Dat doet de adviestoets.</li>
 </ul>
@@ -97,15 +98,17 @@
 <div class="let-op"><p><strong>Aangetroffen is niet hetzelfde als juist.</strong> De AI stelt vast dat iets in het dossier staat, niet dat het klopt. Een zin met een verkeerde fiscale aanname telt ook als aangetroffen. Rekenen doe je met de <a href="handtoets.html#rekenhulp">rekencontrole</a>; de inhoud toets je met de <a href="adviestoets.html">adviestoets</a>.</p></div>
 
 <h2>Wat de proeven lieten zien</h2>
-<p>De prompt is op 30 december 2026 twee keer gedraaid op een fictief dossier met aangebrachte gaten en fouten.</p>
+<p>De prompt is op 30 en 31 december 2026 drie keer gedraaid op een fictief dossier met aangebrachte gaten en fouten.</p>
 <ul>
   <li>Alle citaten stonden woordelijk in het dossier, en de aangebrachte gaten kwamen op de werklijst.</li>
-  <li>De tweede keer telde de AI 17 punten aangetroffen, 47 niet aangetroffen en 18 niet van toepassing, plus 4 kantoorpunten.</li>
+  <li>De derde keer telde de AI 21 punten aangetroffen, 44 niet aangetroffen en 17 niet van toepassing, plus 4 kantoorpunten.</li>
   <li>Een verouderde NHG-grens en renteaftrek over een aflossingsvrij deel meldde de AI als afwijking van het kader.</li>
+  <li>Zes keer meldde de AI een tegenspraak binnen het dossier, zoals een looptijd van 30 jaar naast een restschuld op de AOW-datum.</li>
   <li>Een rekenfout in de maandlast vond de AI niet: narekenen is hem verboden. De adviestoets vond die wel.</li>
   <li>Eén punt over de fiscale gevolgen telde als aangetroffen op de zin met de onjuiste aftrek. Aangetroffen is dus niet hetzelfde als juist.</li>
+  <li>Twee punten kregen tussen twee proeven een andere uitkomst zonder dat de vraag was veranderd. Een AI geeft niet elke keer exact hetzelfde antwoord.</li>
 </ul>
-<p class="klein-tekst">Daarna zijn twaalf vragen herschreven, zodat ze vragen wat er in het dossier staat in plaats van of iets passend of correct is. Die versie is niet opnieuw gedraaid. De proeven zijn gedaan met één AI-model en één dossier; in jouw omgeving kan de uitkomst afwijken.</p>
+<p class="klein-tekst">Na de derde proef zijn de prompt en drie vragen aangescherpt (versie 1.1); die versie is niet opnieuw gedraaid. De proeven zijn gedaan met één AI-model en één dossier; in jouw omgeving kan de uitkomst afwijken.</p>
 <p class="klein-tekst">Neem de uitkomst niet op in het klantdossier en bewaar hem niet. Zie ook wat de AFM schrijft over <a href="ai-afm.html">AI in de financiële dienstverlening</a>.</p>
 </main>
 
