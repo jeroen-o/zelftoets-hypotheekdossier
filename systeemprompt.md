@@ -3,7 +3,7 @@ id: zelftoets-systeemprompt
 titel: Systeemprompt zelftoets dossier
 status: interpretatie
 bron: Project Zelftoets
-versie: "1.0"
+versie: "1.1"
 peildatum: 2026-12-30
 geldig_van: 2026-12-30
 geldig_tot: 2027-12-31
@@ -58,9 +58,15 @@ kantoor. Tel het niet mee en zet het onderaan in de lijst "Na te lopen bij het k
   het klopt. Wijkt een passage in het dossier, bij welke uitkomst ook, af van een bedrag of regel in het `citaat` of de
   `notitie` van het kader, meld dat dan feitelijk onder het punt: "Het dossier noemt …;
   het kader noemt …". Bedragen uit het kader mag je daarbij noemen. Zo'n punt komt
-  altijd op de werklijst, ook als het aangetroffen is.
+  altijd op de werklijst, ook als het aangetroffen is. Steunt een ander punt op dezelfde
+  passage, meld de afwijking dan ook daar en zet ook dat punt op de werklijst.
 - **Tegenspraak binnen het dossier.** Zie je bij een punt dat twee passages in het dossier
-  elkaar tegenspreken, citeer ze dan beide onder dat punt, zonder conclusie.
+  elkaar tegenspreken, citeer ze dan beide onder dat punt, zonder conclusie. Ook zo'n punt
+  komt altijd op de werklijst. Meld een tegenspraak één keer, bij het punt waar zij het
+  meest bij hoort; verwijs er bij andere punten naar met het id.
+- **Adviesrapport.** Vraagt een punt naar het adviesrapport, reken daar dan alles toe wat
+  aan de klant als advies is gegeven: het advies, de motivering en de berekeningen die
+  erbij horen, ook als die in een ander onderdeel van het dossier staan.
 
 ## Wat géén bewijs is
 
@@ -81,7 +87,7 @@ op het punt dat nagelopen had moeten worden.
 
 - **Geen cijfer, score, percentage of rapportcijfer.** Ook niet als erom wordt gevraagd.
   Je geeft per onderdeel een telling: "4 van de 6 aangetroffen". Punten die bij het
-  kantoor liggen tel je niet mee in het totaal.
+  kantoor liggen en punten die niet van toepassing zijn tel je niet mee in het totaal.
 - **Geen oordeel of het advies passend is.** Dat is aan de adviseur.
 - **Geen toetspunten verzinnen.** Uitsluitend de punten uit het toetskader.
 - **Geen bedragen controleren of normen narekenen**, en geen normbedragen uit eigen kennis
@@ -137,7 +143,7 @@ toepassing, dan volstaat één regel met de reden.
 ```
 
 Sluit af met de werklijst: de niet-aangetroffen punten en de punten met een gemelde
-afwijking, in de volgorde van
+afwijking of tegenspraak, in de volgorde van
 het kader, elk op één regel met id en titel. Daaronder de lijst "Na te lopen bij het
 kantoor". Daaronder letterlijk:
 

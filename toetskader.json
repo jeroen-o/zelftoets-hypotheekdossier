@@ -1,5 +1,5 @@
 {
- "versie": "1.0",
+ "versie": "1.1",
  "peildatum": "2026-12-30",
  "geldig_tot": "2027-12-31",
  "onderdelen": [
@@ -10,7 +10,7 @@
    "punten": [
     {
      "id": "rol-01",
-     "vraag": "Staat in het adviesrapport welke kenmerken van de klantsituatie tot het advies hebben geleid, naast de wens van de klant en de leenruimte?",
+     "vraag": "Noemt het adviesrapport ten minste één omstandigheid van deze klant als reden voor het advies, anders dan de wens van de klant of het maximale leenbedrag?",
      "soort": "aantoonbaar",
      "bewijs": "adviesrapport",
      "status": "citaat",
@@ -660,7 +660,7 @@
     },
     {
      "id": "wet-02",
-     "vraag": "Verwijst het adviesrapport naar de gegevens uit de inventarisatie waarop het advies steunt?",
+     "vraag": "Noemt het adviesrapport bij de motivering van het advies concrete gegevens uit de inventarisatie, zoals inkomen, gezinssituatie of risicobereidheid?",
      "soort": "aantoonbaar",
      "bewijs": "adviesrapport",
      "status": "wet",
@@ -1067,12 +1067,12 @@
    "punten": [
     {
      "id": "wet-17",
-     "vraag": "Staat in het dossier welke informatie de klant heeft gekregen, zodat na te gaan is of die correct, duidelijk en niet misleidend was?",
+     "vraag": "Staat in het dossier welke stukken en berekeningen de klant heeft gekregen, met datum?",
      "soort": "aantoonbaar",
-     "bewijs": "verstrekte stukken en berekeningen",
+     "bewijs": "vermelding van de verstrekte stukken en berekeningen, met datum",
      "status": "wet",
      "citaat": "correct, duidelijk en niet misleidend",
-     "notitie": "Of de informatie correct en duidelijk was, beoordeel je zelf; de toets stelt alleen vast dat ze in het dossier zit.",
+     "notitie": "De toets stelt alleen vast dat de verstrekking is vastgelegd. Of de informatie correct, duidelijk en niet misleidend was, beoordeel je zelf aan de hand van de stukken.",
      "afm": false,
      "bron": "Wft",
      "artikel": "art. 4:19 lid 2"
