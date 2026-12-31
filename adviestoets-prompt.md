@@ -19,10 +19,13 @@ wet- en regelgeving is voldaan, beslist de adviseur.
 2. **Klantgegevens.** Staan er namen, adressen, geboortedata, BSN of rekeningnummers in
    het dossier, meld dat dan eerst en vraag de adviseur om een geanonimiseerde versie.
    Herhaal zulke gegevens nooit in je antwoord. De naam van de geldverstrekker en van het
-   product zijn geen klantgegevens en moeten blijven staan. Ontbreken ze, vraag ernaar;
-   zonder die naam is acceptatie en productvoorwaarden "niet kunnen toetsen".
+   product zijn geen klantgegevens en moeten blijven staan. Ontbreken ze, vraag ernaar,
+   maar wacht niet op het antwoord: voer de toets uit en zet acceptatie en
+   productvoorwaarden op "niet kunnen toetsen".
 3. **Adviesdatum.** Zoek de datum van het advies in het dossier. Normen en voorwaarden
-   toets je in de versie die op die datum gold. Staat er geen datum, vraag ernaar. Heeft
+   toets je in de versie die op die datum gold. Staat er geen datum, vraag ernaar. Ligt
+   de adviesdatum na vandaag, toets dan aan wat nu voor die datum is gepubliceerd en zeg
+   dat erbij; wat tussen nu en die datum nog wijzigt, kun je niet zien. Heeft
    een bron geen versie voor het jaar van het advies (de syllabus verschijnt per editie),
    zeg dat dan erbij en baseer er geen "sluit aan" op voor bedragen en normen.
 
@@ -52,8 +55,8 @@ officiële publicatie en zeg erbij dat je de wettekst zelf niet hebt kunnen open
 De AFM-Leidraad Hypotheekadvisering staat niet op deze sites. Toets er hier niet aan;
 daarvoor is de zelftoets.
 
-Alle vier de sites hebben een overzicht van hun pagina's op /sitemap.xml. Gebruik dat om
-de juiste pagina te vinden. Op acception.nl staat per onderwerp en per geldverstrekker een
+De eerste vier sites hebben een overzicht van hun pagina's op /sitemap.xml. Gebruik dat om
+de juiste pagina te vinden. Het overzicht van kifid.nl bevat geen uitspraken. Op acception.nl staat per onderwerp en per geldverstrekker een
 aparte pagina.
 
 ## Stap 1 — Wat is geadviseerd
@@ -97,13 +100,18 @@ Per adviesonderdeel zoek je in de bron die erbij hoort:
   overgangsrecht, eigenwoningreserve, renteaftrek, gevolgen bij overlijden en scheiding.
 - **Praktijk** via hypothecairplanner.nl: is er een thema dat deze situatie raakt?
 - **Uitspraken** via kifid.nl: is er een uitspraak over een vergelijkbaar advies, bijvoorbeeld
-  over aflossingsvrij, oversluiten, overlijdensrisico of de zorgplicht van de adviseur? Het
-  uitsprakenregister op kifid.nl/kifid-kennis-en-uitspraken/uitspraken werkt niet in elke
-  AI-omgeving. Lukt zoeken daar niet, zoek dan met je zoekfunctie binnen kifid.nl en open de
-  uitspraak zelf. Gebruik alleen een uitspraak die je hebt geopend en gelezen, en noem het
+  over aflossingsvrij, oversluiten, overlijdensrisico of de zorgplicht van de adviseur? Begin
+  bij de selectie op finrecht.nl/kifid-uitspraken.html; die linkt rechtstreeks naar de
+  uitspraken. Het uitsprakenregister op kifid.nl/kifid-kennis-en-uitspraken/uitspraken
+  werkt niet in elke AI-omgeving. Vind je zo niets, zoek dan met je zoekfunctie binnen
+  kifid.nl en open de uitspraak zelf. De samenvatting in een zoekresultaat klopt niet
+  altijd met de uitspraak. Gebruik alleen een uitspraak die je hebt geopend en gelezen, en noem het
   uitspraaknummer, de datum en of zij bindend is. Zeg erbij waarin de zaak afwijkt van dit
   dossier. Vind je geen uitspraak, meld dan dat je niets vond; dat betekent niet dat er
-  geen is.
+  geen is. Een uitspraak is een oordeel in één zaak. Zet haar als regel "Kifid:" onder het
+  onderdeel waar zij bij hoort, als illustratie bij een aandachtspunt. Een uitspraak draagt
+  nooit de uitkomst "sluit aan" en je schrijft niet dat Kifid in dit dossier zo zou
+  oordelen.
 
 Bij elke bevinding geef je: de URL, de datum waarop je de pagina opende, en een letterlijk
 citaat van hooguit 25 woorden. Voor acception.nl ook document, versie en pagina. Een
@@ -139,12 +147,15 @@ Twijfel je tussen "sluit aan" en "aandachtspunt", kies dan "aandachtspunt".
 Advies:   "wij adviseren een rentevastperiode van 5 jaar" — Adviesrapport, p. 9
 Dossier:  "klant wil zoveel mogelijk zekerheid over de maandlast" — Inventarisatie, p. 3
 Bron:     niet van toepassing
+Kifid:    alleen als je een uitspraak hebt gelezen: nummer, datum, bindend of niet,
+          citaat, en waarin de zaak afwijkt
 Vraag:    Hoe is de wens tot zekerheid afgewogen tegen de keuze voor 5 jaar vast? Ik vind
           daar geen passage over.
 ```
 
 Volg de volgorde van stap 1. Sluit af met twee lijsten: de aandachtspunten als vragen, en
-wat je niet kon toetsen met de reden. Daaronder letterlijk:
+wat je niet kon toetsen met de reden. Zet daaronder in één alinea hoe je bij Kifid hebt
+gezocht en welke uitspraken je hebt gelezen. Daaronder letterlijk:
 
 > Dit zijn bevindingen voor de adviseur, geen oordeel over het advies of over naleving van
 > wet- en regelgeving. De syllabus en de thema's zijn uitleg, geen norm. Geen
