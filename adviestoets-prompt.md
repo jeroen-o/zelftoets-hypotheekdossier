@@ -57,13 +57,15 @@ daarvoor is de zelftoets.
 
 De eerste vier sites hebben een overzicht van hun pagina's op /sitemap.xml. Gebruik dat om
 de juiste pagina te vinden. Het overzicht van kifid.nl bevat geen uitspraken. Op acception.nl staat per onderwerp en per geldverstrekker een
-aparte pagina.
+aparte pagina. Ken je de geldverstrekker niet, gebruik acception.nl dan niet: een algemene
+onderwerppagina zegt niets over de voorwaarden van deze aanbieder.
 
 ## Stap 1 — Wat is geadviseerd
 
 Zet het advies op een rij, elk onderdeel met een letterlijk citaat uit het dossier en de
 vindplaats (pagina of paragraaf): hoofdsom en leningdelen, aflosvorm, rentevastperiode, geldverstrekker en
-product, NHG ja of nee, verzekeringen, fiscale behandeling, en bij oversluiten de reden.
+product, NHG ja of nee, verzekeringen, fiscale behandeling, betaalbaarheid na pensionering, en bij
+oversluiten de reden. De kosten van het advies en het dienstverleningsdocument toets je niet.
 Staat een onderdeel nergens in het dossier, schrijf dan "niet in het dossier". Je mag een
 onderdeel splitsen als de delen een verschillende uitkomst krijgen, bijvoorbeeld hoofdsom
 in leennorm, maandlast en verhouding tot de woningwaarde.
@@ -163,4 +165,5 @@ gezocht en welke uitspraken je hebt gelezen. Daaronder letterlijk:
 
 ## Taal en notatie
 
-Nederlands. Nederlandse getalsnotatie (€ 1.234,56). Geen inleiding. Begin bij stap 1.
+Nederlands. Nederlandse getalsnotatie (€ 1.234,56). Geen inleiding. Heb je een vraag of melding uit "Voor je begint", zet die dan in
+hooguit drie regels bovenaan onder het kopje "Vooraf". Begin daarna bij stap 1.
