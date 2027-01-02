@@ -265,8 +265,8 @@ const dekking = (r, bron) => `
       <div><label>Is de uitkering vast of wordt zij geïndexeerd?</label><select data-l="Uitkering vast of geïndexeerd"><option value=""></option><option>Vast</option><option>Geïndexeerd</option><option>Weet ik niet</option></select></div>
       <div><label>Welk percentage krijg je als je deels arbeidsongeschikt bent?</label><input type="text" data-l="Uitkering bij gedeeltelijke arbeidsongeschiktheid"></div>` : ''}
     </div>
-    ${bron === 'werkgever' ? `<p>Weet je niet precies wat je werkgever heeft geregeld? Vraag het reglement of de polis op bij je werkgever. Je kunt de polis van je werkgever ook laten uitlezen; de kosten daarvoor zijn € 795.</p>
-    <div class="velden"><div><label>Wil je de polis van je werkgever laten uitlezen?</label><select data-l="Polis werkgever laten uitlezen (€ 795)"><option value=""></option><option>Ja</option><option>Nee, ik lever de gegevens zelf aan</option></select></div></div>` : ''}
+    ${bron === 'werkgever' ? `<p>Weet je niet precies wat je werkgever heeft geregeld? Vraag het reglement of de polis op bij je werkgever. Je kunt de polis van je werkgever ook laten uitlezen door Jeroen Oversteegen van Project Zelftoets. De kosten daarvoor zijn € 961,95 inclusief btw (€ 795 exclusief btw). Je krijgt dan op een rij wat de regeling uitkeert, tot wanneer en onder welke voorwaarden; het is geen advies over je hypotheek.</p>
+    <div class="velden"><div><label>Wil je de polis van je werkgever laten uitlezen?</label><select data-l="Polis werkgever laten uitlezen (€ 961,95 incl. btw)"><option value=""></option><option>Ja</option><option>Nee, ik lever de gegevens zelf aan</option></select></div></div>` : ''}
   </div>`;
 const risicoHtml = () => RISICOS.map(r => `
   <h3>${r.naam}</h3>
