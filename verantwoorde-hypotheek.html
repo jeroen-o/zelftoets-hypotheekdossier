@@ -312,6 +312,7 @@ const risicoHtml = () => RISICOS.map(r => `
     <p>${r.na}</p>
     <div class="velden">
       <div><label>Netto inkomen van je huishouden per maand als dit gebeurt (€)</label><input type="text" inputmode="decimal" data-euro class="js-na" data-l="Netto huishoudinkomen per maand als dit gebeurt"></div>
+      <div><label>Ik verzeker dit graag als de premie minder is dan</label><select class="js-grens" data-l="Ik verzeker dit graag als de premie minder is dan"><option value=""></option><option value="10">€ 10 per maand</option><option value="25">€ 25 per maand</option><option value="50">€ 50 per maand</option><option value="100">€ 100 per maand</option></select></div>
       <div><label>Premie per maand volgens offerte of premieberekening (€)</label><input type="text" inputmode="decimal" data-euro class="js-premie" data-l="Premie per maand volgens offerte"></div>
       <div><label>Looptijd van de verzekering (jaren)</label><input type="text" inputmode="numeric" class="js-duur" data-l="Looptijd verzekering (jaren)"></div>
     </div>
@@ -410,6 +411,8 @@ function rekenRisico() {
     if (premie) {
       h += `<dt class="kop">Wat kost de verzekering?</dt><dt>Premie per maand</dt><dd>${euro(premie)}</dd><dt>Premie per jaar</dt><dd>${euro0(premie * 12)}</dd>`;
       if (jaren) h += `<dt>Premie over ${jaren} jaar</dt><dd>${euro0(premie * 12 * jaren)}</dd>`;
+      const grens = getal($('.js-grens', k).value);
+      if (grens) h += `<dt class="sterk">Jouw grens van ${euro0(grens)} per maand</dt><dd class="sterk">${premie < grens ? 'premie ligt eronder' : 'premie ligt er niet onder'}</dd>`;
     }
     h += `<dd class="noot">Rekensom op je eigen opgave, in bedragen van nu en zonder rente, belasting of prijsstijging. Het tekort is wat je zou moeten verzekeren of zelf opvangen om je uitgaven gelijk te houden; je kunt er ook voor kiezen minder uit te geven. Je adviseur rekent de wettelijke uitkeringen na. Geen advies.</dd>`;
     uit.innerHTML = h;
