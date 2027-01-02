@@ -25,6 +25,22 @@
 <meta name="twitter:description" content="Vragenlijst voor de klant: woonverleden, inkomen, pensioen en de risico's bij werkloosheid, overlijden en arbeidsongeschiktheid. Zelf invullen scheelt je adviseur uren.">
 <meta name="twitter:image" content="https://jeroen-o.github.io/zelftoets-hypotheekdossier/deelbeeld.png">
 <link rel="stylesheet" href="stijl.css">
+<style>
+main.tekst .velden{grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:.9rem 1rem;align-items:stretch}
+main.tekst .velden>div{display:flex;flex-direction:column;justify-content:flex-end;min-width:0}
+main.tekst .velden label{margin-bottom:.3rem;line-height:1.35}
+main.tekst .velden input,main.tekst .velden select{box-sizing:border-box;height:2.4rem}
+main.tekst textarea{box-sizing:border-box}
+main.tekst section{margin-top:2rem}
+main.tekst section>h3{margin:1.4rem 0 0;padding-top:1rem;border-top:1px solid var(--rand)}
+main.tekst h4{margin:.6rem 0 0;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-zacht)}
+main.tekst .kaart{margin:0}
+main.tekst .uitkomst{max-width:34rem}
+main.tekst .uitkomst dt,main.tekst .uitkomst dd{padding:.15rem 0}
+main.tekst .uitkomst .kop{grid-column:1/-1;font-weight:700;color:var(--navy);border-top:1px solid var(--rand);padding-top:.5rem;margin-top:.3rem}
+main.tekst .uitkomst .sterk{color:var(--navy)}
+main.tekst .knoppen{align-items:center}
+</style>
 </head>
 <body>
 
@@ -32,14 +48,26 @@
   <div class="tekst">
   <p class="eyebrow">Project Zelftoets</p>
   <h1>Verantwoorde hypotheek</h1>
-  <p>Zet zelf op een rij wat je adviseur van je moet weten. Er wordt niets verstuurd en niets bewaard.</p>
+  <p>Zet zelf op een rij wat je adviseur van je moet weten. Er wordt niets verstuurd; opslaan doe je zelf, als bestand.</p>
   </div>
 </div></div>
 <nav class="nav" aria-label="Pagina's"><div class="wrap"><ul><li><a href="index.html">Home</a></li><li><a href="handtoets.html">Handmatige toets</a></li><li><a href="ai-toets.html">AI-toets</a></li><li><a href="adviestoets.html">Adviestoets</a></li><li><a href="verantwoorde-hypotheek.html" aria-current="page">Verantwoorde hypotheek</a></li><li><a href="leidraad.html">Leidraad</a></li><li><a href="vragen-afm.html">Vragen AFM</a></li><li><a href="verantwoorde-hypotheek.html">Urenraming</a></li><li><a href="ai-afm.html">AFM over AI</a></li><li><a href="handleiding.html">Handleiding</a></li></ul></div></nav>
 
 <div class="wrap"><main class="tekst">
 <p>Met deze vragenlijst zet je zelf op een rij wat je hypotheekadviseur van je moet weten: waar je hebt gewoond, wat je verdient, wat er geregeld is als het tegenzit en welke risico's je zelf wilt dragen. Hoe vollediger je dit aanlevert, hoe minder tijd je adviseur kwijt is aan uitzoeken, en dat scheelt in de kosten van het advies.</p>
-<div class="let-op"><p><strong>Er wordt niets verstuurd of bewaard.</strong> Wat je invult blijft in je eigen browser en verdwijnt als je het tabblad sluit of ververst. Onderaan maak je een overzicht dat je zelf afdrukt of kopieert en aan je adviseur geeft. Vul in wat je weet; "weet ik niet" is ook een antwoord.</p></div>
+<div class="let-op"><p><strong>Er wordt niets verstuurd.</strong> Wat je invult blijft in je eigen browser en verdwijnt als je het tabblad sluit of ververst, tenzij je het zelf als bestand opslaat. Onderaan maak je een overzicht dat je zelf afdrukt of kopieert en aan je adviseur geeft. Vul in wat je weet; "weet ik niet" is ook een antwoord.</p></div>
+
+<div class="kaart">
+  <h3>Later verdergaan</h3>
+  <p>Je hoeft niet alles in één keer in te vullen. Sla je antwoorden op als bestand op je eigen computer en laad dat bestand later weer in. Het bestand gaat nergens anders naartoe.</p>
+  <div class="knoppen">
+    <button class="knop leeg" id="vh-opslaan" type="button">Opslaan als bestand</button>
+    <button class="knop leeg" id="vh-laden" type="button">Bestand inladen</button>
+    <input id="vh-bestand" type="file" accept=".json,application/json" hidden>
+  </div>
+  <p id="vh-bestandmelding" style="font-size:.82rem;color:var(--ja);font-weight:500" hidden></p>
+  <p class="klein-tekst">Het bestand bevat je persoonlijke gegevens en is niet beveiligd. Bewaar het op een plek waar alleen jij bij kunt en verwijder het als je klaar bent.</p>
+</div>
 
 <div class="kaart">
   <h3>Voor wie vul je dit in?</h3>
@@ -74,6 +102,7 @@
   <div><label for="vp-rood">Roodstand, creditcard of kopen op afbetaling (limiet in €)</label><input id="vp-rood" type="text" inputmode="decimal" data-euro data-l="Roodstand, creditcard, afbetaling"></div>
   <div><label for="vp-achterstand">Ooit een betalingsachterstand gehad?</label><select id="vp-achterstand" data-l="Betalingsachterstand gehad"><option value=""></option><option>Nee</option><option>Ja</option><option>Weet ik niet</option></select></div>
   <div><label for="vp-lasten">Vaste lasten per maand zonder wonen (€): zorg, verzekeringen, abonnementen, kinderopvang, auto</label><input id="vp-lasten" type="text" inputmode="decimal" data-euro data-l="Vaste lasten per maand zonder wonen"></div>
+  <div><label for="vp-nodig">Wat heeft je huishouden netto per maand nodig (€)? Woonlasten, vaste lasten en leefgeld samen</label><input id="vp-nodig" type="text" inputmode="decimal" data-euro data-l="Netto nodig per maand"></div>
   <div><label for="vp-sparen">Wat wil je per maand overhouden of sparen (€)?</label><input id="vp-sparen" type="text" inputmode="decimal" data-euro data-l="Gewenst over per maand"></div>
 </div>
 </section>
@@ -112,6 +141,7 @@
   <button class="knop" id="vh-maak" type="button">Maak overzicht</button>
   <button class="knop leeg" id="vh-kopieer" type="button">Kopieer overzicht</button>
   <button class="knop leeg" id="vh-print" type="button">Afdrukken</button>
+  <button class="knop leeg" id="vh-opslaan2" type="button">Opslaan als bestand</button>
   <button class="knop leeg" id="vh-wis" type="button">Alles leegmaken</button>
 </div>
 <p id="vh-melding" style="font-size:.82rem;color:var(--ja);font-weight:500" hidden></p>
@@ -248,9 +278,9 @@ const euro = n => n.toLocaleString('nl-NL', { style: 'currency', currency: 'EUR'
 const euro0 = n => n.toLocaleString('nl-NL', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
 
 const RISICOS = [
-  { k: 'wl', naam: 'Werkloosheid', vraag: 'Is er een verzekering geregeld bij werkloosheid?', uitleg: 'Naast de WW. Denk aan een woonlastenverzekering of een aanvulling via je werkgever of cao.' },
-  { k: 'ov', naam: 'Overlijden', vraag: 'Is er een verzekering geregeld bij overlijden?', uitleg: 'Denk aan een overlijdensrisicoverzekering, en via je werkgever aan partnerpensioen of een uitkering bij overlijden.' },
-  { k: 'ao', naam: 'Arbeidsongeschiktheid', vraag: 'Is er een verzekering geregeld bij arbeidsongeschiktheid?', uitleg: 'Naast de WIA. Denk aan een arbeidsongeschiktheidsverzekering, een woonlastenverzekering, of een WIA-aanvulling of WGA-hiaatverzekering via je werkgever.' }
+  { k: 'wl', naam: 'Werkloosheid', vraag: 'Is er een verzekering geregeld bij werkloosheid?', uitleg: 'Naast de WW. Denk aan een woonlastenverzekering of een aanvulling via je werkgever of cao.', na: 'Word je werkloos, dan krijg je meestal eerst een WW-uitkering, voor een beperkte tijd. Tel voor het bedrag hieronder die uitkering op bij het inkomen van je partner.', kost: 'De premie hangt af van het bedrag per maand dat je verzekert, hoe lang de verzekering uitkeert en de wachttijd. De uitkering is beperkt in duur en de dekking wordt meestal samen met arbeidsongeschiktheid aangeboden in een woonlastenverzekering.' },
+  { k: 'ov', naam: 'Overlijden', vraag: 'Is er een verzekering geregeld bij overlijden?', uitleg: 'Denk aan een overlijdensrisicoverzekering, en via je werkgever aan partnerpensioen of een uitkering bij overlijden.', na: 'Als jij overlijdt, valt jouw inkomen weg. Tel voor het bedrag hieronder het inkomen van je partner op bij nabestaandenpensioen en een eventuele uitkering van de overheid.', kost: 'De premie hangt af van je leeftijd, of je rookt, je gezondheid, het verzekerde bedrag, de looptijd en of het bedrag gelijk blijft of daalt.' },
+  { k: 'ao', naam: 'Arbeidsongeschiktheid', vraag: 'Is er een verzekering geregeld bij arbeidsongeschiktheid?', uitleg: 'Naast de WIA. Denk aan een arbeidsongeschiktheidsverzekering, een woonlastenverzekering, of een WIA-aanvulling of WGA-hiaatverzekering via je werkgever.', na: 'Word je arbeidsongeschikt, dan betaalt je werkgever in loondienst meestal eerst twee jaar loon door; daarna kan een WIA-uitkering volgen. Een zelfstandige heeft die niet. Tel voor het bedrag hieronder wat jij dan ontvangt op bij het inkomen van je partner.', kost: 'De premie hangt af van je beroep, je leeftijd, het verzekerde bedrag, de wachttijd, de eindleeftijd en wanneer de verzekeraar je arbeidsongeschikt noemt.' }
 ];
 const dekking = (r, bron) => `
   <div class="kaart" data-toon="${r.k}-${bron}=ja" data-groep="${r.naam}, ${bron === 'zelf' ? 'zelf geregeld' : 'via werkgever'}" hidden>
@@ -276,7 +306,18 @@ const risicoHtml = () => RISICOS.map(r => `
     <div><label>Door mijn werkgever</label><select data-naam="${r.k}-werkgever" data-l="Via werkgever iets geregeld"><option value=""></option><option value="ja">Ja</option><option value="nee">Nee</option><option value="?">Weet ik niet</option></select></div>
     <div><label>Hoe wil je met dit risico omgaan?</label><select data-l="Hoe ik met dit risico wil omgaan"><option value=""></option><option>Ik wil dit verzekeren</option><option>Ik vang dit op met eigen vermogen</option><option>Ik accepteer dit risico en verzeker het niet</option><option>Weet ik niet, ik wil hier advies over</option></select></div>
   </div>
-  ${dekking(r, 'zelf')}${dekking(r, 'werkgever')}`).join('');
+  ${dekking(r, 'zelf')}${dekking(r, 'werkgever')}
+  <div class="kaart js-ris" data-ris="${r.k}" data-risnaam="${r.naam}" data-groep="${r.naam}, wat het voor jou betekent">
+    <h3>Wat betekent ${r.naam.toLowerCase()} voor jou?</h3>
+    <p>${r.na}</p>
+    <div class="velden">
+      <div><label>Netto inkomen van je huishouden per maand als dit gebeurt (€)</label><input type="text" inputmode="decimal" data-euro class="js-na" data-l="Netto huishoudinkomen per maand als dit gebeurt"></div>
+      <div><label>Premie per maand volgens offerte of premieberekening (€)</label><input type="text" inputmode="decimal" data-euro class="js-premie" data-l="Premie per maand volgens offerte"></div>
+      <div><label>Looptijd van de verzekering (jaren)</label><input type="text" inputmode="numeric" class="js-duur" data-l="Looptijd verzekering (jaren)"></div>
+    </div>
+    <dl class="uitkomst js-risuit"></dl>
+    <p class="klein-tekst"><strong>Wat kost een verzekering?</strong> ${r.kost} Deze pagina noemt geen premies: die verschillen per persoon en per verzekeraar. Vraag een offerte of gebruik de premieberekening van een verzekeraar en vul het bedrag hierboven in.</p>
+  </div>`).join('');
 
 const woningHtml = n => `
   <div class="kaart woning" data-groep="Woning ${n}">
@@ -323,7 +364,7 @@ function toon() {
   });
 }
 
-function reken() {
+let reken = function () {
   $$('.persoon').forEach(p => {
     const som = $$('.js-loon [data-som]', p).reduce((a, i) => a + getal(i.value), 0);
     $('.js-loonsom', p).textContent = som ? euro0(som) + ' per jaar' : '—';
@@ -337,10 +378,48 @@ function reken() {
   });
 }
 
+function duur(mnd) {
+  if (mnd < 1) return 'minder dan een maand';
+  const j = Math.floor(mnd / 12), m = Math.floor(mnd % 12);
+  return [j ? j + ' jaar' : '', m ? m + (m === 1 ? ' maand' : ' maanden') : ''].filter(Boolean).join(' en ');
+}
+function rekenRisico() {
+  const nodig = getal($('#vp-nodig').value);
+  const vermogen = $$('.persoon').filter(p => !p.hidden).reduce((a, p) => a + ($('[data-naam="verm"]', p).value === 'ja' ? getal($('.js-verm', p).value) : 0), 0);
+  $$('.persoon').forEach(p => $$('.js-ris', p).forEach(k => {
+    const uit = $('.js-risuit', k), na = getal($('.js-na', k).value), heeftNa = $('.js-na', k).value.trim() !== '';
+    const open = $$(`[data-toon^="${k.dataset.ris}-"]`, p).filter(d => !d.hidden);
+    const som = l => open.reduce((a, d) => a + getal($(`[data-l="${l}"]`, d).value), 0);
+    const periodiek = som('Periodieke uitkering per maand'), eenmalig = som('Eenmalig bedrag');
+    const premie = getal($('.js-premie', k).value), jaren = getal($('.js-duur', k).value);
+    let h = ''; k.dataset.samenvatting = '';
+    if (!nodig || !heeftNa) {
+      h = `<dt class="noot" style="grid-column:1/-1">Vul in wat je huishouden per maand nodig heeft (onder Lopende verplichtingen en uitgaven) en wat er aan inkomen overblijft als dit gebeurt. Dan zie je hier het tekort en hoe lang je het met eigen geld opvangt.</dt>`;
+    } else {
+      const tekort = Math.max(0, nodig - na - periodiek), pot = vermogen + eenmalig;
+      h = `<dt>Nodig per maand</dt><dd>${euro0(nodig)}</dd><dt>Inkomen dat overblijft</dt><dd>${euro0(na)}</dd><dt>Uitkering per maand die al geregeld is</dt><dd>${euro0(periodiek)}</dd>
+        <dt class="kop">Wat zou je moeten verzekeren?</dt>
+        <dt class="sterk">Tekort per maand</dt><dd class="sterk">${euro0(tekort)}</dd><dt>Tekort per jaar</dt><dd>${euro0(tekort * 12)}</dd>
+        <dt class="kop">Hoe lang vang je dit op met eigen geld?</dt>
+        <dt>Eigen vermogen van het huishouden</dt><dd>${euro0(vermogen)}</dd><dt>Eenmalige uitkering die al geregeld is</dt><dd>${euro0(eenmalig)}</dd>`;
+      let lang;
+      if (!tekort) lang = 'geen tekort'; else if (!pot) lang = 'niet'; else lang = duur(pot / tekort);
+      h += `<dt class="sterk">Zo lang reikt je eigen geld</dt><dd class="sterk">${lang}</dd>`;
+      k.dataset.samenvatting = `${k.dataset.risnaam}: tekort ${euro0(tekort)} per maand; eigen geld reikt: ${lang}`;
+    }
+    if (premie) {
+      h += `<dt class="kop">Wat kost de verzekering?</dt><dt>Premie per maand</dt><dd>${euro(premie)}</dd><dt>Premie per jaar</dt><dd>${euro0(premie * 12)}</dd>`;
+      if (jaren) h += `<dt>Premie over ${jaren} jaar</dt><dd>${euro0(premie * 12 * jaren)}</dd>`;
+    }
+    h += `<dd class="noot">Rekensom op je eigen opgave, in bedragen van nu en zonder rente, belasting of prijsstijging. Het tekort is wat je zou moeten verzekeren of zelf opvangen om je uitgaven gelijk te houden; je kunt er ook voor kiezen minder uit te geven. Je adviseur rekent de wettelijke uitkeringen na. Geen advies.</dd>`;
+    uit.innerHTML = h;
+  }));
+}
+
 function waarde(el) {
   if (el.tagName === 'SELECT') return el.value ? el.options[el.selectedIndex].text : '';
   const v = el.value.trim(); if (!v) return '';
-  return el.hasAttribute('data-euro') ? euro0(getal(v)) : v;
+  return el.hasAttribute('data-euro') ? (v.includes(',') ? euro(getal(v)) : euro0(getal(v))) : v;
 }
 function zichtbaar(el) { for (let e = el; e && e.tagName !== 'MAIN'; e = e.parentElement) if (e.hidden) return false; return true; }
 function overzicht() {
@@ -357,6 +436,7 @@ function overzicht() {
     });
     const p = sec.closest('.persoon');
     if (p && sec.dataset.sectie.endsWith('inkomen')) { const s = $('.js-loonsom', p).textContent; if (s !== '—' && zichtbaar($('.js-loonsom', p))) uit.push('  Totaal regel 1 tot en met 8: ' + s); }
+    if (p && sec.dataset.sectie.endsWith("risico's")) $$('.js-ris', p).forEach(k => { if (k.dataset.samenvatting) uit.push('  ' + k.dataset.samenvatting); });
     if (p && sec.dataset.sectie.endsWith("risico's") && getal($('.js-verm', p).value) && zichtbaar($('.js-verm', p))) uit.push('  Opname in tien jaar: ' + $('.js-vermuit dd', p).textContent + ' per maand');
     if (uit.length) regels.push(sec.dataset.sectie.toUpperCase(), ...uit, '');
   });
@@ -382,6 +462,7 @@ document.addEventListener('input', e => {
   toon(); reken();
 });
 document.addEventListener('change', () => { toon(); reken(); });
+const reken0 = reken; reken = function () { reken0(); rekenRisico(); };
 $('#hh-samen').addEventListener('change', personen);
 
 const meld = t => { const m = $('#vh-melding'); m.textContent = t; m.hidden = false; };
@@ -401,6 +482,42 @@ $('#vh-wis').addEventListener('click', () => {
   if (!confirm('Alles leegmaken? Dit kan niet ongedaan worden gemaakt.')) return;
   $('#personen').innerHTML = ''; $$('main input, main textarea').forEach(i => i.value = ''); $$('main select').forEach(s => s.selectedIndex = 0);
   $('#vh-uit').hidden = true; $('#vh-melding').hidden = true; personen();
+});
+
+const velden = r => $$('input:not([type=file]), select, textarea', r);
+function bewaar() {
+  const alg = {}; $$('main [id]').filter(e => /^(INPUT|SELECT|TEXTAREA)$/.test(e.tagName) && e.type !== 'file' && !e.closest('.persoon')).forEach(e => alg[e.id] = e.value);
+  const pers = {}; $$('.persoon').forEach(p => { if (!p.hidden) pers[p.dataset.persoon] = { woningen: $$('.woning', p).length, waarden: velden(p).map(e => e.value) }; });
+  return { soort: 'verantwoorde-hypotheek', versie: 2, opgeslagen: new Date().toISOString().slice(0, 10), algemeen: alg, personen: pers };
+}
+function herstel(d) {
+  if (!d || d.soort !== 'verantwoorde-hypotheek' || d.versie !== 2 || typeof d.algemeen !== 'object' || typeof d.personen !== 'object') throw new Error('soort');
+  $('#personen').innerHTML = '';
+  Object.entries(d.algemeen).forEach(([id, v]) => { const e = document.getElementById(id); if (e && /^(INPUT|SELECT|TEXTAREA)$/.test(e.tagName) && e.type !== 'file' && typeof v === 'string') e.value = v; });
+  $('#hh-samen').value = d.personen.Partner ? 'ja' : 'nee';
+  personen();
+  ['Jij', 'Partner'].forEach(n => {
+    const o = d.personen[n], p = $(`.persoon[data-persoon="${n}"]`); if (!o || !p || !Array.isArray(o.waarden)) return;
+    const extra = Math.min(Math.max((o.woningen | 0) - 1, 0), 30); for (let i = 0; i < extra; i++) $('.js-woning', p).click();
+    const v = velden(p); if (v.length !== o.waarden.length) throw new Error('lengte');
+    v.forEach((e, i) => { if (typeof o.waarden[i] === 'string') e.value = o.waarden[i]; });
+  });
+  toon(); reken(); $('#vh-uit').hidden = true;
+}
+const meldB = (t, fout) => { const m = $('#vh-bestandmelding'); m.textContent = t; m.style.color = fout ? 'var(--nee)' : 'var(--ja)'; m.hidden = false; };
+function opslaan() {
+  const a = document.createElement('a'), url = URL.createObjectURL(new Blob([JSON.stringify(bewaar(), null, 1)], { type: 'application/json' }));
+  a.href = url; a.download = 'verantwoorde-hypotheek-' + new Date().toISOString().slice(0, 10) + '.json'; a.hidden = true; document.body.append(a); a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  meldB('Opgeslagen als bestand in je downloadmap.');
+}
+$('#vh-opslaan').addEventListener('click', opslaan); $('#vh-opslaan2').addEventListener('click', opslaan);
+$('#vh-laden').addEventListener('click', () => $('#vh-bestand').click());
+$('#vh-bestand').addEventListener('change', async e => {
+  const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+  if (f.size > 500000) { meldB('Dit bestand is te groot om een opgeslagen vragenlijst te zijn.', true); return; }
+  try { herstel(JSON.parse(await f.text())); meldB('Bestand ingeladen. Controleer of alles klopt.'); }
+  catch (err) { personen(); meldB(err.message === 'lengte' ? 'Dit bestand is gemaakt met een andere versie van de vragenlijst en past niet meer. Vul de lijst opnieuw in.' : 'Dit is geen opgeslagen vragenlijst van deze pagina.', true); }
 });
 personen();
 </script>
