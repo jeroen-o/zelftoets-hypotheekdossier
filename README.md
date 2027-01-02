@@ -18,6 +18,7 @@ Live: https://jeroen-o.github.io/zelftoets-hypotheekdossier/
 | `vragen-afm.html` | vier open punten in de leidraad, als vraag aan de AFM |
 | `urenraming.html` | urenraming van een volledig adviestraject |
 | `ai-afm.html` | het AFM-rapport over AI (december 2026), vertaald naar hypotheekadvies |
+| `verantwoorde-hypotheek.html` | vragenlijst voor de klant: woonverleden, inkomen, pensioen en risico's |
 | `handleiding.html` | handleiding voor de adviseur |
 
 ## Gedeelde bestanden

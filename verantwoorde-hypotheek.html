@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Verantwoorde hypotheek · Zelftoets hypotheekdossier</title>
+<meta name="description" content="Vragenlijst voor de klant: woonverleden, inkomen, pensioen en de risico's bij werkloosheid, overlijden en arbeidsongeschiktheid. Zelf invullen scheelt je adviseur uren.">
+<link rel="canonical" href="https://jeroen-o.github.io/zelftoets-hypotheekdossier/verantwoorde-hypotheek.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#1b2a6b">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:site_name" content="Zelftoets hypotheekdossier">
+<meta property="og:title" content="Verantwoorde hypotheek">
+<meta property="og:description" content="Vragenlijst voor de klant: woonverleden, inkomen, pensioen en de risico's bij werkloosheid, overlijden en arbeidsongeschiktheid. Zelf invullen scheelt je adviseur uren.">
+<meta property="og:url" content="https://jeroen-o.github.io/zelftoets-hypotheekdossier/verantwoorde-hypotheek.html">
+<meta property="og:image" content="https://jeroen-o.github.io/zelftoets-hypotheekdossier/deelbeeld.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Zelftoets hypotheekdossier: loop je eigen adviesdossier na.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Verantwoorde hypotheek">
+<meta name="twitter:description" content="Vragenlijst voor de klant: woonverleden, inkomen, pensioen en de risico's bij werkloosheid, overlijden en arbeidsongeschiktheid. Zelf invullen scheelt je adviseur uren.">
+<meta name="twitter:image" content="https://jeroen-o.github.io/zelftoets-hypotheekdossier/deelbeeld.png">
+<link rel="stylesheet" href="stijl.css">
+</head>
+<body>
+
+<div class="hero klein"><div class="wrap">
+  <div class="tekst">
+  <p class="eyebrow">Project Zelftoets</p>
+  <h1>Verantwoorde hypotheek</h1>
+  <p>Zet zelf op een rij wat je adviseur van je moet weten. Er wordt niets verstuurd en niets bewaard.</p>
+  </div>
+</div></div>
+<nav class="nav" aria-label="Pagina's"><div class="wrap"><ul><li><a href="index.html">Home</a></li><li><a href="handtoets.html">Handmatige toets</a></li><li><a href="ai-toets.html">AI-toets</a></li><li><a href="adviestoets.html">Adviestoets</a></li><li><a href="verantwoorde-hypotheek.html" aria-current="page">Verantwoorde hypotheek</a></li><li><a href="leidraad.html">Leidraad</a></li><li><a href="vragen-afm.html">Vragen AFM</a></li><li><a href="verantwoorde-hypotheek.html">Urenraming</a></li><li><a href="ai-afm.html">AFM over AI</a></li><li><a href="handleiding.html">Handleiding</a></li></ul></div></nav>
+
+<div class="wrap"><main class="tekst">
+<p>Met deze vragenlijst zet je zelf op een rij wat je hypotheekadviseur van je moet weten: waar je hebt gewoond, wat je verdient, wat er geregeld is als het tegenzit en welke risico's je zelf wilt dragen. Hoe vollediger je dit aanlevert, hoe minder tijd je adviseur kwijt is aan uitzoeken, en dat scheelt in de kosten van het advies.</p>
+<div class="let-op"><p><strong>Er wordt niets verstuurd of bewaard.</strong> Wat je invult blijft in je eigen browser en verdwijnt als je het tabblad sluit of ververst. Onderaan maak je een overzicht dat je zelf afdrukt of kopieert en aan je adviseur geeft. Vul in wat je weet; "weet ik niet" is ook een antwoord.</p></div>
+
+<div class="kaart">
+  <h3>Voor wie vul je dit in?</h3>
+  <div class="velden">
+    <div><label for="hh-samen">Vraag je de hypotheek samen met een partner aan?</label><select id="hh-samen" data-l="Aanvraag met partner"><option value="nee">Nee, alleen</option><option value="ja">Ja, samen</option></select></div>
+  </div>
+</div>
+
+<div id="personen"></div>
+
+<section data-sectie="Huishouden, relatie en toekomst">
+<h2>Huishouden, relatie en toekomst</h2>
+<p>De leidraad vraagt je adviseur vooruit te kijken: wat gebeurt er als jullie uit elkaar gaan, als er kinderen komen of als iemand minder gaat werken?</p>
+<div class="velden">
+  <div><label for="hh-staat">Burgerlijke staat</label><select id="hh-staat" data-l="Burgerlijke staat"><option value=""></option><option>Alleenstaand</option><option>Samenwonend zonder contract</option><option>Samenwonend met samenlevingscontract</option><option>Geregistreerd partnerschap</option><option>Gehuwd in gemeenschap van goederen</option><option>Gehuwd in beperkte gemeenschap</option><option>Gehuwd op huwelijkse voorwaarden</option><option>Gescheiden</option><option>Weduwe of weduwnaar</option></select></div>
+  <div><label for="hh-testament">Is er een testament?</label><select id="hh-testament" data-l="Testament"><option value=""></option><option>Ja</option><option>Nee</option><option>Weet ik niet</option></select></div>
+  <div><label for="hh-kinderen">Kinderen (aantal en leeftijden)</label><input id="hh-kinderen" type="text" data-l="Kinderen"></div>
+  <div><label for="hh-kinderwens">Kinderwens of gezinsuitbreiding</label><select id="hh-kinderwens" data-l="Kinderwens"><option value=""></option><option>Ja</option><option>Nee</option><option>Misschien</option></select></div>
+  <div><label for="hh-alimentatie">Alimentatie die je betaalt of ontvangt (€ per maand)</label><input id="hh-alimentatie" type="text" data-l="Alimentatie per maand"></div>
+  <div><label for="hh-exit">Hebben jullie besproken wie in de woning blijft als jullie uit elkaar gaan?</label><select id="hh-exit" data-l="Besproken wie in de woning blijft bij uit elkaar gaan"><option value=""></option><option>Ja, en vastgelegd</option><option>Ja, niet vastgelegd</option><option>Nee</option><option>Niet van toepassing</option></select></div>
+</div>
+<div><label for="hh-plannen">Plannen voor de komende tien jaar die je inkomen of uitgaven veranderen (minder werken, studie, eigen bedrijf, eerder stoppen, verbouwen)</label><textarea id="hh-plannen" data-l="Plannen komende tien jaar"></textarea></div>
+</section>
+
+<section data-sectie="Lopende verplichtingen en uitgaven">
+<h2>Lopende verplichtingen en uitgaven</h2>
+<div class="velden">
+  <div><label for="vp-studie-oorspr">Studieschuld: oorspronkelijk bedrag (€)</label><input id="vp-studie-oorspr" type="text" inputmode="decimal" data-euro data-l="Studieschuld oorspronkelijk"></div>
+  <div><label for="vp-studie-mnd">Studieschuld: bedrag per maand (€)</label><input id="vp-studie-mnd" type="text" inputmode="decimal" data-euro data-l="Studieschuld per maand"></div>
+  <div><label for="vp-krediet">Leningen en kredieten: totale limiet of schuld (€)</label><input id="vp-krediet" type="text" inputmode="decimal" data-euro data-l="Leningen en kredieten"></div>
+  <div><label for="vp-lease">Private lease (€ per maand)</label><input id="vp-lease" type="text" inputmode="decimal" data-euro data-l="Private lease per maand"></div>
+  <div><label for="vp-rood">Roodstand, creditcard of kopen op afbetaling (limiet in €)</label><input id="vp-rood" type="text" inputmode="decimal" data-euro data-l="Roodstand, creditcard, afbetaling"></div>
+  <div><label for="vp-achterstand">Ooit een betalingsachterstand gehad?</label><select id="vp-achterstand" data-l="Betalingsachterstand gehad"><option value=""></option><option>Nee</option><option>Ja</option><option>Weet ik niet</option></select></div>
+  <div><label for="vp-lasten">Vaste lasten per maand zonder wonen (€): zorg, verzekeringen, abonnementen, kinderopvang, auto</label><input id="vp-lasten" type="text" inputmode="decimal" data-euro data-l="Vaste lasten per maand zonder wonen"></div>
+  <div><label for="vp-sparen">Wat wil je per maand overhouden of sparen (€)?</label><input id="vp-sparen" type="text" inputmode="decimal" data-euro data-l="Gewenst over per maand"></div>
+</div>
+</section>
+
+<section data-sectie="Rente en risicobereidheid">
+<h2>Rente en risicobereidheid</h2>
+<div class="velden">
+  <div><label for="rr-zekerheid">Hoe lang wil je zeker zijn van je maandlast?</label><select id="rr-zekerheid" data-l="Gewenste zekerheid over de maandlast"><option value=""></option><option>Minder dan 5 jaar</option><option>5 tot 10 jaar</option><option>10 tot 20 jaar</option><option>20 jaar of langer</option><option>Weet ik niet</option></select></div>
+  <div><label for="rr-stijging">Hoeveel mag je maandlast stijgen voordat het knelt (€ per maand)?</label><input id="rr-stijging" type="text" inputmode="decimal" data-euro data-l="Stijging maandlast die op te vangen is"></div>
+  <div><label for="rr-wonen">Hoe lang denk je in deze woning te blijven?</label><select id="rr-wonen" data-l="Verwachte woonduur"><option value=""></option><option>Korter dan 5 jaar</option><option>5 tot 10 jaar</option><option>Langer dan 10 jaar</option><option>Weet ik niet</option></select></div>
+  <div><label for="rr-aflossen">Wil je tussentijds extra aflossen?</label><select id="rr-aflossen" data-l="Wens extra aflossen"><option value=""></option><option>Ja</option><option>Nee</option><option>Misschien</option></select></div>
+  <div><label for="rr-pensioenvrij">Wil je de hypotheek afgelost hebben als je met pensioen gaat?</label><select id="rr-pensioenvrij" data-l="Hypotheek afgelost bij pensioen"><option value=""></option><option>Ja</option><option>Nee, een restschuld is goed</option><option>Weet ik niet</option></select></div>
+  <div><label for="rr-kennis">Hoeveel weet je van hypotheken?</label><select id="rr-kennis" data-l="Kennis en ervaring"><option value=""></option><option>Dit is mijn eerste hypotheek</option><option>Ik heb eerder een hypotheek gehad</option><option>Ik werk of werkte in de financiële sector</option></select></div>
+</div>
+</section>
+
+<section data-sectie="De woning">
+<h2>De woning</h2>
+<div class="velden">
+  <div><label for="wo-soort">Waarvoor is de hypotheek?</label><select id="wo-soort" data-l="Doel van de hypotheek"><option value=""></option><option>Eerste koopwoning</option><option>Volgende koopwoning</option><option>Oversluiten</option><option>Verbouwen of verduurzamen</option><option>Partner uitkopen</option><option>Anders</option></select></div>
+  <div><label for="wo-prijs">Koopsom of waarde (€)</label><input id="wo-prijs" type="text" inputmode="decimal" data-euro data-l="Koopsom of waarde"></div>
+  <div><label for="wo-inbreng">Eigen geld dat je inbrengt (€)</label><input id="wo-inbreng" type="text" inputmode="decimal" data-euro data-l="Eigen inbreng"></div>
+  <div><label for="wo-schenking">Schenking of lening van familie (€)</label><input id="wo-schenking" type="text" inputmode="decimal" data-euro data-l="Schenking of familielening"></div>
+  <div><label for="wo-label">Energielabel</label><select id="wo-label" data-l="Energielabel"><option value=""></option><option>A of beter</option><option>B</option><option>C</option><option>D</option><option>E, F of G</option><option>Weet ik niet</option></select></div>
+  <div><label for="wo-duurzaam">Wil je verduurzamen?</label><select id="wo-duurzaam" data-l="Wens verduurzamen"><option value=""></option><option>Ja, direct</option><option>Ja, later</option><option>Nee</option><option>Weet ik niet</option></select></div>
+  <div><label for="wo-erfpacht">Erfpacht of VvE?</label><select id="wo-erfpacht" data-l="Erfpacht of VvE"><option value=""></option><option>Geen van beide</option><option>Erfpacht</option><option>VvE</option><option>Beide</option><option>Weet ik niet</option></select></div>
+  <div><label for="wo-staat">Bekende gebreken, funderingsrisico of achterstallig onderhoud</label><input id="wo-staat" type="text" data-l="Gebreken, fundering, onderhoud"></div>
+</div>
+</section>
+
+<section>
+<h2>Je overzicht</h2>
+<p>Klaar? Maak het overzicht en geef het aan je adviseur. Controleer het eerst zelf.</p>
+<div class="let-op"><p><strong>Dit is je eigen opgave, geen advies.</strong> Je adviseur controleert wat je invult aan de hand van stukken en bespreekt de risico's met je. Kies je ervoor een risico zelf te dragen, dan hoort je adviseur je eerst uit te leggen wat dat betekent. Een keuze in deze lijst vervangt dat gesprek niet.</p></div>
+<div class="knoppen">
+  <button class="knop" id="vh-maak" type="button">Maak overzicht</button>
+  <button class="knop leeg" id="vh-kopieer" type="button">Kopieer overzicht</button>
+  <button class="knop leeg" id="vh-print" type="button">Afdrukken</button>
+  <button class="knop leeg" id="vh-wis" type="button">Alles leegmaken</button>
+</div>
+<p id="vh-melding" style="font-size:.82rem;color:var(--ja);font-weight:500" hidden></p>
+<pre id="vh-uit" hidden></pre>
+<p class="klein-tekst">Het overzicht bevat persoonsgegevens. Stuur het alleen via een kanaal dat je adviseur daarvoor aanwijst.</p>
+</section>
+
+<section>
+<h2>Waarom deze vragen?</h2>
+<p>De AFM beschrijft in de <a href="leidraad.html">Leidraad Hypotheekadvisering</a> wat een adviseur van je moet weten. Over wat er al geregeld is bij overlijden, arbeidsongeschiktheid en werkloosheid schrijft zij:</p>
+<blockquote>“Het gaat hier om sociale voorzieningen vanuit de overheid, werkgeversvoorzieningen en voorzieningen die de klant zelf heeft getroffen (zoals verzekeringen). De adviseur moet zich verdiepen in de kenmerken van die voorzieningen: voor welke termijn lopen ze en welke bedragen komen beschikbaar op en tot welk moment?”<cite><a href="leidraad.html#p22">Leidraad, p. 22</a></cite></blockquote>
+<p>Veel van die gegevens heb jij, niet je adviseur. Wat je werkgever heeft geregeld staat in je arbeidsvoorwaarden, in een pensioenreglement of in een polis van de werkgever. Het uitzoeken daarvan kost een adviseur uren; lever je het zelf aan, dan scheelt dat tijd en kosten.</p>
+<p>Zelf invullen neemt het gesprek niet over. De leidraad vraagt ook dit van je adviseur:</p>
+<blockquote>“Om ook inzicht te krijgen in het financiële risico dat de klant wil lopen gaat de adviseur na of de klant de risico’s en de gevolgen daarvan begrijpt.”<cite><a href="leidraad.html#p22">Leidraad, p. 22</a></cite></blockquote>
+<p>Kies je ervoor een risico te accepteren, dan legt je adviseur je dus eerst uit wat dat voor je woning en je inkomen kan betekenen.</p>
+</section>
+
+<template id="tpl-persoon">
+<section data-sectie="__NAAM__: gegevens en woonverleden">
+<h2>__NAAM__: gegevens</h2>
+<div class="velden">
+  <div><label>Voornaam of initialen</label><input type="text" data-l="Naam"></div>
+  <div><label>Geboortedatum (dd-mm-jjjj)</label><input type="text" inputmode="numeric" placeholder="dd-mm-jjjj" data-l="Geboortedatum"></div>
+  <div><label>Roker?</label><select data-l="Roker"><option value=""></option><option>Nee</option><option>Ja</option></select></div>
+</div>
+<h3>Woonverleden</h3>
+<p>Waar heb je gewoond, van wanneer tot wanneer, met wie, en van wie was de woning? Begin bij je huidige woning en ga terug tot je eerste eigen woonadres. Dit bepaalt onder meer hoe lang je nog hypotheekrente mag aftrekken.</p>
+<div class="woningen"></div>
+<div class="knoppen"><button class="knop leeg js-woning" type="button">Woning toevoegen</button></div>
+</section>
+
+<section data-sectie="__NAAM__: inkomen">
+<h2>__NAAM__: inkomen</h2>
+<div class="velden">
+  <div><label>Waar komt je inkomen vandaan?</label><select data-l="Soort inkomen" data-naam="ink"><option value=""></option><option value="loon">Loondienst</option><option value="zelf">Zelfstandig ondernemer</option><option value="beide">Loondienst en zelfstandig</option><option value="uitkering">Uitkering of pensioen</option><option value="geen">Geen inkomen</option></select></div>
+</div>
+<div data-toon="ink=loon|beide" hidden>
+  <h3>Loondienst</h3>
+  <p>Deze vragen volgen de opbouw van het <a href="https://werkgeversverklaring.nl/">model werkgeversverklaring van NHG</a>. Je werkgever vult de officiële verklaring in en ondertekent die; neem hier over wat op je loonstrook en in je contract staat.</p>
+  <div class="velden">
+    <div><label>Naam werkgever</label><input type="text" data-l="Werkgever"></div>
+    <div><label>Functie</label><input type="text" data-l="Functie"></div>
+    <div><label>Datum in dienst (dd-mm-jjjj)</label><input type="text" placeholder="dd-mm-jjjj" data-l="Datum in dienst"></div>
+    <div><label>Aard van het dienstverband</label><select data-l="Aard dienstverband" data-naam="aard"><option value=""></option><option value="vast">Onbepaalde tijd of vaste dienst</option><option value="tijdelijk">Bepaalde tijd of tijdelijke dienst</option><option value="flex">Flexibele arbeidsrelatie (inval, oproep, uitzend)</option></select></div>
+    <div data-toon="aard=tijdelijk" hidden><label>Tijdelijk tot (dd-mm-jjjj)</label><input type="text" placeholder="dd-mm-jjjj" data-l="Tijdelijk tot"></div>
+    <div data-toon="aard=tijdelijk" hidden><label>Wordt het contract daarna voortgezet?</label><select data-l="Voortzetting dienstverband"><option value=""></option><option>Ja, voor onbepaalde tijd</option><option>Ja, voor bepaalde tijd</option><option>Nee</option><option>Weet ik niet</option></select></div>
+    <div data-toon="aard=flex" hidden><label>Soort flexibele arbeidsrelatie (bij uitzend: fase)</label><input type="text" data-l="Soort flexibele arbeidsrelatie"></div>
+    <div><label>Proeftijd?</label><select data-l="Proeftijd"><option value=""></option><option>Nee</option><option>Ja, verstreken</option><option>Ja, nog niet verstreken</option></select></div>
+    <div><label>Reorganisatie aangekondigd of voornemen tot beëindiging?</label><select data-l="Reorganisatie of voornemen tot beëindiging"><option value=""></option><option>Nee</option><option>Ja</option><option>Weet ik niet</option></select></div>
+    <div><label>Directeur of aandeelhouder? Zo ja, percentage aandelen</label><input type="text" data-l="Directeur/aandeelhouder"></div>
+  </div>
+  <h4>Inkomen per jaar, bruto</h4>
+  <div class="velden js-loon">
+    <div><label>1. Bruto jaarsalaris (basissalaris zonder overwerk) (€)</label><input type="text" inputmode="decimal" data-euro data-som data-l="1. Bruto jaarsalaris"></div>
+    <div><label>2. Vakantietoeslag (€)</label><input type="text" inputmode="decimal" data-euro data-som data-l="2. Vakantietoeslag"></div>
+    <div><label>3. 13e maand, vast (€)</label><input type="text" inputmode="decimal" data-euro data-som data-l="3. 13e maand"></div>
+    <div><label>4. Eindejaarsuitkering, vast (€)</label><input type="text" inputmode="decimal" data-euro data-som data-l="4. Eindejaarsuitkering"></div>
+    <div><label>5. Structurele onregelmatigheidstoeslag (€)</label><input type="text" inputmode="decimal" data-euro data-som data-l="5. Structurele onregelmatigheidstoeslag"></div>
+    <div><label>6. Structureel overwerk (€)</label><input type="text" inputmode="decimal" data-euro data-som data-l="6. Structureel overwerk"></div>
+    <div><label>7. Structurele provisie (€)</label><input type="text" inputmode="decimal" data-euro data-som data-l="7. Structurele provisie"></div>
+    <div><label>8. Structureel flexibel budget, vrij besteedbaar en in geld uitkeerbaar (€)</label><input type="text" inputmode="decimal" data-euro data-som data-l="8. Structureel flexibel budget"></div>
+    <div><label>9. Ander vast inkomensonderdeel: omschrijving en bedrag</label><input type="text" data-l="9. Ander inkomensonderdeel"></div>
+  </div>
+  <dl class="uitkomst"><dt>Totaal regel 1 tot en met 8</dt><dd class="js-loonsom">—</dd></dl>
+  <div class="velden">
+    <div><label>Lening van je werkgever? Hoofdsom, looptijd en maandlast</label><input type="text" data-l="Onderhandse lening werkgever"></div>
+    <div><label>Loonbeslag of looncessie? Bedrag per maand en tot wanneer</label><input type="text" data-l="Loonbeslag of looncessie"></div>
+  </div>
+</div>
+<div data-toon="ink=zelf|beide" hidden>
+  <h3>Zelfstandig</h3>
+  <div class="velden">
+    <div><label>Ondernemer sinds (jaar)</label><input type="text" inputmode="numeric" data-l="Ondernemer sinds"></div>
+    <div><label>Rechtsvorm</label><select data-l="Rechtsvorm"><option value=""></option><option>Eenmanszaak of zzp</option><option>Vof of maatschap</option><option>Bv (dga)</option><option>Anders</option></select></div>
+    <div><label>Winst of inkomen drie jaar geleden (€)</label><input type="text" inputmode="decimal" data-euro data-l="Winst drie jaar geleden"></div>
+    <div><label>Winst of inkomen twee jaar geleden (€)</label><input type="text" inputmode="decimal" data-euro data-l="Winst twee jaar geleden"></div>
+    <div><label>Winst of inkomen vorig jaar (€)</label><input type="text" inputmode="decimal" data-euro data-l="Winst vorig jaar"></div>
+    <div><label>Prognose dit jaar (€)</label><input type="text" inputmode="decimal" data-euro data-l="Prognose dit jaar"></div>
+  </div>
+  <div class="kaart"><h3>Lever aan bij je adviseur</h3><ul>
+    <li>De jaarrekeningen van bij voorkeur de afgelopen drie jaar.</li>
+    <li>De prognose van dit jaar.</li>
+    <li>De aangiften inkomstenbelasting van dezelfde jaren, met de aanslagen als je die hebt.</li>
+  </ul></div>
+</div>
+<div data-toon="ink=uitkering" hidden>
+  <div class="velden">
+    <div><label>Soort uitkering of pensioen</label><input type="text" data-l="Soort uitkering of pensioen"></div>
+    <div><label>Bruto per jaar (€)</label><input type="text" inputmode="decimal" data-euro data-l="Uitkering of pensioen per jaar"></div>
+    <div><label>Tijdelijk of blijvend? Tot wanneer?</label><input type="text" data-l="Duur van de uitkering"></div>
+  </div>
+</div>
+</section>
+
+<section data-sectie="__NAAM__: pensioen">
+<h2>__NAAM__: pensioen</h2>
+<p>Loopt de hypotheek door na je pensioen, dan moet de maandlast ook dan te dragen zijn. De bedragen vind je op mijnpensioenoverzicht.nl.</p>
+<div class="velden">
+  <div><label>AOW-datum volgens mijnpensioenoverzicht.nl</label><input type="text" data-l="AOW-datum"></div>
+  <div><label>Verwacht inkomen na pensioen, bruto per jaar met AOW (€)</label><input type="text" inputmode="decimal" data-euro data-l="Verwacht inkomen na pensioen per jaar"></div>
+  <div><label>Bouw je nu pensioen op?</label><select data-l="Pensioenopbouw nu"><option value=""></option><option>Ja, via mijn werkgever</option><option>Ja, zelf</option><option>Nee</option><option>Weet ik niet</option></select></div>
+  <div><label>Wil je eerder stoppen of minder gaan werken? Vanaf welke leeftijd?</label><input type="text" data-l="Eerder stoppen of minder werken"></div>
+</div>
+</section>
+
+<section data-sectie="__NAAM__: risico's">
+<h2>__NAAM__: als het tegenzit</h2>
+<p>Voor drie risico's vraagt de leidraad wat er al geregeld is en hoe je ertegenaan kijkt. Vul per risico in wat je zelf hebt geregeld en wat je werkgever heeft geregeld.</p>
+__RISICOS__
+<h3>Vermogen om risico's op te vangen</h3>
+<div class="velden">
+  <div><label>Heb je vermogen om risico's op te vangen die niet verzekerd zijn?</label><select data-l="Vermogen om risico's op te vangen" data-naam="verm"><option value=""></option><option value="ja">Ja</option><option value="nee">Nee</option></select></div>
+  <div data-toon="verm=ja" hidden><label>Hoeveel is dat vermogen (€)?</label><input type="text" inputmode="decimal" data-euro class="js-verm" data-l="Vrij vermogen"></div>
+  <div data-toon="verm=ja" hidden><label>Verwacht rendement per jaar (%), leeg = 0</label><input type="text" inputmode="decimal" class="js-rend" data-l="Verwacht rendement (%)"></div>
+  <div data-toon="verm=ja" hidden><label>Waar staat het?</label><select data-l="Vorm van het vermogen"><option value=""></option><option>Spaargeld, direct opneembaar</option><option>Beleggingen</option><option>Overwaarde of vastgoed</option><option>Anders</option></select></div>
+</div>
+<div class="kaart" data-toon="verm=ja" hidden>
+  <h3>Wat gebeurt er als je dit in tien jaar opneemt?</h3>
+  <dl class="uitkomst js-vermuit"><dt>Vul een bedrag in</dt><dd>—</dd></dl>
+</div>
+</section>
+</template>
+</main>
+
+<footer>
+  <p><span class="slogan">Project Zelftoets · Jeroen Oversteegen · <a href="tel:+31621247257">06-21247257</a></span> · toetskader versie 1.1, geldig tot 31 december 2027 · <a href="handleiding.html">Handleiding</a></p>
+  <p>Deze site bewaart niets en verstuurt niets. Geen advies en geen oordeel over naleving van wet- of regelgeving.</p>
+</footer></div>
+
+<script>
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const getal = v => { const n = parseFloat(String(v || '').replace(/\./g, '').replace(',', '.')); return isFinite(n) ? n : 0; };
+const euro = n => n.toLocaleString('nl-NL', { style: 'currency', currency: 'EUR' });
+const euro0 = n => n.toLocaleString('nl-NL', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+
+const RISICOS = [
+  { k: 'wl', naam: 'Werkloosheid', vraag: 'Is er een verzekering geregeld bij werkloosheid?', uitleg: 'Naast de WW. Denk aan een woonlastenverzekering of een aanvulling via je werkgever of cao.' },
+  { k: 'ov', naam: 'Overlijden', vraag: 'Is er een verzekering geregeld bij overlijden?', uitleg: 'Denk aan een overlijdensrisicoverzekering, en via je werkgever aan partnerpensioen of een uitkering bij overlijden.' },
+  { k: 'ao', naam: 'Arbeidsongeschiktheid', vraag: 'Is er een verzekering geregeld bij arbeidsongeschiktheid?', uitleg: 'Naast de WIA. Denk aan een arbeidsongeschiktheidsverzekering, een woonlastenverzekering, of een WIA-aanvulling of WGA-hiaatverzekering via je werkgever.' }
+];
+const dekking = (r, bron) => `
+  <div class="kaart" data-toon="${r.k}-${bron}=ja" data-groep="${r.naam}, ${bron === 'zelf' ? 'zelf geregeld' : 'via werkgever'}" hidden>
+    <h3>${bron === 'zelf' ? 'Door mijzelf geregeld' : 'Door mijn werkgever geregeld'}</h3>
+    <div class="velden">
+      <div><label>Wat is er verzekerd? (verzekeraar, soort polis of regeling)</label><input type="text" data-l="Wat is verzekerd"></div>
+      <div><label>Eenmalig bedrag (€)</label><input type="text" inputmode="decimal" data-euro data-l="Eenmalig bedrag"></div>
+      <div><label>Eenmalig bedrag: gedekt tot welke leeftijd?</label><input type="text" inputmode="numeric" data-l="Eenmalig bedrag gedekt tot leeftijd"></div>
+      <div><label>Periodieke uitkering (€ per maand)</label><input type="text" inputmode="decimal" data-euro data-l="Periodieke uitkering per maand"></div>
+      <div><label>Periodieke uitkering: tot welke leeftijd loopt de dekking?</label><input type="text" inputmode="numeric" data-l="Periodieke uitkering tot leeftijd"></div>
+      ${r.k === 'ao' && bron === 'zelf' ? `
+      <div><label>Is de uitkering vast of wordt zij geïndexeerd?</label><select data-l="Uitkering vast of geïndexeerd"><option value=""></option><option>Vast</option><option>Geïndexeerd</option><option>Weet ik niet</option></select></div>
+      <div><label>Welk percentage krijg je als je deels arbeidsongeschikt bent?</label><input type="text" data-l="Uitkering bij gedeeltelijke arbeidsongeschiktheid"></div>` : ''}
+    </div>
+    ${bron === 'werkgever' ? `<p>Weet je niet precies wat je werkgever heeft geregeld? Vraag het reglement of de polis op bij je werkgever. Je kunt de polis van je werkgever ook laten uitlezen; de kosten daarvoor zijn € 795.</p>
+    <div class="velden"><div><label>Wil je de polis van je werkgever laten uitlezen?</label><select data-l="Polis werkgever laten uitlezen (€ 795)"><option value=""></option><option>Ja</option><option>Nee, ik lever de gegevens zelf aan</option></select></div></div>` : ''}
+  </div>`;
+const risicoHtml = () => RISICOS.map(r => `
+  <h3>${r.naam}</h3>
+  <p>${r.uitleg}</p>
+  <div class="velden" data-groep="${r.naam}">
+    <div><label>${r.vraag} Door mijzelf</label><select data-naam="${r.k}-zelf" data-l="Zelf iets geregeld"><option value=""></option><option value="ja">Ja</option><option value="nee">Nee</option><option value="?">Weet ik niet</option></select></div>
+    <div><label>Door mijn werkgever</label><select data-naam="${r.k}-werkgever" data-l="Via werkgever iets geregeld"><option value=""></option><option value="ja">Ja</option><option value="nee">Nee</option><option value="?">Weet ik niet</option></select></div>
+    <div><label>Hoe wil je met dit risico omgaan?</label><select data-l="Hoe ik met dit risico wil omgaan"><option value=""></option><option>Ik wil dit verzekeren</option><option>Ik vang dit op met eigen vermogen</option><option>Ik accepteer dit risico en verzeker het niet</option><option>Weet ik niet, ik wil hier advies over</option></select></div>
+  </div>
+  ${dekking(r, 'zelf')}${dekking(r, 'werkgever')}`).join('');
+
+const woningHtml = n => `
+  <div class="kaart woning" data-groep="Woning ${n}">
+    <h3>Woning ${n}</h3>
+    <div class="velden">
+      <div><label>Adres of plaats</label><input type="text" data-l="Adres of plaats"></div>
+      <div><label>Van (mm-jjjj)</label><input type="text" placeholder="mm-jjjj" data-l="Van"></div>
+      <div><label>Tot (mm-jjjj of heden)</label><input type="text" placeholder="mm-jjjj" data-l="Tot"></div>
+      <div><label>Met wie woonde je daar?</label><input type="text" data-l="Met wie"></div>
+      <div><label>Soort woning</label><select data-l="Soort"><option value=""></option><option>Koopwoning</option><option>Huurwoning</option><option>Inwonend (ouders of anderen)</option><option>Anders</option></select></div>
+      <div><label>Wie was eigenaar?</label><select data-l="Eigenaar"><option value=""></option><option>Ikzelf</option><option>Mijn partner</option><option>Mijn partner en ik samen</option><option>Mijn ex-partner en ik samen</option><option>Mijn ouders of familie</option><option>Verhuurder</option><option>Anders</option></select></div>
+      <div><label>Mijn deel van het eigendom (%)</label><input type="text" inputmode="decimal" data-l="Mijn deel van het eigendom (%)"></div>
+      <div><label>Deel van de ander(en) (%) en van wie</label><input type="text" data-l="Deel van de ander(en)"></div>
+      <div><label>Had je zelf een hypotheek op deze woning?</label><select data-l="Hypotheek op deze woning"><option value=""></option><option>Ja</option><option>Nee</option></select></div>
+      <div><label>Heb je hypotheekrente afgetrokken? Van wanneer tot wanneer?</label><input type="text" data-l="Hypotheekrente afgetrokken"></div>
+      <div><label>Bij verkoop: verkoopprijs en resterende schuld (€)</label><input type="text" data-l="Verkoopprijs en resterende schuld"></div>
+    </div>
+    <div class="knoppen"><button class="knop leeg js-weg" type="button">Deze woning verwijderen</button></div>
+  </div>`;
+
+function bouwPersoon(naam) {
+  const html = $('#tpl-persoon').innerHTML.replaceAll('__NAAM__', naam).replace('__RISICOS__', risicoHtml());
+  const div = document.createElement('div'); div.className = 'persoon'; div.dataset.persoon = naam; div.innerHTML = html;
+  const lijst = $('.woningen', div);
+  const voegToe = () => { lijst.insertAdjacentHTML('beforeend', woningHtml(lijst.children.length + 1)); };
+  voegToe();
+  $('.js-woning', div).addEventListener('click', voegToe);
+  lijst.addEventListener('click', e => {
+    if (!e.target.classList.contains('js-weg')) return;
+    e.target.closest('.woning').remove();
+    $$('.woning', lijst).forEach((w, i) => { w.dataset.groep = `Woning ${i + 1}`; $('h3', w).textContent = `Woning ${i + 1}`; });
+  });
+  return div;
+}
+
+function toon() {
+  $$('.persoon, main').forEach(scope => {
+    $$('[data-toon]', scope).forEach(el => {
+      if (scope.tagName === 'MAIN' && el.closest('.persoon')) return;
+      const [naam, waarden] = el.dataset.toon.split('=');
+      const bron = $(`[data-naam="${naam}"]`, el.closest('.persoon') || scope);
+      el.hidden = !bron || !waarden.split('|').includes(bron.value);
+    });
+  });
+}
+
+function reken() {
+  $$('.persoon').forEach(p => {
+    const som = $$('.js-loon [data-som]', p).reduce((a, i) => a + getal(i.value), 0);
+    $('.js-loonsom', p).textContent = som ? euro0(som) + ' per jaar' : '—';
+    const v = getal($('.js-verm', p).value), r = getal($('.js-rend', p).value) / 100, uit = $('.js-vermuit', p);
+    if (!v) { uit.innerHTML = '<dt>Vul een bedrag in</dt><dd>—</dd>'; return; }
+    const i = r / 12, n = 120, mnd = i ? v * i / (1 - Math.pow(1 + i, -n)) : v / n;
+    let rest = v, rijen = '';
+    for (let j = 1; j <= 10; j++) { for (let m = 0; m < 12; m++) rest = rest * (1 + i) - mnd; rijen += `<dt>Over na jaar ${j}</dt><dd>${euro0(Math.max(0, rest))}</dd>`; }
+    uit.innerHTML = `<dt>Opname per maand</dt><dd>${euro(mnd)}</dd><dt>Opname per jaar</dt><dd>${euro0(mnd * 12)}</dd>${rijen}
+      <dd class="noot">Na tien jaar is het vermogen op. Duurt een terugval in inkomen langer, dan is er daarna niets meer om uit aan te vullen. Rekensom zonder belasting en inflatie${r ? ', met een vast rendement dat in werkelijkheid kan tegenvallen' : ''}; geen advies.</dd>`;
+  });
+}
+
+function waarde(el) {
+  if (el.tagName === 'SELECT') return el.value ? el.options[el.selectedIndex].text : '';
+  const v = el.value.trim(); if (!v) return '';
+  return el.hasAttribute('data-euro') ? euro0(getal(v)) : v;
+}
+function zichtbaar(el) { for (let e = el; e && e.tagName !== 'MAIN'; e = e.parentElement) if (e.hidden) return false; return true; }
+function overzicht() {
+  const regels = ['INVENTARISATIE VERANTWOORDE HYPOTHEEK', 'Eigen opgave van de klant, ingevuld op ' + new Date().toLocaleDateString('nl-NL') + '. Nog niet gecontroleerd door de adviseur.', ''];
+  $$('main [data-l]').filter(el => !el.closest('section') && zichtbaar(el)).forEach(el => { const w = waarde(el); if (w) regels.push(`${el.dataset.l}: ${w}`); });
+  $$('main section[data-sectie]').forEach(sec => {
+    if (!zichtbaar(sec)) return;
+    const uit = []; let groep = null;
+    $$('[data-l]', sec).forEach(el => {
+      if (!zichtbaar(el)) return; const w = waarde(el); if (!w) return;
+      const g = el.closest('[data-groep]'); const gn = g ? g.dataset.groep : '';
+      if (gn !== groep) { if (gn) uit.push('  ' + gn); groep = gn; }
+      uit.push(`${gn ? '    ' : '  '}${el.dataset.l}: ${w}`);
+    });
+    const p = sec.closest('.persoon');
+    if (p && sec.dataset.sectie.endsWith('inkomen')) { const s = $('.js-loonsom', p).textContent; if (s !== '—' && zichtbaar($('.js-loonsom', p))) uit.push('  Totaal regel 1 tot en met 8: ' + s); }
+    if (p && sec.dataset.sectie.endsWith("risico's") && getal($('.js-verm', p).value) && zichtbaar($('.js-verm', p))) uit.push('  Opname in tien jaar: ' + $('.js-vermuit dd', p).textContent + ' per maand');
+    if (uit.length) regels.push(sec.dataset.sectie.toUpperCase(), ...uit, '');
+  });
+  regels.push('Dit is een eigen opgave van de klant, geen advies en geen oordeel. De adviseur controleert de gegevens aan de hand van stukken en bespreekt de risico\'s met de klant.');
+  return regels.join('\n');
+}
+
+function personen() {
+  const samen = $('#hh-samen').value === 'ja', doel = $('#personen');
+  if (!$('.persoon[data-persoon="Jij"]', doel)) doel.append(bouwPersoon('Jij'));
+  const p = $('.persoon[data-persoon="Partner"]', doel);
+  if (samen && !p) doel.append(bouwPersoon('Partner'));
+  if (p) p.hidden = !samen;
+  toon(); reken();
+}
+
+document.addEventListener('input', e => {
+  const el = e.target;
+  if (el.matches && el.matches('input[data-euro]')) {
+    const schoon = el.value.replace(/[^\d,]/g, ''); const [heel, dec] = schoon.split(',');
+    el.value = (heel ? parseInt(heel, 10).toLocaleString('nl-NL') : '') + (dec !== undefined ? ',' + dec.slice(0, 2) : '');
+  }
+  toon(); reken();
+});
+document.addEventListener('change', () => { toon(); reken(); });
+$('#hh-samen').addEventListener('change', personen);
+
+const meld = t => { const m = $('#vh-melding'); m.textContent = t; m.hidden = false; };
+$('#vh-maak').addEventListener('click', () => { const u = $('#vh-uit'); u.textContent = overzicht(); u.hidden = false; meld('Overzicht gemaakt. Controleer het voordat je het deelt.'); });
+$('#vh-kopieer').addEventListener('click', async () => {
+  const t = overzicht(); $('#vh-uit').textContent = t; $('#vh-uit').hidden = false;
+  try { await navigator.clipboard.writeText(t); meld('Overzicht gekopieerd.'); } catch (e) { meld('Kopiëren lukt hier niet. Selecteer de tekst hieronder en kopieer die zelf.'); }
+});
+$('#vh-print').addEventListener('click', () => {
+  const t = overzicht(); const w = window.open('', '_blank');
+  if (!w) { meld('Het afdrukvenster is geblokkeerd. Sta pop-ups toe of kopieer het overzicht.'); return; }
+  const d = w.document; d.title = 'Inventarisatie verantwoorde hypotheek';
+  const pre = d.createElement('pre'); pre.textContent = t; pre.style.cssText = 'font:12px/1.5 Verdana,sans-serif;white-space:pre-wrap;margin:24px';
+  d.body.append(pre); w.focus(); w.print();
+});
+$('#vh-wis').addEventListener('click', () => {
+  if (!confirm('Alles leegmaken? Dit kan niet ongedaan worden gemaakt.')) return;
+  $('#personen').innerHTML = ''; $$('main input, main textarea').forEach(i => i.value = ''); $$('main select').forEach(s => s.selectedIndex = 0);
+  $('#vh-uit').hidden = true; $('#vh-melding').hidden = true; personen();
+});
+personen();
+</script>
+</body>
+</html>
