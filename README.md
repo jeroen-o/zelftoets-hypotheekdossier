@@ -48,6 +48,6 @@ Geen build-stap, geen externe scripts of lettertypen, geen opslag. De pagina's w
 - Rekencontrole: financieringslastpercentages 2027 uit Staatscourant 2026, 38415. Geen vrijstellingen,
   gemengde leningen of eerdere jaren.
 - De leidraadtekst is uit de PDF omgezet en woord voor woord met de PDF vergeleken. © AFM 2026; de PDF is leidend.
-- De prompts zijn op 30 en 31 december 2026 getest op één fictief dossier met één AI-model.
+- De prompts zijn tussen 30 december 2026 en 1 januari 2027 getest op één fictief dossier met één AI-model.
 - De adviestoets raadpleegt vijf bronnen, waaronder uitspraken van Kifid.
 - De vertaling van het AFM-rapport over AI naar hypotheekadvies is een lezing van Project Zelftoets, geen norm van de AFM.
